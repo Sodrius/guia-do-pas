@@ -11,7 +11,7 @@ VALOR_ITEM = 30
 
 SIMULADOS = (
     ("Simulado 1", "SSA 1 — Processo 2025", "simulado_01_ssa1", 2025),
-    ("Simulado 2", "SSA 1 — Processo 2024", "simulado_02_ssa1", 2024),
+    ("Simulado 2", "SSA 1 — Processo 2026", "simulado_02_ssa1", 2026),
 )
 
 PESSOAS = (
@@ -62,8 +62,16 @@ MAPA_MATERIAS = {
 }
 
 
-def carregar_metadados_2025():
-    arquivo = ROOT / "corpus/processed/ssa_upe/ssa1/processo_2025/metadados_itens.csv"
+def carregar_metadados(ano):
+    arquivo = (
+        ROOT
+        / "corpus"
+        / "processed"
+        / "ssa_upe"
+        / "ssa1"
+        / f"processo_{ano}"
+        / "metadados_itens.csv"
+    )
     resultado = {}
     if not arquivo.exists():
         return resultado
@@ -74,7 +82,7 @@ def carregar_metadados_2025():
                 "materia": MAPA_MATERIAS.get(
                     linha["classificacao_principal"], linha["classificacao_principal"]
                 ),
-                "print": Path(linha["arquivo_imagem"]).name,
+                "print": Path(linha.get("arquivo_imagem", "")).name,
             }
     return resultado
 
@@ -109,6 +117,9 @@ def criar_formatos(workbook):
         "checkbox": workbook.add_format(
             {"align": "center", "valign": "vcenter", "bg_color": "#D9EAD3"}
         ),
+        "percentual": workbook.add_format(
+            {"num_format": "0%", "valign": "top", "bg_color": "#FFF2CC"}
+        ),
         "verde": workbook.add_format({"bg_color": "#D9EAD3"}),
         "amarelo": workbook.add_format({"bg_color": "#FFF2CC"}),
     }
@@ -120,12 +131,13 @@ def criar_instrucoes(workbook, formatos):
     ws.merge_range("A1:F1", "Controle simples — dois simulados SSA 1", formatos["titulo"])
     instrucoes = [
         "1. Cada linha da aba ITENS corresponde ao mesmo número da prova oficial usada como espelho.",
-        "2. Simulado 1 usa o processo 2025; Simulado 2 usa o processo 2024.",
+        "2. Simulado 1 usa o processo 2025; Simulado 2 usa o processo 2026.",
         "3. Digite o Nº do criador. O nome aparecerá automaticamente.",
         "4. No Google Planilhas, execute uma vez o configurador fornecido em templates/google_sheets.",
         "5. Cada caixa Feito marcada soma R$ 30 para o criador. Obra ou imagem não altera o valor.",
         "6. Na aba PESSOAS, marque Pago S1 ou Pago S2 quando quitar o simulado inteiro.",
-        "7. Cores: amarelo = preencher; verde = clicar; azul/cinza = referência ou cálculo automático.",
+        "7. Para o bônus, marque Haverá bônus? e escolha 12% ou 25%; os valores serão calculados.",
+        "8. Cores: amarelo = preencher; verde = clicar; azul/cinza = referência ou cálculo automático.",
     ]
     for linha, texto in enumerate(instrucoes, start=2):
         ws.merge_range(linha, 0, linha, 5, texto, formatos["texto"])
@@ -135,16 +147,16 @@ def criar_instrucoes(workbook, formatos):
 
 def criar_itens(workbook, formatos):
     ws = workbook.add_worksheet("ITENS")
-    metadados_2025 = carregar_metadados_2025()
+    metadados_por_ano = {ano: carregar_metadados(ano) for *_resto, ano in SIMULADOS}
     linha = 1
 
     for indice_simulado, (_nome, espelho, pasta, ano) in enumerate(SIMULADOS, start=1):
         for numero in range(1, 91):
             excel = linha + 1
             dia = 1 if numero <= 45 else 2
-            dados = metadados_2025.get(numero, {}) if ano == 2025 else {}
+            dados = metadados_por_ano[ano].get(numero, {})
             valores = [
-                f"S{indice_simulado}-Q{numero:02d}",
+                f"SIM{indice_simulado}-Q{numero:02d}",
                 espelho,
                 dia,
                 numero,
@@ -216,7 +228,11 @@ def criar_pessoas(workbook, formatos):
         "Itens feitos S2",
         "Valor S2 (R$)",
         "Pago S2",
-        "Total devido (R$)",
+        "Total base (R$)",
+        "Haverá bônus?",
+        "Percentual do bônus",
+        "Valor bônus (R$)",
+        "Total com bônus (R$)",
         "Total pago (R$)",
         "Saldo a pagar (R$)",
     ]
@@ -228,21 +244,25 @@ def criar_pessoas(workbook, formatos):
         ws.write(linha, 1, nome, formatos["entrada"])
         ws.write_blank(linha, 2, None, formatos["entrada"])
         ws.write_blank(linha, 3, None, formatos["entrada"])
-        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"S1-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"SIM1-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
         ws.write_formula(linha, 5, f'=IF(B{excel}="","",E{excel}*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
         ws.write_boolean(linha, 6, False, formatos["checkbox"])
-        ws.write_formula(linha, 7, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"S2-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 7, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"SIM2-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
         ws.write_formula(linha, 8, f'=IF(B{excel}="","",H{excel}*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
         ws.write_boolean(linha, 9, False, formatos["checkbox"])
         ws.write_formula(linha, 10, f'=IF(B{excel}="","",F{excel}+I{excel})', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 11, f'=IF(B{excel}="","",IF(G{excel},F{excel},0)+IF(J{excel},I{excel},0))', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 12, f'=IF(B{excel}="","",K{excel}-L{excel})', formatos["automatico_dinheiro"], "")
+        ws.write_boolean(linha, 11, False, formatos["checkbox"])
+        ws.write_number(linha, 12, 0, formatos["percentual"])
+        ws.write_formula(linha, 13, f'=IF(B{excel}="","",IF(L{excel},K{excel}*M{excel},0))', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 14, f'=IF(B{excel}="","",K{excel}+N{excel})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 15, f'=IF(B{excel}="","",IF(G{excel},F{excel},0)+IF(J{excel},I{excel},0))', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 16, f'=IF(B{excel}="","",O{excel}-P{excel})', formatos["automatico_dinheiro"], "")
 
     ws.add_table(
         0,
         0,
         30,
-        12,
+        16,
         {
             "name": "TabelaPessoas",
             "style": "Table Style Medium 4",
@@ -251,9 +271,11 @@ def criar_pessoas(workbook, formatos):
     )
     ws.freeze_panes(1, 0)
     ws.set_row(0, 38)
-    larguras = [8, 24, 25, 30, 18, 19, 12, 18, 19, 12, 21, 20, 21]
+    larguras = [8, 24, 25, 30, 18, 19, 12, 18, 19, 12, 19, 17, 21, 19, 23, 20, 21]
     for coluna, largura in enumerate(larguras):
         ws.set_column(coluna, coluna, largura)
+    ws.data_validation(1, 12, 30, 12, {"validate": "list", "source": [0, 0.12, 0.25]})
+    ws.set_column(12, 12, 21, formatos["percentual"])
 
 
 def main():
@@ -268,8 +290,14 @@ def main():
     with zipfile.ZipFile(OUTPUT) as arquivo:
         nomes = set(arquivo.namelist())
         planilha_itens = arquivo.read("xl/worksheets/sheet2.xml")
+        planilha_pessoas = arquivo.read("xl/worksheets/sheet3.xml")
+        textos = arquivo.read("xl/sharedStrings.xml")
         assert b"<c r=\"N2\"" in planilha_itens
         assert b"<c r=\"B2\"" in planilha_itens
+        assert b"SIM1-Q01" in textos and b"SIM2-Q01" in textos
+        assert b"Processo 2025" in textos and b"Processo 2026" in textos
+        assert b"SIM1-*" in planilha_pessoas and b"SIM2-*" in planilha_pessoas
+        assert b"0.12" in planilha_pessoas and b"0.25" in planilha_pessoas
 
     print(f"Criado e validado: {OUTPUT}")
     print("Compatível com Google Planilhas | 180 itens | valor fixo: R$ 30")

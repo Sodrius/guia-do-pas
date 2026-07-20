@@ -39,7 +39,7 @@ O escopo pode incluir coordenação de simulados, recrutamento e distribuição 
 - Projeto específico: `simulados_ssa_upe/`.
 - Os dois primeiros simulados são SSA 1.
 - Simulado 1 usa o processo 2025 como espelho.
-- Simulado 2 usa o processo 2024 como espelho.
+- Simulado 2 usa o processo 2026 como espelho.
 - O controle operacional é pensado para Google Planilhas.
 - A remuneração atual é R$ 30 por item concluído, independentemente de imagem, até nova decisão registrada.
 

@@ -15,7 +15,7 @@ Dentro dela, usar quando necessário:
 
 ## Nomes
 
-Formato-base: `S1-Q01_matematica_v01_recebida.docx`.
+Formato-base: `SIM1-Q01_matematica_v01_recebida.docx`.
 
 Ao corrigir, aumentar a versão. Não sobrescrever silenciosamente e não usar `final2`, `agora_final` ou equivalentes.
 

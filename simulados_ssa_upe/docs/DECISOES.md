@@ -24,15 +24,25 @@
 
 ## 2026-07-20 — Espelhos dos dois primeiros simulados
 
+> **Decisão superada:** o processo 2024 foi substituído pelo processo 2026 como espelho do Simulado 2.
+
 - **Decisão:** o Simulado 1 do SSA 1 usa como espelho a prova do processo 2025; o Simulado 2 usa a prova do processo 2024.
 - **Motivo:** manter uma correspondência explícita, item a item, entre cada simulado autoral e a edição oficial de referência.
 - **Responsável:** coordenador do projeto.
 - **Impacto:** as 90 linhas de cada simulado na planilha operacional já registram edição, dia e número da questão-espelho.
 - **Revisão futura:** somente se o coordenador substituir formalmente alguma das provas de referência.
 
+## 2026-07-20 — Atualização do espelho do Simulado 2
+
+- **Decisão:** manter o processo 2025 como espelho do Simulado 1 e usar o processo 2026 como espelho do Simulado 2.
+- **Motivo:** decisão operacional do coordenador para os dois cadernos atuais.
+- **Responsável:** coordenador do projeto.
+- **Impacto:** IDs passam a `SIM1-QNN` e `SIM2-QNN`; o corpus processado e a planilha devem vincular os 90 itens de 2025 e os 90 de 2026.
+- **Revisão futura:** apenas mediante nova decisão formal do coordenador.
+
 ## 2026-07-20 — Controle simplificado e remuneração
 
-- **Decisão:** manter uma planilha curta, com identificação item a item do espelho, criadores identificados por número e conclusão marcada apenas com `X`.
+- **Decisão:** manter uma planilha curta, com identificação item a item do espelho, criadores identificados por número e conclusão marcada por checkbox.
 - **Motivo:** permitir distribuição e acompanhamento rápidos, sem burocracia desnecessária durante o recrutamento e a produção.
 - **Responsável:** coordenador do projeto.
 - **Impacto:** cada item marcado como feito gera automaticamente R$ 30 para o criador; obra ou imagem não altera o valor.
@@ -40,7 +50,7 @@
 
 ## 2026-07-20 — Identificação visual e nomes duráveis
 
-- **Decisão:** usar IDs curtos (`S1-Q01`), números `1` e `2` na coluna de simulado e prints no padrão `NN_materia_ssaFase_ANO.png`.
+- **Decisão:** usar IDs curtos (`SIM1-Q01` e `SIM2-Q01`), dispensar uma coluna separada de simulado e nomear prints no padrão `NN_materia_ssaFase_ANO.png`.
 - **Motivo:** facilitar busca, leitura e uso recorrente no Google Planilhas e no Google Drive.
 - **Impacto:** amarelo indica entrada manual, verde indica checkbox e azul/cinza indica referência ou cálculo que não deve ser alterado.
 - **Revisão futura:** manter a convenção para novos simulados, fases e edições; alterar apenas por migração registrada.
@@ -48,3 +58,5 @@
 A coluna separada `Simulado` foi removida por redundância: o ID curto já identifica o simulado e o número do item.
 
 O pagamento deixou de ser controlado item a item. Cada pessoa possui um fechamento separado para o Simulado 1 e o Simulado 2, com checkbox de pagamento integral na aba `PESSOAS`.
+
+O valor-base permanece em R$ 30 por item concluído. A aba `PESSOAS` também registra se haverá bônus e calcula os cenários de 12% ou 25% sobre o total-base.

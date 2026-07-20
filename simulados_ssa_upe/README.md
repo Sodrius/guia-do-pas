@@ -26,3 +26,5 @@ Os dois simulados em produção são do **SSA 1**. A infraestrutura também deve
 - `scripts/`: automações pequenas, transparentes e auditáveis.
 
 Comece por `docs/CONTEXTO_DO_PROJETO.md` e `docs/FLUXO_DE_PRODUCAO.md`.
+Para definir o conteúdo solicitado em cada espelho do Simulado 2, consulte
+`research/CONTEUDOS_PROGRAMATICOS_SSA1_PROCESSO_2026.md`.

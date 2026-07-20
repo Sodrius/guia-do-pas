@@ -26,7 +26,7 @@ O ano abaixo é o **ano do processo/ingresso**, não necessariamente o ano civil
 | 2023 | parcial | parcial | catalogados (2) | catalogadas (2) | catalogado + programa | provas parciais |
 | 2024 | parcial | catalogado | catalogados (2) | catalogadas (2) | catalogado + errata | parcial |
 | 2025 | parcial | parcial | catalogados (2) | catalogadas (2) | catalogado + aviso de edital | provas parciais |
-| 2026 | parcial | parcial | baixados (2) | baixadas (2) | baixado | complementos completos; provas parciais |
+| 2026 | baixado | baixado | baixados (2) | baixadas (2) | baixado | provas e complementos completos |
 
 ## Inventário por processo
 
@@ -95,7 +95,7 @@ O ano abaixo é o **ano do processo/ingresso**, não necessariamente o ano civil
 
 ### 2026
 
-- Provas: [dia 1](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512071528_-_CADERNO_DE_PROVAS_-_SSA_1_-_1_DIA.pdf) e [dia 2](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512141523_-_CADERNO_DE_PROVAS_-_SSA_1_-_2_DIA.pdf), **parciais**. Há um PDF de 49.152 bytes para o dia 1 além do `.part`; ele não foi considerado completo.
+- Provas: [dia 1](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512071528_-_CADERNO_DE_PROVAS_-_SSA_1_-_1_DIA.pdf) e [dia 2](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512141523_-_CADERNO_DE_PROVAS_-_SSA_1_-_2_DIA.pdf), **baixadas e validadas**. Ambos os PDFs têm 32 páginas; SHA-256: dia 1 `bdad1d6eaf123a52c69281b0d59fe9ad7d8edd2d5a667e40b357c353d3b59474`, dia 2 `912f87a4354fa3aadcd7c63cbf5a0ed9b5c10e7fb30a7f2cbfcf1bb16bd86a73`.
 - Gabaritos preliminares: [dia 1](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512141810_-_GABARITO_PRELIMINAR-SSA_1_1_DIA_-_2026.pdf) e [dia 2](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202512141811_-_GABARITO_PRELIMINAR-SSA1_2_DIA_-_2026.pdf), **baixados**.
 - Gabaritos definitivos: [dia 1](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202601051300_-_GABARITO_DEFINITIVO_-_SSA_1_1_DIA-2026.pdf) e [dia 2](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202601051303_-_GABARITO_DEFINITIVO-SSA1_2_DIA-2026.pdf), **baixados**.
 - Recursos: respostas dos [dia 1](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202601051301_-_SSA_1_-_1_DIA_-_RESPOSTAS_AOS_RECURSOS.pdf) e [dia 2](https://processodeingresso.upe.pe.gov.br/processo2026/arquivos/ssa1_2026/202601051302_-_SSA_1_-_2_DIA_RESPOSTAS_AOS_RECURSOS.pdf), **baixadas**.
@@ -104,7 +104,7 @@ O ano abaixo é o **ano do processo/ingresso**, não necessariamente o ano civil
 ## Lacunas prioritárias
 
 1. Concluir e validar as duas provas de 2025, pois são o espelho imediato.
-2. Concluir a segunda prova de 2018 e ambas as provas de 2020, 2023 e 2026.
+2. Concluir a segunda prova de 2018 e ambas as provas de 2020 e 2023.
 3. Baixar os dois cadernos ainda apenas catalogados de 2019 e 2022; esses anos são necessários para que o corpus tenha dez processos completos.
 4. Completar 2021 (dia 2) e 2024 (dia 2), além de validar os dias 1 parciais.
 5. Baixar gabaritos definitivos e respostas a recursos de 2017–2025 para permitir associação questão–gabarito e estudo de anulações/alterações.
