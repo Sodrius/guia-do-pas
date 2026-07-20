@@ -1,11 +1,8 @@
 import csv
+import zipfile
 from pathlib import Path
 
-from openpyxl import Workbook, load_workbook
-from openpyxl.formatting.rule import FormulaRule
-from openpyxl.styles import Alignment, Font, PatternFill
-from openpyxl.worksheet.datavalidation import DataValidation
-from openpyxl.worksheet.table import Table, TableStyleInfo
+import xlsxwriter
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,12 +39,12 @@ COLUNAS_ITENS = [
     "Tem imagem?",
     "Nº do criador",
     "Criador",
-    "Feito (X)",
+    "Feito",
     "Arquivo da questão pronta",
-    "Revisado (X)",
+    "Revisado",
     "Gabarito",
     "Valor devido (R$)",
-    "Pago (X)",
+    "Pago",
     "Observações",
 ]
 
@@ -68,15 +65,7 @@ MAPA_MATERIAS = {
 
 
 def carregar_metadados_2025():
-    arquivo = (
-        ROOT
-        / "corpus"
-        / "processed"
-        / "ssa_upe"
-        / "ssa1"
-        / "processo_2025"
-        / "metadados_itens.csv"
-    )
+    arquivo = ROOT / "corpus/processed/ssa_upe/ssa1/processo_2025/metadados_itens.csv"
     resultado = {}
     if not arquivo.exists():
         return resultado
@@ -85,96 +74,58 @@ def carregar_metadados_2025():
             numero = int(linha["numero_global"])
             resultado[numero] = {
                 "materia": MAPA_MATERIAS.get(
-                    linha["classificacao_principal"],
-                    linha["classificacao_principal"],
+                    linha["classificacao_principal"], linha["classificacao_principal"]
                 ),
-                "print": (
-                    "corpus/processed/ssa_upe/ssa1/processo_2025/"
-                    + linha["arquivo_imagem"]
-                ),
+                "print": "corpus/processed/ssa_upe/ssa1/processo_2025/"
+                + linha["arquivo_imagem"],
             }
     return resultado
 
 
-def estilizar_cabecalho(ws):
-    for celula in ws[1]:
-        celula.font = Font(bold=True, color="FFFFFF")
-        celula.fill = PatternFill("solid", fgColor="17365D")
-        celula.alignment = Alignment(wrap_text=True, vertical="center")
-    ws.row_dimensions[1].height = 36
+def criar_formatos(workbook):
+    return {
+        "titulo": workbook.add_format(
+            {"bold": True, "font_size": 16, "font_color": "white", "bg_color": "#17365D"}
+        ),
+        "texto": workbook.add_format({"text_wrap": True, "valign": "top"}),
+        "celula": workbook.add_format({"text_wrap": True, "valign": "top"}),
+        "dinheiro": workbook.add_format(
+            {"num_format": 'R$ #,##0.00', "text_wrap": True, "valign": "top"}
+        ),
+        "checkbox": workbook.add_format(
+            {"checkbox": True, "align": "center", "valign": "vcenter"}
+        ),
+        "verde": workbook.add_format({"bg_color": "#D9EAD3"}),
+        "amarelo": workbook.add_format({"bg_color": "#FFF2CC"}),
+    }
 
 
-def criar_instrucoes(wb):
-    ws = wb.active
-    ws.title = "COMO USAR"
-    ws["A1"] = "Controle simples — dois simulados SSA 1"
-    ws["A1"].font = Font(size=16, bold=True, color="FFFFFF")
-    ws["A1"].fill = PatternFill("solid", fgColor="17365D")
-    ws.merge_cells("A1:F1")
-    linhas = [
-        "1. Na aba ITENS, cada linha corresponde ao mesmo número da prova oficial usada como espelho.",
+def criar_instrucoes(workbook, formatos):
+    ws = workbook.add_worksheet("COMO USAR")
+    ws.hide_gridlines(2)
+    ws.merge_range("A1:F1", "Controle simples — dois simulados SSA 1", formatos["titulo"])
+    instrucoes = [
+        "1. Cada linha da aba ITENS corresponde ao mesmo número da prova oficial usada como espelho.",
         "2. Simulado 1 usa o processo 2025; Simulado 2 usa o processo 2024.",
         "3. Digite o Nº do criador. O nome aparecerá automaticamente.",
-        "4. Quando a questão estiver pronta, marque X em Feito (X). Isso libera R$ 30 no resumo da pessoa.",
-        "5. Obra e imagem não alteram o valor: todo item pronto vale R$ 30.",
-        "6. Cadastre ou altere números, nomes e dados de pagamento na aba PESSOAS.",
+        "4. Clique na caixa da coluna Feito quando a questão estiver pronta.",
+        "5. Cada caixa Feito marcada soma R$ 30 para o criador. Obra ou imagem não altera o valor.",
+        "6. Cadastre ou altere números, nomes e pagamento na aba PESSOAS.",
     ]
-    for indice, texto in enumerate(linhas, start=3):
-        ws.cell(indice, 1, texto)
-        ws.merge_cells(start_row=indice, start_column=1, end_row=indice, end_column=6)
-        ws.cell(indice, 1).alignment = Alignment(wrap_text=True, vertical="top")
-        ws.row_dimensions[indice].height = 30
-    ws.column_dimensions["A"].width = 100
-    ws.sheet_view.showGridLines = False
+    for linha, texto in enumerate(instrucoes, start=2):
+        ws.merge_range(linha, 0, linha, 5, texto, formatos["texto"])
+        ws.set_row(linha, 28)
+    ws.set_column("A:A", 100)
 
 
-def criar_pessoas(wb):
-    ws = wb.create_sheet("PESSOAS")
-    cabecalho = [
-        "Nº",
-        "Nome",
-        "Contato",
-        "Chave/forma de pagamento",
-        "Itens atribuídos",
-        "Itens feitos",
-        "Valor por item (R$)",
-        "Total devido (R$)",
-        "Total pago (R$)",
-        "Saldo a pagar (R$)",
-    ]
-    ws.append(cabecalho)
-    pessoas = dict(PESSOAS)
-    for linha, numero in enumerate(range(1, 31), start=2):
-        ws.cell(linha, 1, numero)
-        ws.cell(linha, 2, pessoas.get(numero, ""))
-        ws.cell(linha, 5, f'=IF(B{linha}="","",COUNTIF(ITENS!$M$2:$M$181,A{linha}))')
-        ws.cell(linha, 6, f'=IF(B{linha}="","",COUNTIFS(ITENS!$M$2:$M$181,A{linha},ITENS!$O$2:$O$181,"X"))')
-        ws.cell(linha, 7, f'=IF(B{linha}="","",{VALOR_ITEM})')
-        ws.cell(linha, 8, f'=IF(B{linha}="","",F{linha}*G{linha})')
-        ws.cell(linha, 9, f'=IF(B{linha}="","",COUNTIFS(ITENS!$M$2:$M$181,A{linha},ITENS!$O$2:$O$181,"X",ITENS!$T$2:$T$181,"X")*{VALOR_ITEM})')
-        ws.cell(linha, 10, f'=IF(B{linha}="","",H{linha}-I{linha})')
-
-    tabela = Table(displayName="TabelaPessoas", ref="A1:J31")
-    tabela.tableStyleInfo = TableStyleInfo(name="TableStyleMedium4", showRowStripes=True)
-    ws.add_table(tabela)
-    ws.freeze_panes = "A2"
-    estilizar_cabecalho(ws)
-    larguras = [8, 24, 25, 30, 18, 16, 21, 21, 20, 21]
-    for indice, largura in enumerate(larguras, start=1):
-        ws.column_dimensions[chr(64 + indice)].width = largura
-    for linha in range(2, 32):
-        for coluna in range(7, 11):
-            ws.cell(linha, coluna).number_format = 'R$ #,##0.00'
-
-
-def criar_itens(wb):
-    ws = wb.create_sheet("ITENS", 1)
-    ws.append(COLUNAS_ITENS)
+def criar_itens(workbook, formatos):
+    ws = workbook.add_worksheet("ITENS")
     metadados_2025 = carregar_metadados_2025()
-    linha = 2
+    linha = 1
 
     for indice_simulado, (nome, espelho, pasta, ano) in enumerate(SIMULADOS, start=1):
         for numero in range(1, 91):
+            excel = linha + 1
             dia = 1 if numero <= 45 else 2
             dados = metadados_2025.get(numero, {}) if ano == 2025 else {}
             valores = [
@@ -191,72 +142,119 @@ def criar_itens(wb):
                 "",
                 "",
                 "",
-                f'=IFERROR(VLOOKUP(M{linha},PESSOAS!$A$2:$B$31,2,FALSE),"")',
-                "",
-                f"simulados/{pasta}/questoes/Q{numero:03d}/",
-                "",
-                "",
-                f'=IF(O{linha}="X",{VALOR_ITEM},0)',
-                "",
-                "",
             ]
-            ws.append(valores)
+            for coluna, valor in enumerate(valores):
+                ws.write(linha, coluna, valor, formatos["celula"])
+
+            ws.write_formula(
+                linha,
+                13,
+                f'=IFERROR(VLOOKUP(M{excel},PESSOAS!$A$2:$B$31,2,FALSE),"")',
+                formatos["celula"],
+                "",
+            )
+            ws.insert_checkbox(linha, 14, False, formatos["checkbox"])
+            ws.write(linha, 15, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["celula"])
+            ws.insert_checkbox(linha, 16, False, formatos["checkbox"])
+            ws.write_blank(linha, 17, None, formatos["celula"])
+            ws.write_formula(
+                linha, 18, f"=IF(O{excel},{VALOR_ITEM},0)", formatos["dinheiro"], 0
+            )
+            ws.insert_checkbox(linha, 19, False, formatos["checkbox"])
+            ws.write_blank(linha, 20, None, formatos["celula"])
             linha += 1
 
-    fim = ws.max_row
-    tabela = Table(displayName="TabelaItens", ref=f"A1:U{fim}")
-    tabela.tableStyleInfo = TableStyleInfo(name="TableStyleMedium2", showRowStripes=True)
-    ws.add_table(tabela)
-    ws.freeze_panes = "F2"
-    ws.auto_filter.ref = tabela.ref
-    estilizar_cabecalho(ws)
+    ws.add_table(
+        0,
+        0,
+        180,
+        20,
+        {
+            "name": "TabelaItens",
+            "style": "Table Style Medium 2",
+            "columns": [{"header": coluna} for coluna in COLUNAS_ITENS],
+        },
+    )
+    ws.freeze_panes(1, 5)
+    ws.set_row(0, 38)
+    larguras = [21, 14, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 9, 42, 10, 12, 20, 9, 35]
+    for coluna, largura in enumerate(larguras):
+        ws.set_column(coluna, coluna, largura)
 
-    larguras = [21, 14, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 13, 42, 15, 12, 20, 12, 35]
-    for indice, largura in enumerate(larguras, start=1):
-        letra = ws.cell(1, indice).column_letter
-        ws.column_dimensions[letra].width = largura
-    for cells in ws.iter_rows(min_row=2, max_row=fim):
-        for celula in cells:
-            celula.alignment = Alignment(wrap_text=True, vertical="top")
-        cells[18].number_format = 'R$ #,##0.00'
+    ws.data_validation(1, 8, 180, 8, {"validate": "integer", "criteria": "between", "minimum": 0, "maximum": 10})
+    ws.data_validation(1, 9, 180, 9, {"validate": "list", "source": ["Sim", "Não"]})
+    ws.data_validation(1, 11, 180, 11, {"validate": "list", "source": ["Sim", "Não"]})
+    ws.data_validation(1, 12, 180, 12, {"validate": "integer", "criteria": "between", "minimum": 1, "maximum": 99})
+    ws.conditional_format(1, 0, 180, 20, {"type": "formula", "criteria": "=$O2=TRUE", "format": formatos["verde"]})
+    ws.conditional_format(1, 12, 180, 13, {"type": "formula", "criteria": '=AND($M2="",$O2=FALSE)', "format": formatos["amarelo"]})
 
-    lista_x = DataValidation(type="list", formula1='"X"', allow_blank=True)
-    lista_sim_nao = DataValidation(type="list", formula1='"Sim,Não"', allow_blank=True)
-    nivel = DataValidation(type="whole", operator="between", formula1="0", formula2="10", allow_blank=True)
-    numero_criador = DataValidation(type="whole", operator="between", formula1="1", formula2="99", allow_blank=True)
-    for validacao in (lista_x, lista_sim_nao, nivel, numero_criador):
-        ws.add_data_validation(validacao)
-    for intervalo in (f"O2:O{fim}", f"Q2:Q{fim}", f"T2:T{fim}"):
-        lista_x.add(intervalo)
-    for intervalo in (f"J2:J{fim}", f"L2:L{fim}"):
-        lista_sim_nao.add(intervalo)
-    nivel.add(f"I2:I{fim}")
-    numero_criador.add(f"M2:M{fim}")
 
-    verde = PatternFill("solid", fgColor="D9EAD3")
-    amarelo = PatternFill("solid", fgColor="FFF2CC")
-    ws.conditional_formatting.add(f"A2:U{fim}", FormulaRule(formula=['$O2="X"'], fill=verde))
-    ws.conditional_formatting.add(f"M2:N{fim}", FormulaRule(formula=['AND($M2="",$O2<>"X")'], fill=amarelo))
+def criar_pessoas(workbook, formatos):
+    ws = workbook.add_worksheet("PESSOAS")
+    cabecalho = [
+        "Nº",
+        "Nome",
+        "Contato",
+        "Chave/forma de pagamento",
+        "Itens atribuídos",
+        "Itens feitos",
+        "Valor por item (R$)",
+        "Total devido (R$)",
+        "Total pago (R$)",
+        "Saldo a pagar (R$)",
+    ]
+    pessoas = dict(PESSOAS)
+    for linha, numero in enumerate(range(1, 31), start=1):
+        excel = linha + 1
+        nome = pessoas.get(numero, "")
+        ws.write_number(linha, 0, numero, formatos["celula"])
+        ws.write(linha, 1, nome, formatos["celula"])
+        ws.write_blank(linha, 2, None, formatos["celula"])
+        ws.write_blank(linha, 3, None, formatos["celula"])
+        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$M$2:$M$181,A{excel}))', formatos["celula"], "")
+        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE))', formatos["celula"], "")
+        ws.write_formula(linha, 6, f'=IF(B{excel}="","",{VALOR_ITEM})', formatos["dinheiro"], "")
+        ws.write_formula(linha, 7, f'=IF(B{excel}="","",F{excel}*G{excel})', formatos["dinheiro"], "")
+        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE,ITENS!$T$2:$T$181,TRUE)*{VALOR_ITEM})', formatos["dinheiro"], "")
+        ws.write_formula(linha, 9, f'=IF(B{excel}="","",H{excel}-I{excel})', formatos["dinheiro"], "")
+
+    ws.add_table(
+        0,
+        0,
+        30,
+        9,
+        {
+            "name": "TabelaPessoas",
+            "style": "Table Style Medium 4",
+            "columns": [{"header": coluna} for coluna in cabecalho],
+        },
+    )
+    ws.freeze_panes(1, 0)
+    ws.set_row(0, 38)
+    larguras = [8, 24, 25, 30, 18, 16, 21, 21, 20, 21]
+    for coluna, largura in enumerate(larguras):
+        ws.set_column(coluna, coluna, largura)
 
 
 def main():
-    wb = Workbook()
-    criar_instrucoes(wb)
-    criar_itens(wb)
-    criar_pessoas(wb)
-    wb.calculation.fullCalcOnLoad = True
-    wb.calculation.forceFullCalc = True
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    wb.save(OUTPUT)
+    workbook = xlsxwriter.Workbook(OUTPUT)
+    formatos = criar_formatos(workbook)
+    criar_instrucoes(workbook, formatos)
+    criar_itens(workbook, formatos)
+    criar_pessoas(workbook, formatos)
+    workbook.close()
 
-    teste = load_workbook(OUTPUT, data_only=False)
-    assert teste.sheetnames == ["COMO USAR", "ITENS", "PESSOAS"]
-    assert teste["ITENS"].max_row == 181
-    assert teste["ITENS"]["C2"].value == "SSA 1 — Processo 2025"
-    assert teste["ITENS"]["C92"].value == "SSA 1 — Processo 2024"
-    assert teste["ITENS"]["S2"].value == '=IF(O2="X",30,0)'
+    with zipfile.ZipFile(OUTPUT) as arquivo:
+        nomes = set(arquivo.namelist())
+        assert "xl/featurePropertyBag/featurePropertyBag.xml" in nomes
+        planilha_itens = arquivo.read("xl/worksheets/sheet2.xml")
+        assert b"Checkbox" in arquivo.read("xl/featurePropertyBag/featurePropertyBag.xml")
+        assert b"<c r=\"O2\"" in planilha_itens
+        assert b"<c r=\"C2\"" in planilha_itens
+
     print(f"Criado e validado: {OUTPUT}")
-    print("180 itens | valor fixo: R$ 30 | conclusão marcada com X")
+    print("540 checkboxes clicáveis | 180 itens | valor fixo: R$ 30")
 
 
 if __name__ == "__main__":
