@@ -26,3 +26,7 @@ Questões: `SSA{fase}_SIM{nn}_Q{nnn}_{disciplina}_v{nn}_{status}.{ext}`.
 Status permitidos: `planejada`, `atribuida`, `em_elaboracao`, `recebida`, `em_revisao`, `devolvida`, `corrigida`, `aprovada`, `diagramada`, `conferida`, `finalizada`, `substituida`, `cancelada`.
 
 Não usar nomes como `final2`, `agora_final` ou `versao_certa`.
+
+## Convenção de prints dos espelhos
+
+Usar `NN_materia_ssaFase_ANO.png`, com número global do item e ano do processo seletivo. Exemplo: `08_portugues_ssa1_2025.png`. Usar matérias em minúsculas, sem espaços e sem acentos para compatibilidade entre Windows, Git e Google Drive. O mesmo nome deve aparecer na planilha de controle.

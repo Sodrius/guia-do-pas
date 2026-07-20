@@ -76,8 +76,7 @@ def carregar_metadados_2025():
                 "materia": MAPA_MATERIAS.get(
                     linha["classificacao_principal"], linha["classificacao_principal"]
                 ),
-                "print": "corpus/processed/ssa_upe/ssa1/processo_2025/"
-                + linha["arquivo_imagem"],
+                "print": Path(linha["arquivo_imagem"]).name,
             }
     return resultado
 
@@ -89,10 +88,29 @@ def criar_formatos(workbook):
         ),
         "texto": workbook.add_format({"text_wrap": True, "valign": "top"}),
         "celula": workbook.add_format({"text_wrap": True, "valign": "top"}),
+        "entrada": workbook.add_format(
+            {"text_wrap": True, "valign": "top", "bg_color": "#FFF2CC"}
+        ),
+        "referencia": workbook.add_format(
+            {"text_wrap": True, "valign": "top", "bg_color": "#D9EAF7"}
+        ),
+        "automatico": workbook.add_format(
+            {"text_wrap": True, "valign": "top", "bg_color": "#E7E6E6"}
+        ),
+        "automatico_dinheiro": workbook.add_format(
+            {
+                "num_format": 'R$ #,##0.00',
+                "text_wrap": True,
+                "valign": "top",
+                "bg_color": "#E7E6E6",
+            }
+        ),
         "dinheiro": workbook.add_format(
             {"num_format": 'R$ #,##0.00', "text_wrap": True, "valign": "top"}
         ),
-        "checkbox": workbook.add_format({"align": "center", "valign": "vcenter"}),
+        "checkbox": workbook.add_format(
+            {"align": "center", "valign": "vcenter", "bg_color": "#D9EAD3"}
+        ),
         "verde": workbook.add_format({"bg_color": "#D9EAD3"}),
         "amarelo": workbook.add_format({"bg_color": "#FFF2CC"}),
     }
@@ -109,6 +127,7 @@ def criar_instrucoes(workbook, formatos):
         "4. No Google Planilhas, execute uma vez o configurador fornecido em templates/google_sheets.",
         "5. Cada caixa Feito marcada soma R$ 30 para o criador. Obra ou imagem não altera o valor.",
         "6. Cadastre ou altere números, nomes e pagamento na aba PESSOAS.",
+        "7. Cores: amarelo = preencher; verde = clicar; azul/cinza = referência ou cálculo automático.",
     ]
     for linha, texto in enumerate(instrucoes, start=2):
         ws.merge_range(linha, 0, linha, 5, texto, formatos["texto"])
@@ -121,14 +140,14 @@ def criar_itens(workbook, formatos):
     metadados_2025 = carregar_metadados_2025()
     linha = 1
 
-    for indice_simulado, (nome, espelho, pasta, ano) in enumerate(SIMULADOS, start=1):
+    for indice_simulado, (_nome, espelho, pasta, ano) in enumerate(SIMULADOS, start=1):
         for numero in range(1, 91):
             excel = linha + 1
             dia = 1 if numero <= 45 else 2
             dados = metadados_2025.get(numero, {}) if ano == 2025 else {}
             valores = [
-                f"SSA1-SIM{indice_simulado:02d}-Q{numero:03d}",
-                nome,
+                f"S{indice_simulado}-Q{numero:02d}",
+                indice_simulado,
                 espelho,
                 dia,
                 numero,
@@ -142,24 +161,25 @@ def criar_itens(workbook, formatos):
                 "",
             ]
             for coluna, valor in enumerate(valores):
-                ws.write(linha, coluna, valor, formatos["celula"])
+                formato = formatos["referencia"] if coluna <= 5 else formatos["entrada"]
+                ws.write(linha, coluna, valor, formato)
 
             ws.write_formula(
                 linha,
                 13,
                 f'=IFERROR(VLOOKUP(M{excel},PESSOAS!$A$2:$B$31,2,FALSE),"")',
-                formatos["celula"],
+                formatos["automatico"],
                 "",
             )
             ws.write_boolean(linha, 14, False, formatos["checkbox"])
-            ws.write(linha, 15, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["celula"])
+            ws.write(linha, 15, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["entrada"])
             ws.write_boolean(linha, 16, False, formatos["checkbox"])
-            ws.write_blank(linha, 17, None, formatos["celula"])
+            ws.write_blank(linha, 17, None, formatos["entrada"])
             ws.write_formula(
-                linha, 18, f"=IF(O{excel},{VALOR_ITEM},0)", formatos["dinheiro"], 0
+                linha, 18, f"=IF(O{excel},{VALOR_ITEM},0)", formatos["automatico_dinheiro"], 0
             )
             ws.write_boolean(linha, 19, False, formatos["checkbox"])
-            ws.write_blank(linha, 20, None, formatos["celula"])
+            ws.write_blank(linha, 20, None, formatos["entrada"])
             linha += 1
 
     ws.add_table(
@@ -205,16 +225,16 @@ def criar_pessoas(workbook, formatos):
     for linha, numero in enumerate(range(1, 31), start=1):
         excel = linha + 1
         nome = pessoas.get(numero, "")
-        ws.write_number(linha, 0, numero, formatos["celula"])
-        ws.write(linha, 1, nome, formatos["celula"])
-        ws.write_blank(linha, 2, None, formatos["celula"])
-        ws.write_blank(linha, 3, None, formatos["celula"])
-        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$M$2:$M$181,A{excel}))', formatos["celula"], "")
-        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE))', formatos["celula"], "")
-        ws.write_formula(linha, 6, f'=IF(B{excel}="","",{VALOR_ITEM})', formatos["dinheiro"], "")
-        ws.write_formula(linha, 7, f'=IF(B{excel}="","",F{excel}*G{excel})', formatos["dinheiro"], "")
-        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE,ITENS!$T$2:$T$181,TRUE)*{VALOR_ITEM})', formatos["dinheiro"], "")
-        ws.write_formula(linha, 9, f'=IF(B{excel}="","",H{excel}-I{excel})', formatos["dinheiro"], "")
+        ws.write_number(linha, 0, numero, formatos["entrada"])
+        ws.write(linha, 1, nome, formatos["entrada"])
+        ws.write_blank(linha, 2, None, formatos["entrada"])
+        ws.write_blank(linha, 3, None, formatos["entrada"])
+        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$M$2:$M$181,A{excel}))', formatos["automatico"], "")
+        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 6, f'=IF(B{excel}="","",{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 7, f'=IF(B{excel}="","",F{excel}*G{excel})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE,ITENS!$T$2:$T$181,TRUE)*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 9, f'=IF(B{excel}="","",H{excel}-I{excel})', formatos["automatico_dinheiro"], "")
 
     ws.add_table(
         0,

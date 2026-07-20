@@ -15,11 +15,25 @@ Dentro dela, usar quando necessário:
 
 ## Nomes
 
-Formato-base: `SSA1_SIM01_Q001_matematica_v01_recebida.docx`.
+Formato-base: `S1-Q01_matematica_v01_recebida.docx`.
 
 Ao corrigir, aumentar a versão. Não sobrescrever silenciosamente e não usar `final2`, `agora_final` ou equivalentes.
 
-O caminho da pasta fixa já aparece na coluna `Pasta sistemática` da planilha de controle. A coluna `Arquivo da questão` deve apontar para a versão vigente.
+O caminho da pasta fixa aparece na coluna `Arquivo da questão pronta` da planilha de controle. No Google Planilhas, essa célula deve ser substituída pelo link do Google Doc ou da pasta que contém a versão vigente.
+
+## Montagem recomendada
+
+Cada questão deve ser entregue em um único documento de trabalho com: enunciado, alternativas A–E, gabarito, resolução, fontes e indicação dos arquivos de imagem. Imagens editáveis permanecem na subpasta `imagens/`.
+
+Na planilha, o fluxo mínimo é:
+
+1. preencher o número do criador;
+2. inserir o link do documento em `Arquivo da questão pronta`;
+3. marcar `Feito` quando o pacote estiver completo;
+4. revisar o documento e marcar `Revisado` somente após aprovação;
+5. montar o caderno apenas com itens revisados.
+
+Isso mantém a planilha leve e concentra o conteúdo real da questão em um documento próprio e versionável.
 
 ## Regra importante
 

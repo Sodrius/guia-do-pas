@@ -37,3 +37,10 @@
 - **Responsável:** coordenador do projeto.
 - **Impacto:** cada item marcado como feito gera automaticamente R$ 30 para o criador; obra ou imagem não altera o valor.
 - **Revisão futura:** valor e campos poderão ser alterados se o modelo de remuneração ou o fluxo de revisão mudar.
+
+## 2026-07-20 — Identificação visual e nomes duráveis
+
+- **Decisão:** usar IDs curtos (`S1-Q01`), números `1` e `2` na coluna de simulado e prints no padrão `NN_materia_ssaFase_ANO.png`.
+- **Motivo:** facilitar busca, leitura e uso recorrente no Google Planilhas e no Google Drive.
+- **Impacto:** amarelo indica entrada manual, verde indica checkbox e azul/cinza indica referência ou cálculo que não deve ser alterado.
+- **Revisão futura:** manter a convenção para novos simulados, fases e edições; alterar apenas por migração registrada.

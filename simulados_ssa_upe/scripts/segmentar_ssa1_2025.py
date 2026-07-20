@@ -25,7 +25,7 @@ PDFS = {
 
 DAY1 = {
     **{n: "lingua_portuguesa" for n in range(1, 12)},
-    **{n: "artes" for n in range(12, 15)},
+    **{n: "arte" for n in range(12, 15)},
     **{n: "educacao_fisica" for n in range(15, 20)},
     **{n: "lingua_estrangeira" for n in range(20, 24)},
     24: "geografia", 25: "geografia", 26: "historia", 27: "sociologia",
@@ -43,6 +43,10 @@ DAY2 = {
     35: "fisica", 36: "biologia", 37: "fisica", 38: "quimica",
     39: "biologia", 40: "quimica", 41: "fisica", 42: "quimica",
     43: "biologia", 44: "fisica", 45: "biologia",
+}
+
+NOMES_ARQUIVO = {
+    "lingua_portuguesa": "portugues",
 }
 
 
@@ -162,7 +166,8 @@ def main():
                 if i + 1 < len(variants): y += 18
             global_n = local if day == 1 else local + 45
             disc = mapping[local]
-            name = f"dia_{day}_q_{global_n:02d}_{disc}.png"
+            disc_arquivo = NOMES_ARQUIVO.get(disc, disc)
+            name = f"{global_n:02d}_{disc_arquivo}_ssa1_2025.png"
             image.save(OUT / name, optimize=True)
             rows.append({
                 "processo_seletivo": "SSA/UPE", "fase": "SSA 1",
