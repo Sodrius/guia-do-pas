@@ -21,3 +21,11 @@
 - **Motivo:** a necessidade imediata é compreender o trabalho, recrutar elaboradores e distribuir demandas.
 - **Impacto:** revisões ocorrerão continuamente e prazos de elaboradores serão definidos na matriz de cada simulado.
 - **Revisão futura:** quando datas comerciais/editoriais forem definidas.
+
+## 2026-07-20 — Espelhos dos dois primeiros simulados
+
+- **Decisão:** o Simulado 1 do SSA 1 usa como espelho a prova do processo 2025; o Simulado 2 usa a prova do processo 2024.
+- **Motivo:** manter uma correspondência explícita, item a item, entre cada simulado autoral e a edição oficial de referência.
+- **Responsável:** coordenador do projeto.
+- **Impacto:** as 90 linhas de cada simulado na planilha operacional já registram edição, dia e número da questão-espelho.
+- **Revisão futura:** somente se o coordenador substituir formalmente alguma das provas de referência.

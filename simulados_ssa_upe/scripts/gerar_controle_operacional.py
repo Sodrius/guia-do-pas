@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "templates" / "controle_operacional_ssa1.xlsx"
 
 SIMULADOS = ("simulado_01_ssa1", "simulado_02_ssa1")
+ESPELHOS = {
+    "simulado_01_ssa1": "SSA 1 — Processo 2025 (aplicação 2024)",
+    "simulado_02_ssa1": "SSA 1 — Processo 2024 (aplicação 2023)",
+}
 ELABORADORES_INICIAIS = (
     "Arthur Cortizo",
     "Daniel Amorim",
@@ -34,13 +38,13 @@ HEADERS = [
     "Conteúdo",
     "Subconteúdo",
     "Habilidade",
-    "Dificuldade",
+    "Nível do item (0 a 10)",
     "Edição do espelho",
     "Dia do espelho",
     "Nº do espelho",
     "Arquivo/print do espelho",
     "Justificativa do espelho",
-    "Obra obrigatória?",
+    "Tem obra?",
     "Obra",
     "Tipo de obra",
     "Como a obra entra no item",
@@ -49,11 +53,11 @@ HEADERS = [
     "Imagem autoral?",
     "Responsável pela imagem",
     "Status da imagem",
-    "Elaborador",
+    "Criador do item",
     "Data de atribuição",
     "Prazo",
     "Status de produção",
-    "Recebido?",
+    "Item feito?",
     "Data de recebimento",
     "Versão vigente",
     "Arquivo da questão",
@@ -91,7 +95,7 @@ LISTAS = {
         "Física", "Geografia", "História", "Inglês", "Literatura",
         "Matemática", "Português", "Química", "Interdisciplinar",
     ],
-    "dificuldades": ["Fácil", "Média", "Difícil", "A definir"],
+    "niveis": list(range(0, 11)),
     "sim_nao": ["Sim", "Não", "A definir"],
     "tipos_obra": [
         "Artes cênicas", "Artes visuais", "Livro/ensaio", "Literatura",
@@ -141,8 +145,8 @@ def create_readme(wb):
         "Arquivo permanente do Guia do PAS. Os 180 itens iniciais correspondem a dois simulados SSA 1 de 90 questões.",
     )
     instructions = [
-        ("1. ITENS", "Uma linha por questão. Use filtros para localizar não atribuídas, atrasadas, imagens pendentes, recebidas e aprovadas."),
-        ("2. ESPELHO", "Registre edição, dia, número e caminho do print. Obra e imagem são campos separados."),
+        ("1. ITENS", "Uma linha por questão. As colunas Criador do item, Nível do item (0 a 10), Tem obra? e Item feito? permitem controlar rapidamente a produção."),
+        ("2. ESPELHO", "Simulado 1 usa o SSA 1 do processo 2025; Simulado 2 usa o SSA 1 do processo 2024. Obra e imagem são campos separados."),
         ("3. ELABORADORES", "Cadastre contato, dados de pagamento e valores-padrão. A lista alimenta os menus da aba ITENS."),
         ("4. PAGAMENTOS", "Resume quantidade atribuída, recebida e aprovada, total previsto, liberado e pago por pessoa."),
         ("5. ARQUIVOS", "Cada item tem pasta própria: simulados/<simulado>/questoes/Qxxx/. Não use nomes como final2.docx."),
@@ -214,14 +218,16 @@ def create_items(wb):
                 "Fase": "SSA1",
                 "Dia": day,
                 "Questão": number,
-                "Dificuldade": "A definir",
-                "Edição do espelho": "SSA 1/2025 (Processo 2025; aplicação 2024)",
-                "Obra obrigatória?": "A definir",
+                "Nível do item (0 a 10)": "",
+                "Edição do espelho": ESPELHOS[simulado],
+                "Dia do espelho": day,
+                "Nº do espelho": number,
+                "Tem obra?": "A definir",
                 "Imagem necessária?": "A definir",
                 "Imagem autoral?": "A definir",
                 "Status da imagem": "Não se aplica",
                 "Status de produção": "Planejada",
-                "Recebido?": "Não",
+                "Item feito?": "Não",
                 "Versão vigente": "01",
                 "Resolução recebida?": "Não",
                 "Fontes recebidas?": "Não",
@@ -268,11 +274,11 @@ def create_items(wb):
     validation_map = {
         "Simulado": "simulados", "Fase": "fases", "Dia": "dias", "Área": "areas",
         "Matéria principal": "materias", "Matéria secundária": "materias",
-        "Dificuldade": "dificuldades", "Dia do espelho": "dias",
-        "Obra obrigatória?": "sim_nao", "Tipo de obra": "tipos_obra",
+        "Nível do item (0 a 10)": "niveis", "Dia do espelho": "dias",
+        "Tem obra?": "sim_nao", "Tipo de obra": "tipos_obra",
         "Imagem necessária?": "sim_nao", "Imagem autoral?": "sim_nao",
-        "Status da imagem": "status_imagem", "Elaborador": "elaboradores",
-        "Status de produção": "status_producao", "Recebido?": "sim_nao",
+        "Status da imagem": "status_imagem", "Criador do item": "elaboradores",
+        "Status de produção": "status_producao", "Item feito?": "sim_nao",
         "Gabarito": "gabaritos", "Resolução recebida?": "sim_nao",
         "Fontes recebidas?": "sim_nao", "Status da revisão": "status_revisao",
         "Gravidade da pendência": "gravidades", "Originalidade conferida?": "sim_nao",
@@ -312,7 +318,7 @@ def create_people(wb):
 def create_payments(wb, items_end_row):
     ws = wb.create_sheet("PAGAMENTOS")
     headers = [
-        "Elaborador", "Itens atribuídos", "Itens recebidos", "Itens aprovados",
+        "Criador do item", "Itens atribuídos", "Itens feitos", "Itens aprovados",
         "Imagens aprovadas", "Total previsto (R$)", "Total liberado (R$)",
         "Total marcado como pago (R$)", "Saldo liberado a pagar (R$)", "Observações",
     ]
@@ -345,7 +351,7 @@ def create_dashboard(wb, items_end_row):
         ("Total de itens", f"=COUNTA(ITENS!A2:A{items_end_row})"),
         ("Não atribuídos", f'=COUNTIF(ITENS!AE2:AE{items_end_row},"Não atribuída")+COUNTIF(ITENS!AB2:AB{items_end_row},"")'),
         ("Em elaboração", f'=COUNTIF(ITENS!AE2:AE{items_end_row},"Em elaboração")'),
-        ("Recebidos", f'=COUNTIF(ITENS!AF2:AF{items_end_row},"Sim")'),
+        ("Itens feitos", f'=COUNTIF(ITENS!AF2:AF{items_end_row},"Sim")'),
         ("Aguardando revisão", f'=COUNTIF(ITENS!AN2:AN{items_end_row},"Não iniciada")-COUNTIF(ITENS!AF2:AF{items_end_row},"Não")'),
         ("Correção solicitada", f'=COUNTIF(ITENS!AN2:AN{items_end_row},"Correção solicitada")'),
         ("Aprovados", f'=COUNTIF(ITENS!AN2:AN{items_end_row},"Aprovada")'),
