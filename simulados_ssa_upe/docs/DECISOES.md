@@ -29,3 +29,11 @@
 - **Responsável:** coordenador do projeto.
 - **Impacto:** as 90 linhas de cada simulado na planilha operacional já registram edição, dia e número da questão-espelho.
 - **Revisão futura:** somente se o coordenador substituir formalmente alguma das provas de referência.
+
+## 2026-07-20 — Controle simplificado e remuneração
+
+- **Decisão:** manter uma planilha curta, com identificação item a item do espelho, criadores identificados por número e conclusão marcada apenas com `X`.
+- **Motivo:** permitir distribuição e acompanhamento rápidos, sem burocracia desnecessária durante o recrutamento e a produção.
+- **Responsável:** coordenador do projeto.
+- **Impacto:** cada item marcado como feito gera automaticamente R$ 30 para o criador; obra ou imagem não altera o valor.
+- **Revisão futura:** valor e campos poderão ser alterados se o modelo de remuneração ou o fluxo de revisão mudar.
