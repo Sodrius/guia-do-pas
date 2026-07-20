@@ -1,0 +1,11 @@
+ano_processo,dia,questoes,duracao_horas,alternativas,disciplinas_e_faixas,questoes_nulas_gabarito_definitivo,quantidade_nulas,status_caderno_local,base_verificacao
+2017,1,44,4,5,"Língua Portuguesa 1-12; Matemática 13-22; Física 23-32; Língua Estrangeira 33-38; Filosofia 39-44","18;27;32",3,validado,"caderno oficial local + gabarito definitivo oficial local"
+2017,2,46,4,5,"Biologia 1-10; Química 11-20; História 21-30; Geografia 31-40; Sociologia 41-46","1;9;23;24",4,validado,"caderno oficial local + gabarito definitivo oficial indexado"
+2018,1,44,4,5,"Língua Portuguesa 1-12; Matemática 13-22; Física 23-32; Língua Estrangeira 33-38; Filosofia 39-44","2;12;31",3,validado,"caderno oficial local + gabarito definitivo oficial indexado"
+2018,2,46,4,5,"Biologia 1-10; Química 11-20; História 21-30; Geografia 31-40; Sociologia 41-46",45,1,validado,"caderno oficial local + gabarito definitivo oficial indexado"
+2019,1,44,4,5,"Língua Portuguesa 1-12; Matemática 13-22; Física 23-32; Língua Estrangeira 33-38; Filosofia 39-44","12;28",2,pendente,"manual e gabarito definitivo oficiais indexados; caderno local pendente"
+2019,2,46,4,5,"Biologia 1-10; Química 11-20; História 21-30; Geografia 31-40; Sociologia 41-46","",0,pendente,"manual e gabarito definitivo oficiais indexados; caderno local pendente"
+2020,1,44,4,5,"Língua Portuguesa 1-12; Matemática 13-22; Física 23-32; Língua Estrangeira 33-38; Filosofia 39-44","19;27;30",3,parcial,"manual e gabarito definitivo oficiais indexados; caderno local .part"
+2020,2,46,4,5,"Biologia 1-10; Química 11-20; História 21-30; Geografia 31-40; Sociologia 41-46","",0,parcial,"manual e gabarito definitivo oficiais indexados; caderno local .part"
+2021,1,44,4,5,"Língua Portuguesa 1-12; Matemática 13-22; Física 23-32; Língua Estrangeira 33-38; Filosofia 39-44","25;43",2,parcial,"manual, recursos e gabarito definitivo atualizado oficiais indexados; caderno local .part"
+2021,2,46,4,5,"Biologia 1-10; Química 11-20; História 21-30; Geografia 31-40; Sociologia 41-46","22;29;41",3,parcial,"manual, recursos e gabarito definitivo atualizado oficiais indexados; caderno local .part"

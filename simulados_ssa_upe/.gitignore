@@ -1,0 +1,21 @@
+# Temporários e saídas locais
+*.tmp
+*.part
+*.download
+*.download.*
+*.tmp_download
+*.ranges/
+*.chunk
+__pycache__/
+*.pyc
+corpus/processed/*_test.png
+~$*
+.DS_Store
+Thumbs.db
+
+# Derivados reconstruíveis grandes
+corpus/processed/_cache/
+
+# Credenciais e configurações locais
+.env
+*.secrets.*
