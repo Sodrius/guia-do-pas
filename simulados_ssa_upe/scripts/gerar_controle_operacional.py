@@ -43,7 +43,6 @@ COLUNAS_ITENS = [
     "Revisado",
     "Gabarito",
     "Valor devido (R$)",
-    "Pago",
     "Observações",
 ]
 
@@ -125,7 +124,7 @@ def criar_instrucoes(workbook, formatos):
         "3. Digite o Nº do criador. O nome aparecerá automaticamente.",
         "4. No Google Planilhas, execute uma vez o configurador fornecido em templates/google_sheets.",
         "5. Cada caixa Feito marcada soma R$ 30 para o criador. Obra ou imagem não altera o valor.",
-        "6. Cadastre ou altere números, nomes e pagamento na aba PESSOAS.",
+        "6. Na aba PESSOAS, marque Pago S1 ou Pago S2 quando quitar o simulado inteiro.",
         "7. Cores: amarelo = preencher; verde = clicar; azul/cinza = referência ou cálculo automático.",
     ]
     for linha, texto in enumerate(instrucoes, start=2):
@@ -176,15 +175,14 @@ def criar_itens(workbook, formatos):
             ws.write_formula(
                 linha, 17, f"=IF(N{excel},{VALOR_ITEM},0)", formatos["automatico_dinheiro"], 0
             )
-            ws.write_boolean(linha, 18, False, formatos["checkbox"])
-            ws.write_blank(linha, 19, None, formatos["entrada"])
+            ws.write_blank(linha, 18, None, formatos["entrada"])
             linha += 1
 
     ws.add_table(
         0,
         0,
         180,
-        19,
+        18,
         {
             "name": "TabelaItens",
             "style": "Table Style Medium 2",
@@ -193,7 +191,7 @@ def criar_itens(workbook, formatos):
     )
     ws.freeze_panes(1, 4)
     ws.set_row(0, 38)
-    larguras = [21, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 9, 42, 10, 12, 20, 9, 35]
+    larguras = [21, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 9, 42, 10, 12, 20, 35]
     for coluna, largura in enumerate(larguras):
         ws.set_column(coluna, coluna, largura)
 
@@ -201,7 +199,7 @@ def criar_itens(workbook, formatos):
     ws.data_validation(1, 8, 180, 8, {"validate": "list", "source": ["Sim", "Não"]})
     ws.data_validation(1, 10, 180, 10, {"validate": "list", "source": ["Sim", "Não"]})
     ws.data_validation(1, 11, 180, 11, {"validate": "integer", "criteria": "between", "minimum": 1, "maximum": 99})
-    ws.conditional_format(1, 0, 180, 19, {"type": "formula", "criteria": "=$N2=TRUE", "format": formatos["verde"]})
+    ws.conditional_format(1, 0, 180, 18, {"type": "formula", "criteria": "=$N2=TRUE", "format": formatos["verde"]})
     ws.conditional_format(1, 11, 180, 12, {"type": "formula", "criteria": '=AND($L2="",$N2=FALSE)', "format": formatos["amarelo"]})
 
 
@@ -212,9 +210,12 @@ def criar_pessoas(workbook, formatos):
         "Nome",
         "Contato",
         "Chave/forma de pagamento",
-        "Itens atribuídos",
-        "Itens feitos",
-        "Valor por item (R$)",
+        "Itens feitos S1",
+        "Valor S1 (R$)",
+        "Pago S1",
+        "Itens feitos S2",
+        "Valor S2 (R$)",
+        "Pago S2",
         "Total devido (R$)",
         "Total pago (R$)",
         "Saldo a pagar (R$)",
@@ -227,18 +228,21 @@ def criar_pessoas(workbook, formatos):
         ws.write(linha, 1, nome, formatos["entrada"])
         ws.write_blank(linha, 2, None, formatos["entrada"])
         ws.write_blank(linha, 3, None, formatos["entrada"])
-        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$L$2:$L$181,A{excel}))', formatos["automatico"], "")
-        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
-        ws.write_formula(linha, 6, f'=IF(B{excel}="","",{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 7, f'=IF(B{excel}="","",F{excel}*G{excel})', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$N$2:$N$181,TRUE,ITENS!$S$2:$S$181,TRUE)*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 9, f'=IF(B{excel}="","",H{excel}-I{excel})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"S1-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 5, f'=IF(B{excel}="","",E{excel}*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
+        ws.write_boolean(linha, 6, False, formatos["checkbox"])
+        ws.write_formula(linha, 7, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$A$2:$A$181,"S2-*",ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 8, f'=IF(B{excel}="","",H{excel}*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
+        ws.write_boolean(linha, 9, False, formatos["checkbox"])
+        ws.write_formula(linha, 10, f'=IF(B{excel}="","",F{excel}+I{excel})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 11, f'=IF(B{excel}="","",IF(G{excel},F{excel},0)+IF(J{excel},I{excel},0))', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 12, f'=IF(B{excel}="","",K{excel}-L{excel})', formatos["automatico_dinheiro"], "")
 
     ws.add_table(
         0,
         0,
         30,
-        9,
+        12,
         {
             "name": "TabelaPessoas",
             "style": "Table Style Medium 4",
@@ -247,7 +251,7 @@ def criar_pessoas(workbook, formatos):
     )
     ws.freeze_panes(1, 0)
     ws.set_row(0, 38)
-    larguras = [8, 24, 25, 30, 18, 16, 21, 21, 20, 21]
+    larguras = [8, 24, 25, 30, 18, 19, 12, 18, 19, 12, 21, 20, 21]
     for coluna, largura in enumerate(larguras):
         ws.set_column(coluna, coluna, largura)
 

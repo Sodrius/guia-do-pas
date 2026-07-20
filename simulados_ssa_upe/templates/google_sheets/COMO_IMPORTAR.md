@@ -7,6 +7,6 @@
 5. Salve e execute a função `configurarCheckBoxesSSA` uma vez.
 6. Autorize o script quando o Google solicitar.
 
-As colunas **Feito**, **Revisado** e **Pago** passarão a ter caixas de seleção clicáveis. Os valores já existentes são preservados. A marcação de **Feito** alimenta o cálculo de R$ 30 por item na aba `PESSOAS`.
+As colunas **Feito** e **Revisado** passarão a ter caixas de seleção clicáveis. Na aba `PESSOAS`, haverá uma caixa **Pago S1** e outra **Pago S2** para registrar o pagamento integral no fim de cada simulado. A marcação de **Feito** alimenta o cálculo de R$ 30 por item.
 
-O configurador também remove automaticamente uma coluna antiga chamada `Simulado`, caso ela ainda exista. O ID curto, como `S1-Q01`, já identifica o simulado.
+O configurador também remove automaticamente as colunas antigas `Simulado` e `Pago` por item, caso ainda existam. O ID curto, como `S1-Q01`, já identifica o simulado.

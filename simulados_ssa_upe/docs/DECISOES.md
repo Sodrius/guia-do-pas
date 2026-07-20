@@ -46,3 +46,5 @@
 - **Revisão futura:** manter a convenção para novos simulados, fases e edições; alterar apenas por migração registrada.
 
 A coluna separada `Simulado` foi removida por redundância: o ID curto já identifica o simulado e o número do item.
+
+O pagamento deixou de ser controlado item a item. Cada pessoa possui um fechamento separado para o Simulado 1 e o Simulado 2, com checkbox de pagamento integral na aba `PESSOAS`.
