@@ -30,7 +30,13 @@ PESSOAS = (
 CONTEUDO_INICIAL = {
     1: {
         1: {"conteudo": "Variação linguística", "criador": 1},
-        2: {"conteudo": "Variação linguística"},
+        2: {"conteudo": "Variação linguística", "criador": 1},
+        46: {"conteudo": "PA e PG", "criador": 3},
+        47: {"conteudo": "Funções e função do 1°", "criador": 3},
+        68: {"conteudo": "Origem da vida", "criador": 2},
+        69: {"conteudo": "Citologia", "criador": 2},
+        70: {"conteudo": "Cinemática", "criador": 4},
+        74: {"conteudo": "Conhecimentos básicos fundamentais da física", "criador": 4},
     },
 }
 
