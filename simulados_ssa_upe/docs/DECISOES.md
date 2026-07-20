@@ -60,3 +60,13 @@ A coluna separada `Simulado` foi removida por redundância: o ID curto já ident
 O pagamento deixou de ser controlado item a item. Cada pessoa possui um fechamento separado para o Simulado 1 e o Simulado 2, com checkbox de pagamento integral na aba `PESSOAS`.
 
 O valor-base permanece em R$ 30 por item concluído. A aba `PESSOAS` também registra se haverá bônus e calcula os cenários de 12% ou 25% sobre o total-base.
+
+## 2026-07-20 — Uma aba por simulado e padrão visual
+
+- **Decisão:** cada simulado passa a ter sua própria aba (`SIMULADO 1`, `SIMULADO 2`), com 90 itens cada; a aba `PESSOAS` continua única e soma o pagamento das duas. A ordem das colunas de itens foi definida pelo coordenador: bloco de referência, `Gabarito`, `Nº do criador`, `Criador`, `Feito`, `Revisado`, `R$`, `Arquivo`, `Observações`.
+- **Motivo:** separar visualmente os simulados é mais claro do que diferenciá-los por cor numa aba única; a nova ordem agrupa o fluxo de trabalho do item.
+- **Impacto:** as fórmulas de pagamento em `PESSOAS` cruzam as duas abas (`COUNTIFS` por `SIMULADO 1`/`SIMULADO 2`). O nome do criador aparece automaticamente ao digitar o número (`VLOOKUP`), e os números são inteiros (sem `.0`) para o casamento funcionar.
+- **Cores da linha:** verde ao marcar `Feito`, roxa ao marcar `Revisado` (roxo vence verde). Amarelo sinaliza "falta atribuir criador".
+- **Totais:** a linha `TOTAIS` em `PESSOAS` soma o total geral a pagar e o saldo devido.
+- **Padrão registrado:** o padrão visual completo (cores, bordas por estilo de tabela, larguras, formatação condicional) está em `docs/PADRAO_VISUAL_PLANILHA.md`, referenciado no `AGENTS.md` raiz para reuso em planilhas futuras.
+- **Revisão futura:** manter a convenção; alterar apenas por decisão registrada.

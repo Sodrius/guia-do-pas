@@ -1,4 +1,13 @@
-"""Migra a planilha Google pública do controle SSA pela interface web.
+"""[OBSOLETO] Migração da planilha por colagem via interface web (Selenium).
+
+Este script foi usado quando o controle tinha uma única aba `ITENS` e a migração
+era feita por colagem de TSV. O fluxo atual é outro e mais confiável:
+
+    1. Arquivo > Importar > Substituir planilha com controle_operacional_ssa1.xlsx
+    2. Extensões > Apps Script > executar configurarControleSSA (configurar_checkboxes.gs)
+
+Ver templates/google_sheets/COMO_IMPORTAR.md. Mantido apenas como referência
+histórica; não reflete a estrutura de duas abas (SIMULADO 1 / SIMULADO 2).
 
 O script baixa o estado corrente, preserva os campos manuais, cola o esquema
 gerado localmente, cria checkboxes/lista de bônus e reexporta para validação.

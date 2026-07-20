@@ -1,148 +1,121 @@
 /**
- * Execute uma vez depois de importar controle_operacional_ssa1.xlsx
- * para o Google Planilhas.
+ * Execute uma vez depois de importar (Arquivo > Importar > Substituir planilha)
+ * o arquivo controle_operacional_ssa1.xlsx para o Google Planilhas.
+ *
+ * A importação já traz a estrutura, as fórmulas, as cores fixas e a ordem das
+ * colunas. Este configurador aplica o que a importação não converte sozinha:
+ * caixas de seleção reais, a lista de bônus, os formatos inteiros e a
+ * formatação condicional (linha verde ao marcar Feito, roxa ao Revisar).
+ *
+ * É idempotente: pode ser executado de novo sem perder dados preenchidos.
  */
+
+var VERDE = '#D9EAD3';   // linha Feito
+var ROXO = '#D9D2E9';    // linha Revisado
+var AMARELO = '#FFF2CC'; // falta atribuir criador
+var CINZA = '#E7E6E6';   // cálculo automático
+
+function configurarControleSSA() {
+  var planilha = SpreadsheetApp.getActiveSpreadsheet();
+
+  ['SIMULADO 1', 'SIMULADO 2'].forEach(function (nomeAba) {
+    configurarAbaSimulado(planilha, nomeAba);
+  });
+
+  configurarAbaPessoas(planilha);
+
+  SpreadsheetApp.flush();
+  planilha.toast('Simulados, pagamentos, bônus e cores configurados.', 'Guia do PAS', 5);
+}
+
+// Mantém compatibilidade com o nome antigo da função.
 function configurarCheckBoxesSSA() {
-  const planilha = SpreadsheetApp.getActiveSpreadsheet();
-  const itens = planilha.getSheetByName('ITENS');
+  configurarControleSSA();
+}
 
-  if (!itens) {
-    throw new Error('A aba ITENS não foi encontrada. Importe primeiro a planilha operacional.');
+function configurarAbaSimulado(planilha, nomeAba) {
+  var aba = planilha.getSheetByName(nomeAba);
+  if (!aba) {
+    throw new Error('A aba ' + nomeAba + ' não foi encontrada. Importe primeiro o xlsx (Substituir planilha).');
   }
 
-  const cabecalhosIniciais = itens.getRange(1, 1, 1, itens.getLastColumn()).getValues()[0];
-  const indiceSimulado = cabecalhosIniciais.indexOf('Simulado');
-  if (indiceSimulado >= 0) {
-    itens.deleteColumn(indiceSimulado + 1);
+  var ultima = aba.getLastRow(); // deve ser 91 (cabeçalho + 90 itens)
+  if (ultima < 2) {
+    return;
   }
 
-  const cabecalhosSemSimulado = itens.getRange(1, 1, 1, itens.getLastColumn()).getValues()[0];
-  const indicePagoItem = cabecalhosSemSimulado.indexOf('Pago');
-  if (indicePagoItem >= 0) {
-    itens.deleteColumn(indicePagoItem + 1);
+  // Colunas (ordem nova): M = Nº do criador, N = Criador, O = Feito,
+  // P = Revisado, Q = R$.
+  // Nº do criador como inteiro (sem .0) e o nome automático ao lado.
+  aba.getRange('M2:M' + ultima).setNumberFormat('0');
+  for (var linha = 2; linha <= ultima; linha++) {
+    aba.getRange('N' + linha).setFormula(
+      '=IFERROR(VLOOKUP(M' + linha + ',PESSOAS!$A$2:$B$31,2,FALSE),"")'
+    );
   }
 
-  const cabecalhos = itens.getRange(1, 1, 1, itens.getLastColumn()).getValues()[0];
-  const indiceId = cabecalhos.indexOf('ID');
-  const indiceEspelho = cabecalhos.indexOf('Prova-espelho');
-  const indicePrint = cabecalhos.indexOf('Print do espelho');
-  if (indiceId < 0 || indiceEspelho < 0 || indicePrint < 0) {
-    throw new Error('As colunas ID, Prova-espelho e Print do espelho são obrigatórias.');
-  }
-  const numeroLinhasItens = itens.getLastRow() - 1;
-  const ids = itens.getRange(2, indiceId + 1, numeroLinhasItens, 1).getValues();
-  const espelhos = itens.getRange(2, indiceEspelho + 1, numeroLinhasItens, 1).getValues();
-  const prints = itens.getRange(2, indicePrint + 1, numeroLinhasItens, 1).getValues();
-  ids.forEach(function (linha, indiceLinha) {
-    const id = String(linha[0] || '').replace(/^S([12])-Q/, 'SIM$1-Q');
-    linha[0] = id;
-    if (id.indexOf('SIM1-') === 0) {
-      espelhos[indiceLinha][0] = 'SSA 1 — Processo 2025';
-    } else if (id.indexOf('SIM2-') === 0) {
-      espelhos[indiceLinha][0] = 'SSA 1 — Processo 2026';
-      const nomePrint = String(prints[indiceLinha][0] || '');
-      if (nomePrint && !/_ssa1_2026\.png$/i.test(nomePrint)) {
-        prints[indiceLinha][0] = '';
-      }
-    }
-  });
-  itens.getRange(2, indiceId + 1, numeroLinhasItens, 1).setValues(ids);
-  itens.getRange(2, indiceEspelho + 1, numeroLinhasItens, 1).setValues(espelhos);
-  itens.getRange(2, indicePrint + 1, numeroLinhasItens, 1).setValues(prints);
-
-  ['Feito', 'Revisado'].forEach(function (titulo) {
-    const indice = cabecalhos.indexOf(titulo);
-    if (indice < 0) {
-      throw new Error('A coluna ' + titulo + ' não foi encontrada.');
-    }
-    const intervalo = itens.getRange(2, indice + 1, itens.getLastRow() - 1, 1);
-    const valoresAtuais = intervalo.getValues().map(function (linha) {
-      const valor = linha[0];
-      const marcado = valor === true || String(valor).toUpperCase() === 'TRUE' || String(valor).toUpperCase() === 'X';
-      return [marcado];
+  // Caixas de seleção reais em Feito (O) e Revisado (P), preservando marcações.
+  ['O', 'P'].forEach(function (coluna) {
+    var intervalo = aba.getRange(coluna + '2:' + coluna + ultima);
+    var marcados = intervalo.getValues().map(function (l) {
+      return [l[0] === true || String(l[0]).toUpperCase() === 'TRUE'];
     });
-
     intervalo.insertCheckboxes();
-    intervalo.setValues(valoresAtuais);
+    intervalo.setValues(marcados);
   });
 
-  const pessoas = planilha.getSheetByName('PESSOAS');
+  // Cores da linha inteira. Prioridade: roxo (Revisado) vence verde (Feito),
+  // que vence o amarelo de "falta atribuir criador".
+  var faixaLinha = aba.getRange('A2:S' + ultima);
+  var faixaCriador = aba.getRange('M2:N' + ultima);
+  var regras = [
+    SpreadsheetApp.newConditionalFormatRule()
+      .whenFormulaSatisfied('=$P2=TRUE').setBackground(ROXO)
+      .setRanges([faixaLinha]).build(),
+    SpreadsheetApp.newConditionalFormatRule()
+      .whenFormulaSatisfied('=$O2=TRUE').setBackground(VERDE)
+      .setRanges([faixaLinha]).build(),
+    SpreadsheetApp.newConditionalFormatRule()
+      .whenFormulaSatisfied('=AND($M2="",$O2=FALSE)').setBackground(AMARELO)
+      .setRanges([faixaCriador]).build()
+  ];
+  aba.setConditionalFormatRules(regras);
+}
+
+function configurarAbaPessoas(planilha) {
+  var pessoas = planilha.getSheetByName('PESSOAS');
   if (!pessoas) {
     throw new Error('A aba PESSOAS não foi encontrada.');
   }
-  const cabecalhosPessoasAtuais = pessoas.getRange(1, 1, 1, pessoas.getLastColumn()).getValues()[0];
-  const indiceBonusAtual = cabecalhosPessoasAtuais.indexOf('Haverá bônus?');
-  const indicePercentualAtual = cabecalhosPessoasAtuais.indexOf('Percentual do bônus');
-  const bonusAtuais = indiceBonusAtual >= 0
-    ? pessoas.getRange(2, indiceBonusAtual + 1, 30, 1).getValues()
-    : Array(30).fill([false]);
-  const percentuaisAtuais = indicePercentualAtual >= 0
-    ? pessoas.getRange(2, indicePercentualAtual + 1, 30, 1).getValues()
-    : Array(30).fill([0]);
 
-  if (pessoas.getMaxColumns() < 17) {
-    pessoas.insertColumnsAfter(pessoas.getMaxColumns(), 17 - pessoas.getMaxColumns());
-  }
+  // Nº como inteiro (sem .0), para casar com o Nº do criador nas abas.
+  pessoas.getRange('A2:A31').setNumberFormat('0');
 
-  pessoas.getRange('E1:Q1').setValues([[
-    'Itens feitos S1', 'Valor S1 (R$)', 'Pago S1',
-    'Itens feitos S2', 'Valor S2 (R$)', 'Pago S2',
-    'Total base (R$)', 'Haverá bônus?', 'Percentual do bônus',
-    'Valor bônus (R$)', 'Total com bônus (R$)',
-    'Total pago (R$)', 'Saldo a pagar (R$)'
-  ]]);
-
-  for (let linha = 2; linha <= 31; linha++) {
-    pessoas.getRange(linha, 5).setFormula('=IF(B' + linha + '=\"\",\"\",COUNTIFS(ITENS!$L$2:$L$181,A' + linha + ',ITENS!$A$2:$A$181,\"SIM1-*\",ITENS!$N$2:$N$181,TRUE))');
-    pessoas.getRange(linha, 6).setFormula('=IF(B' + linha + '=\"\",\"\",E' + linha + '*30)');
-    pessoas.getRange(linha, 8).setFormula('=IF(B' + linha + '=\"\",\"\",COUNTIFS(ITENS!$L$2:$L$181,A' + linha + ',ITENS!$A$2:$A$181,\"SIM2-*\",ITENS!$N$2:$N$181,TRUE))');
-    pessoas.getRange(linha, 9).setFormula('=IF(B' + linha + '=\"\",\"\",H' + linha + '*30)');
-    pessoas.getRange(linha, 11).setFormula('=IF(B' + linha + '=\"\",\"\",F' + linha + '+I' + linha + ')');
-    pessoas.getRange(linha, 14).setFormula('=IF(B' + linha + '=\"\",\"\",IF(L' + linha + ',K' + linha + '*M' + linha + ',0))');
-    pessoas.getRange(linha, 15).setFormula('=IF(B' + linha + '=\"\",\"\",K' + linha + '+N' + linha + ')');
-    pessoas.getRange(linha, 16).setFormula('=IF(B' + linha + '=\"\",\"\",IF(G' + linha + ',F' + linha + ',0)+IF(J' + linha + ',I' + linha + ',0))');
-    pessoas.getRange(linha, 17).setFormula('=IF(B' + linha + '=\"\",\"\",O' + linha + '-P' + linha + ')');
-  }
-
-  ['G2:G31', 'J2:J31', 'L2:L31'].forEach(function (endereco) {
-    const intervalo = pessoas.getRange(endereco);
-    const valoresAtuais = intervalo.getValues().map(function (linha) {
-      return [linha[0] === true];
+  // Caixas de seleção: Pago S1 (G), Pago S2 (J), Haverá bônus? (L).
+  ['G', 'J', 'L'].forEach(function (coluna) {
+    var intervalo = pessoas.getRange(coluna + '2:' + coluna + '31');
+    var marcados = intervalo.getValues().map(function (l) {
+      return [l[0] === true || String(l[0]).toUpperCase() === 'TRUE'];
     });
     intervalo.insertCheckboxes();
-    intervalo.setValues(valoresAtuais);
+    intervalo.setValues(marcados);
   });
-  pessoas.getRange('L2:L31').setValues(bonusAtuais.map(function (linha) {
-    return [linha[0] === true];
-  }));
-  pessoas.getRange('M2:M31').setValues(percentuaisAtuais.map(function (linha) {
-    const valor = linha[0];
-    const texto = String(valor).trim().replace('%', '').replace(',', '.');
-    const percentual = typeof valor === 'number' ? valor : Number(texto) / 100;
-    return [[0, 0.12, 0.25].indexOf(percentual) >= 0 ? percentual : 0];
-  }));
-  let configuracao = planilha.getSheetByName('_CONFIG_SSA');
-  if (!configuracao) {
-    configuracao = planilha.insertSheet('_CONFIG_SSA');
-  }
-  configuracao.getRange('A1:A3').setValues([[0], [0.12], [0.25]]).setNumberFormat('0%');
-  const regraPercentual = SpreadsheetApp.newDataValidation()
-    .requireValueInRange(configuracao.getRange('A1:A3'), true)
+
+  // Lista de bônus (M): 0%, 12% ou 25%, guardada como número.
+  var percentuais = pessoas.getRange('M2:M31');
+  var atuais = percentuais.getValues().map(function (l) {
+    var valor = l[0];
+    var texto = String(valor).trim().replace('%', '').replace(',', '.');
+    var numero = typeof valor === 'number' ? valor : Number(texto) / 100;
+    return [[0, 0.12, 0.25].indexOf(numero) >= 0 ? numero : 0];
+  });
+  var config = planilha.getSheetByName('_CONFIG_SSA') || planilha.insertSheet('_CONFIG_SSA');
+  config.getRange('A1:A3').setValues([[0], [0.12], [0.25]]).setNumberFormat('0%');
+  var regraPercentual = SpreadsheetApp.newDataValidation()
+    .requireValueInRange(config.getRange('A1:A3'), true)
     .setAllowInvalid(false)
     .build();
-  pessoas.getRange('M2:M31').setDataValidation(regraPercentual);
-  configuracao.hideSheet();
-
-  pessoas.getRange('E2:Q31').setBackground('#E7E6E6');
-  pessoas.getRange('G2:G31').setBackground('#D9EAD3');
-  pessoas.getRange('J2:J31').setBackground('#D9EAD3');
-  pessoas.getRange('L2:L31').setBackground('#D9EAD3');
-  pessoas.getRange('M2:M31').setBackground('#FFF2CC').setNumberFormat('0%');
-  pessoas.getRange('F2:F31').setNumberFormat('R$ #,##0.00');
-  pessoas.getRange('I2:I31').setNumberFormat('R$ #,##0.00');
-  pessoas.getRange('K2:K31').setNumberFormat('R$ #,##0.00');
-  pessoas.getRange('N2:Q31').setNumberFormat('R$ #,##0.00');
-
-  SpreadsheetApp.flush();
-  planilha.toast('Controle, pagamentos e bônus configurados.', 'Guia do PAS', 5);
+  percentuais.setDataValidation(regraPercentual);
+  percentuais.setValues(atuais).setNumberFormat('0%').setBackground(AMARELO);
+  config.hideSheet();
 }

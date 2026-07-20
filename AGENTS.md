@@ -40,7 +40,12 @@ O escopo pode incluir coordenação de simulados, recrutamento e distribuição 
 - Os dois primeiros simulados são SSA 1.
 - Simulado 1 usa o processo 2025 como espelho.
 - Simulado 2 usa o processo 2026 como espelho.
+- Cada simulado fica em sua própria aba (`SIMULADO 1`, `SIMULADO 2`); a aba `PESSOAS` é única e soma o pagamento das duas.
 - O controle operacional é pensado para Google Planilhas.
-- A remuneração atual é R$ 30 por item concluído, independentemente de imagem, até nova decisão registrada.
+- A remuneração atual é R$ 30 por item concluído, independentemente de imagem, até nova decisão registrada. Pode haver bônus opcional de 12% ou 25% por pessoa.
+
+## Padrão visual das planilhas
+
+Toda planilha de controle segue o padrão documentado em `simulados_ssa_upe/docs/PADRAO_VISUAL_PLANILHA.md` (cores hex, bordas por estilo de tabela, ordem das colunas, formatação condicional verde/roxa, nome automático do criador, linha de totais). Ao criar ou alterar planilhas, siga esse documento; a implementação executável é `simulados_ssa_upe/scripts/gerar_controle_operacional.py` e o configurador `templates/google_sheets/configurar_checkboxes.gs`.
 
 Leia também o `AGENTS.md` específico de cada subprojeto e `docs/DECISOES.md` antes de alterar convenções existentes.
