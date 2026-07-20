@@ -44,3 +44,5 @@
 - **Motivo:** facilitar busca, leitura e uso recorrente no Google Planilhas e no Google Drive.
 - **Impacto:** amarelo indica entrada manual, verde indica checkbox e azul/cinza indica referência ou cálculo que não deve ser alterado.
 - **Revisão futura:** manter a convenção para novos simulados, fases e edições; alterar apenas por migração registrada.
+
+A coluna separada `Simulado` foi removida por redundância: o ID curto já identifica o simulado e o número do item.

@@ -26,7 +26,6 @@ PESSOAS = (
 
 COLUNAS_ITENS = [
     "ID",
-    "Simulado",
     "Prova-espelho",
     "Dia do espelho",
     "Item do espelho",
@@ -147,7 +146,6 @@ def criar_itens(workbook, formatos):
             dados = metadados_2025.get(numero, {}) if ano == 2025 else {}
             valores = [
                 f"S{indice_simulado}-Q{numero:02d}",
-                indice_simulado,
                 espelho,
                 dia,
                 numero,
@@ -161,50 +159,50 @@ def criar_itens(workbook, formatos):
                 "",
             ]
             for coluna, valor in enumerate(valores):
-                formato = formatos["referencia"] if coluna <= 5 else formatos["entrada"]
+                formato = formatos["referencia"] if coluna <= 4 else formatos["entrada"]
                 ws.write(linha, coluna, valor, formato)
 
             ws.write_formula(
                 linha,
-                13,
-                f'=IFERROR(VLOOKUP(M{excel},PESSOAS!$A$2:$B$31,2,FALSE),"")',
+                12,
+                f'=IFERROR(VLOOKUP(L{excel},PESSOAS!$A$2:$B$31,2,FALSE),"")',
                 formatos["automatico"],
                 "",
             )
-            ws.write_boolean(linha, 14, False, formatos["checkbox"])
-            ws.write(linha, 15, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["entrada"])
-            ws.write_boolean(linha, 16, False, formatos["checkbox"])
-            ws.write_blank(linha, 17, None, formatos["entrada"])
+            ws.write_boolean(linha, 13, False, formatos["checkbox"])
+            ws.write(linha, 14, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["entrada"])
+            ws.write_boolean(linha, 15, False, formatos["checkbox"])
+            ws.write_blank(linha, 16, None, formatos["entrada"])
             ws.write_formula(
-                linha, 18, f"=IF(O{excel},{VALOR_ITEM},0)", formatos["automatico_dinheiro"], 0
+                linha, 17, f"=IF(N{excel},{VALOR_ITEM},0)", formatos["automatico_dinheiro"], 0
             )
-            ws.write_boolean(linha, 19, False, formatos["checkbox"])
-            ws.write_blank(linha, 20, None, formatos["entrada"])
+            ws.write_boolean(linha, 18, False, formatos["checkbox"])
+            ws.write_blank(linha, 19, None, formatos["entrada"])
             linha += 1
 
     ws.add_table(
         0,
         0,
         180,
-        20,
+        19,
         {
             "name": "TabelaItens",
             "style": "Table Style Medium 2",
             "columns": [{"header": coluna} for coluna in COLUNAS_ITENS],
         },
     )
-    ws.freeze_panes(1, 5)
+    ws.freeze_panes(1, 4)
     ws.set_row(0, 38)
-    larguras = [21, 14, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 9, 42, 10, 12, 20, 9, 35]
+    larguras = [21, 27, 14, 15, 45, 20, 28, 17, 13, 25, 14, 14, 23, 9, 42, 10, 12, 20, 9, 35]
     for coluna, largura in enumerate(larguras):
         ws.set_column(coluna, coluna, largura)
 
-    ws.data_validation(1, 8, 180, 8, {"validate": "integer", "criteria": "between", "minimum": 0, "maximum": 10})
-    ws.data_validation(1, 9, 180, 9, {"validate": "list", "source": ["Sim", "Não"]})
-    ws.data_validation(1, 11, 180, 11, {"validate": "list", "source": ["Sim", "Não"]})
-    ws.data_validation(1, 12, 180, 12, {"validate": "integer", "criteria": "between", "minimum": 1, "maximum": 99})
-    ws.conditional_format(1, 0, 180, 20, {"type": "formula", "criteria": "=$O2=TRUE", "format": formatos["verde"]})
-    ws.conditional_format(1, 12, 180, 13, {"type": "formula", "criteria": '=AND($M2="",$O2=FALSE)', "format": formatos["amarelo"]})
+    ws.data_validation(1, 7, 180, 7, {"validate": "integer", "criteria": "between", "minimum": 0, "maximum": 10})
+    ws.data_validation(1, 8, 180, 8, {"validate": "list", "source": ["Sim", "Não"]})
+    ws.data_validation(1, 10, 180, 10, {"validate": "list", "source": ["Sim", "Não"]})
+    ws.data_validation(1, 11, 180, 11, {"validate": "integer", "criteria": "between", "minimum": 1, "maximum": 99})
+    ws.conditional_format(1, 0, 180, 19, {"type": "formula", "criteria": "=$N2=TRUE", "format": formatos["verde"]})
+    ws.conditional_format(1, 11, 180, 12, {"type": "formula", "criteria": '=AND($L2="",$N2=FALSE)', "format": formatos["amarelo"]})
 
 
 def criar_pessoas(workbook, formatos):
@@ -229,11 +227,11 @@ def criar_pessoas(workbook, formatos):
         ws.write(linha, 1, nome, formatos["entrada"])
         ws.write_blank(linha, 2, None, formatos["entrada"])
         ws.write_blank(linha, 3, None, formatos["entrada"])
-        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$M$2:$M$181,A{excel}))', formatos["automatico"], "")
-        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE))', formatos["automatico"], "")
+        ws.write_formula(linha, 4, f'=IF(B{excel}="","",COUNTIF(ITENS!$L$2:$L$181,A{excel}))', formatos["automatico"], "")
+        ws.write_formula(linha, 5, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$N$2:$N$181,TRUE))', formatos["automatico"], "")
         ws.write_formula(linha, 6, f'=IF(B{excel}="","",{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
         ws.write_formula(linha, 7, f'=IF(B{excel}="","",F{excel}*G{excel})', formatos["automatico_dinheiro"], "")
-        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$M$2:$M$181,A{excel},ITENS!$O$2:$O$181,TRUE,ITENS!$T$2:$T$181,TRUE)*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
+        ws.write_formula(linha, 8, f'=IF(B{excel}="","",COUNTIFS(ITENS!$L$2:$L$181,A{excel},ITENS!$N$2:$N$181,TRUE,ITENS!$S$2:$S$181,TRUE)*{VALOR_ITEM})', formatos["automatico_dinheiro"], "")
         ws.write_formula(linha, 9, f'=IF(B{excel}="","",H{excel}-I{excel})', formatos["automatico_dinheiro"], "")
 
     ws.add_table(
@@ -266,8 +264,8 @@ def main():
     with zipfile.ZipFile(OUTPUT) as arquivo:
         nomes = set(arquivo.namelist())
         planilha_itens = arquivo.read("xl/worksheets/sheet2.xml")
-        assert b"<c r=\"O2\"" in planilha_itens
-        assert b"<c r=\"C2\"" in planilha_itens
+        assert b"<c r=\"N2\"" in planilha_itens
+        assert b"<c r=\"B2\"" in planilha_itens
 
     print(f"Criado e validado: {OUTPUT}")
     print("Compatível com Google Planilhas | 180 itens | valor fixo: R$ 30")

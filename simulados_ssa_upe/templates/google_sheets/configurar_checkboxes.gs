@@ -10,10 +10,19 @@ function configurarCheckBoxesSSA() {
     throw new Error('A aba ITENS não foi encontrada. Importe primeiro a planilha operacional.');
   }
 
-  const intervalos = ['O2:O181', 'Q2:Q181', 'T2:T181'];
+  const cabecalhosIniciais = itens.getRange(1, 1, 1, itens.getLastColumn()).getValues()[0];
+  const indiceSimulado = cabecalhosIniciais.indexOf('Simulado');
+  if (indiceSimulado >= 0) {
+    itens.deleteColumn(indiceSimulado + 1);
+  }
 
-  intervalos.forEach(function (endereco) {
-    const intervalo = itens.getRange(endereco);
+  const cabecalhos = itens.getRange(1, 1, 1, itens.getLastColumn()).getValues()[0];
+  ['Feito', 'Revisado', 'Pago'].forEach(function (titulo) {
+    const indice = cabecalhos.indexOf(titulo);
+    if (indice < 0) {
+      throw new Error('A coluna ' + titulo + ' não foi encontrada.');
+    }
+    const intervalo = itens.getRange(2, indice + 1, itens.getLastRow() - 1, 1);
     const valoresAtuais = intervalo.getValues().map(function (linha) {
       const valor = linha[0];
       const marcado = valor === true || String(valor).toUpperCase() === 'TRUE' || String(valor).toUpperCase() === 'X';

@@ -8,3 +8,5 @@
 6. Autorize o script quando o Google solicitar.
 
 As colunas **Feito**, **Revisado** e **Pago** passarão a ter caixas de seleção clicáveis. Os valores já existentes são preservados. A marcação de **Feito** alimenta o cálculo de R$ 30 por item na aba `PESSOAS`.
+
+O configurador também remove automaticamente uma coluna antiga chamada `Simulado`, caso ela ainda exista. O ID curto, como `S1-Q01`, já identifica o simulado.
