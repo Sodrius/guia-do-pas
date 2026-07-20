@@ -92,9 +92,7 @@ def criar_formatos(workbook):
         "dinheiro": workbook.add_format(
             {"num_format": 'R$ #,##0.00', "text_wrap": True, "valign": "top"}
         ),
-        "checkbox": workbook.add_format(
-            {"checkbox": True, "align": "center", "valign": "vcenter"}
-        ),
+        "checkbox": workbook.add_format({"align": "center", "valign": "vcenter"}),
         "verde": workbook.add_format({"bg_color": "#D9EAD3"}),
         "amarelo": workbook.add_format({"bg_color": "#FFF2CC"}),
     }
@@ -108,7 +106,7 @@ def criar_instrucoes(workbook, formatos):
         "1. Cada linha da aba ITENS corresponde ao mesmo número da prova oficial usada como espelho.",
         "2. Simulado 1 usa o processo 2025; Simulado 2 usa o processo 2024.",
         "3. Digite o Nº do criador. O nome aparecerá automaticamente.",
-        "4. Clique na caixa da coluna Feito quando a questão estiver pronta.",
+        "4. No Google Planilhas, execute uma vez o configurador fornecido em templates/google_sheets.",
         "5. Cada caixa Feito marcada soma R$ 30 para o criador. Obra ou imagem não altera o valor.",
         "6. Cadastre ou altere números, nomes e pagamento na aba PESSOAS.",
     ]
@@ -153,14 +151,14 @@ def criar_itens(workbook, formatos):
                 formatos["celula"],
                 "",
             )
-            ws.insert_checkbox(linha, 14, False, formatos["checkbox"])
+            ws.write_boolean(linha, 14, False, formatos["checkbox"])
             ws.write(linha, 15, f"simulados/{pasta}/questoes/Q{numero:03d}/", formatos["celula"])
-            ws.insert_checkbox(linha, 16, False, formatos["checkbox"])
+            ws.write_boolean(linha, 16, False, formatos["checkbox"])
             ws.write_blank(linha, 17, None, formatos["celula"])
             ws.write_formula(
                 linha, 18, f"=IF(O{excel},{VALOR_ITEM},0)", formatos["dinheiro"], 0
             )
-            ws.insert_checkbox(linha, 19, False, formatos["checkbox"])
+            ws.write_boolean(linha, 19, False, formatos["checkbox"])
             ws.write_blank(linha, 20, None, formatos["celula"])
             linha += 1
 
@@ -247,14 +245,12 @@ def main():
 
     with zipfile.ZipFile(OUTPUT) as arquivo:
         nomes = set(arquivo.namelist())
-        assert "xl/featurePropertyBag/featurePropertyBag.xml" in nomes
         planilha_itens = arquivo.read("xl/worksheets/sheet2.xml")
-        assert b"Checkbox" in arquivo.read("xl/featurePropertyBag/featurePropertyBag.xml")
         assert b"<c r=\"O2\"" in planilha_itens
         assert b"<c r=\"C2\"" in planilha_itens
 
     print(f"Criado e validado: {OUTPUT}")
-    print("540 checkboxes clicáveis | 180 itens | valor fixo: R$ 30")
+    print("Compatível com Google Planilhas | 180 itens | valor fixo: R$ 30")
 
 
 if __name__ == "__main__":
