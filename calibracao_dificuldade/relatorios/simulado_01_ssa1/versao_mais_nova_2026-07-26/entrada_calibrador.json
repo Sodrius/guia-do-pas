@@ -1,0 +1,4436 @@
+{
+  "prova_id": "SSA1-SIM1-V1-2026-07-26",
+  "itens": [
+    {
+      "item_id": "SIM1-Q01",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 1 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q08",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q03",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q05",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q01",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Distingue variação diatópica e diastrática na voz do narrador"
+    },
+    {
+      "item_id": "SIM1-Q02",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 2 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q09",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q06",
+          "nota_editorial": 9,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q10",
+          "nota_editorial": 9,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q02",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica o conceito de preconceito linguístico a uma fala normativa"
+    },
+    {
+      "item_id": "SIM1-Q03",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 3 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q05",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q07",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q03",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra soneto e raciocínio paradoxal conceptista"
+    },
+    {
+      "item_id": "SIM1-Q04",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 4 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q03",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q05",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q07",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q04",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara dois textos longos e concepções opostas de imaginação"
+    },
+    {
+      "item_id": "SIM1-Q05",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 5 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q03",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q07",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q05",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece a ambiguidade de indicador na tira"
+    },
+    {
+      "item_id": "SIM1-Q06",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 6 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q10",
+          "nota_editorial": 9,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q02",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q09",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q06",
+        "nota_editorial": 9,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona referentes e conectores em dois textos quinhentistas"
+    },
+    {
+      "item_id": "SIM1-Q07",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 7 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q03",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q05",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q07",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece duas concordâncias explícitas"
+    },
+    {
+      "item_id": "SIM1-Q08",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 8 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q03",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q05",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q08",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica noção de circulação digital e autoria"
+    },
+    {
+      "item_id": "SIM1-Q09",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 9 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q02",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q11",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q09",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Identifica metalinguagem e sátira em trecho de cordel"
+    },
+    {
+      "item_id": "SIM1-Q10",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 10 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q06",
+          "nota_editorial": 9,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q02",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q09",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q10",
+        "nota_editorial": 9,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Articula romance histórico e voz satírica barroca"
+    },
+    {
+      "item_id": "SIM1-Q11",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 11 · percurso comum",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q08",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q09",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q11",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara funções de gêneros e repetição"
+    },
+    {
+      "item_id": "SIM1-Q12",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 12 · percurso comum",
+      "fase": "SSA1",
+      "area": "arte",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q11",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-INGLES",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q26",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q12",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece a relação entre arte território e memória"
+    },
+    {
+      "item_id": "SIM1-Q13",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 13 · percurso comum",
+      "fase": "SSA1",
+      "area": "arte",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q04",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q41",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q13",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona circulação do TEP a teatro popular regional"
+    },
+    {
+      "item_id": "SIM1-Q14",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 14 · percurso comum",
+      "fase": "SSA1",
+      "area": "arte",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q08",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q20-INGLES",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q14",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra proposta armorial contraponto e timbres nordestinos"
+    },
+    {
+      "item_id": "SIM1-Q15",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 15 · percurso comum",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "outro",
+          "evidencia": "Fonte citada não documenta os detalhes específicos de huka-huka"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q17",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q18",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q16",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q15",
+        "nota_editorial": 1,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara ritualidade corporal de capoeira e huka-huka"
+    },
+    {
+      "item_id": "SIM1-Q16",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 16 · percurso comum",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q19",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q18",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q15",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q16",
+        "nota_editorial": 8,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara formas de sobrecarga e exposição digital"
+    },
+    {
+      "item_id": "SIM1-Q17",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 17 · percurso comum",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q15",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q18",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q16",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q17",
+        "nota_editorial": 1,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Distingue função escolar e rendimento competitivo"
+    },
+    {
+      "item_id": "SIM1-Q18",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 18 · percurso comum",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q15",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q17",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q16",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q18",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona organização esportiva e controle privado do código"
+    },
+    {
+      "item_id": "SIM1-Q19",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 19 · percurso comum",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q16",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q18",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q15",
+          "nota_editorial": 1,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q19",
+        "nota_editorial": 8,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Infere coexistência de técnica e expressividade"
+    },
+    {
+      "item_id": "SIM1-Q20-ING",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 20 · percurso ingles",
+      "fase": "SSA1",
+      "area": "lingua_ingles",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q21-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-INGLES",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q23-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q20-INGLES",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece o caráter informativo do texto"
+    },
+    {
+      "item_id": "SIM1-Q21-ING",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 21 · percurso ingles",
+      "fase": "SSA1",
+      "area": "lingua_ingles",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q23-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q20-INGLES",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-INGLES",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q21-INGLES",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Localiza dado numérico literalmente apresentado"
+    },
+    {
+      "item_id": "SIM1-Q22-ING",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 22 · percurso ingles",
+      "fase": "SSA1",
+      "area": "lingua_ingles",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q20-INGLES",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q21-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q23-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q22-INGLES",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece Simple Present em hábitos atuais"
+    },
+    {
+      "item_id": "SIM1-Q23-ING",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 23 · percurso ingles",
+      "fase": "SSA1",
+      "area": "lingua_ingles",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q21-INGLES",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q20-INGLES",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-INGLES",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q23-INGLES",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Interpreta humor em tira estrangeira"
+    },
+    {
+      "item_id": "SIM1-Q20-ESP",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 20 · percurso espanhol",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q20-ESPANHOL",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Localiza a origem histórica mais aceita da festa"
+    },
+    {
+      "item_id": "SIM1-Q21-ESP",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 21 · percurso espanhol",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q21-ESPANHOL",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara dois números explícitos no texto"
+    },
+    {
+      "item_id": "SIM1-Q22-ESP",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 22 · percurso espanhol",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q22-ESPANHOL",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Distingue pretéritos em narração e descrição"
+    },
+    {
+      "item_id": "SIM1-Q23-ESP",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 23 · percurso espanhol",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q23-ESPANHOL",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Infere crítica social em tira de Mafalda"
+    },
+    {
+      "item_id": "SIM1-Q24",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 24 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q28",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q24",
+        "nota_editorial": 9,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece paisagem como interação natural e humana"
+    },
+    {
+      "item_id": "SIM1-Q25",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 25 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q42",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q28",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q25",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica inclinação terrestre aos solstícios"
+    },
+    {
+      "item_id": "SIM1-Q26",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 26 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q26",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Diagnostica viés de seleção em fontes históricas"
+    },
+    {
+      "item_id": "SIM1-Q27",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 27 · percurso comum",
+      "fase": "SSA1",
+      "area": "sociologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q08",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q14",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q27",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica subsunção real a controle algorítmico do trabalho"
+    },
+    {
+      "item_id": "SIM1-Q28",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 28 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q42",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q28",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Converte escala calcula área e aplica percentual"
+    },
+    {
+      "item_id": "SIM1-Q29",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 29 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q26",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q29",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara usos figurativos e não figurativos em contextos islâmicos"
+    },
+    {
+      "item_id": "SIM1-Q30",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 30 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q34",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q40",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q30",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Infere sistema diplomático pelo corpus de Amarna"
+    },
+    {
+      "item_id": "SIM1-Q31",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 31 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q42",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q28",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q31",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona mapa oceânico a limite divergente"
+    },
+    {
+      "item_id": "SIM1-Q32",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 32 · percurso comum",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q01",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q08",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q14",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q32",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece o ápeiron e elimina doutrinas próximas"
+    },
+    {
+      "item_id": "SIM1-Q33",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 33 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q35",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q33",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra monção relevo e ressurgência costeira"
+    },
+    {
+      "item_id": "SIM1-Q34",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 34 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q40",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q34",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara educação ateniense e espartana"
+    },
+    {
+      "item_id": "SIM1-Q35",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 35 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q35",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Classifica desembocadura usando imagem e marés"
+    },
+    {
+      "item_id": "SIM1-Q36",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 36 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q26",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q36",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Interpreta mobilidade de libertos e patronato romano"
+    },
+    {
+      "item_id": "SIM1-Q37",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 37 · percurso comum",
+      "fase": "SSA1",
+      "area": "sociologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q09",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q37",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Identifica essencialização cultural e anacronismo"
+    },
+    {
+      "item_id": "SIM1-Q38",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 38 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q26",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q38",
+        "nota_editorial": 8,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra ataque comércio moeda e mapa de rotas vikings"
+    },
+    {
+      "item_id": "SIM1-Q39",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 39 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q33",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q35",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q39",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona literatura e desigualdade atual no saneamento"
+    },
+    {
+      "item_id": "SIM1-Q40",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 40 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q34",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q40",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece mercantilização do sagrado na sátira"
+    },
+    {
+      "item_id": "SIM1-Q41",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 41 · percurso comum",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q04",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q13",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q41",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Recorda a teoria aristotélica das quatro causas"
+    },
+    {
+      "item_id": "SIM1-Q42",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 42 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q28",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q42",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Explica brejo de altitude por chuva orográfica"
+    },
+    {
+      "item_id": "SIM1-Q43",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 43 · percurso comum",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q35",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q25",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q31",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Integra geração transmissão armazenamento e demanda flexível"
+    },
+    {
+      "item_id": "SIM1-Q44",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 44 · percurso comum",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q11",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q22-INGLES",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q44",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Interpreta concepção gramsciana de filosofia cotidiana"
+    },
+    {
+      "item_id": "SIM1-Q45",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 45 · percurso comum",
+      "fase": "SSA1",
+      "area": "historia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D1-Q30",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q34",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D1-Q40",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D1-Q45",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona estratégia de Cipião e consequência para Cartago"
+    },
+    {
+      "item_id": "SIM1-Q46",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 46 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "outro",
+          "evidencia": "Contexto jornalístico tem pouca função na operação"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q05",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q17",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q06",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q01",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Projeta crescimento geométrico a partir do gráfico"
+    },
+    {
+      "item_id": "SIM1-Q47",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 47 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q02",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Seleciona faixa de função definida por partes e calcula tarifa"
+    },
+    {
+      "item_id": "SIM1-Q48",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 48 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q02",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Modela lucro quadrático e encontra máximo"
+    },
+    {
+      "item_id": "SIM1-Q49",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 49 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q15",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q04",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Determina parâmetro exponencial e tempo para nova fração"
+    },
+    {
+      "item_id": "SIM1-Q50",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 50 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q17",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q06",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q05",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Calcula volume cilíndrico converte unidades e toma parte inteira"
+    },
+    {
+      "item_id": "SIM1-Q51",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 51 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": false,
+      "motivos_invalidade": [
+        "Medidas da planta não conduzem a nenhuma alternativa e a chave não é reproduzível"
+      ],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "erro",
+          "evidencia": "Medidas da planta não conduzem a nenhuma alternativa e a chave não é reproduzível"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q10",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q05",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q06",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Medidas da planta não conduzem a nenhuma alternativa e a chave não é reproduzível"
+    },
+    {
+      "item_id": "SIM1-Q52",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 52 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q08",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q13",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q07",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Converte produtividade em itens e reconstrói capacidade em kits"
+    },
+    {
+      "item_id": "SIM1-Q53",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 53 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q07",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q13",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q08",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compõe percentual inicial e fração residual"
+    },
+    {
+      "item_id": "SIM1-Q54",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 54 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q15",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q09",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Atualiza saldo e desconta dois pagamentos em sequência"
+    },
+    {
+      "item_id": "SIM1-Q55",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 55 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q06",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q05",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q10",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Intersecta restrições de domínio em fluxograma"
+    },
+    {
+      "item_id": "SIM1-Q56",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 56 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q15",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q11",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Infere sinais dos coeficientes a partir da parábola"
+    },
+    {
+      "item_id": "SIM1-Q57",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 57 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q07",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q08",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q13",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q12",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Determina função por três pontos e calcula o vértice"
+    },
+    {
+      "item_id": "SIM1-Q58",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 58 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q07",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q08",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q13",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Determina número de termos e soma progressão aritmética"
+    },
+    {
+      "item_id": "SIM1-Q59",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 59 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q06",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q10",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Escolhe mediana diante de um valor extremo"
+    },
+    {
+      "item_id": "SIM1-Q60",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 60 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "extensao_vazia",
+          "evidencia": "Notícia e fotografia são extensão sem função no cálculo"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q15",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Calcula e ordena quatro medidas estatísticas"
+    },
+    {
+      "item_id": "SIM1-Q61",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 61 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q16",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Usa relações métricas no triângulo inscrito"
+    },
+    {
+      "item_id": "SIM1-Q62",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 62 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q05",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q06",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q17",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Calcula média desvios quadráticos e variância populacional"
+    },
+    {
+      "item_id": "SIM1-Q63",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 63 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q07",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q08",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Calcula volume útil converte vazão e combina bombas"
+    },
+    {
+      "item_id": "SIM1-Q64",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 64 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "extensao_vazia",
+          "evidencia": "Contexto histórico do ábaco é extensão sem função"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q01",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q05",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q17",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Multiplica consumo populacional e converte litros para metros cúbicos"
+    },
+    {
+      "item_id": "SIM1-Q65",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 65 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q20",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica inclusão-exclusão para exatamente um conjunto"
+    },
+    {
+      "item_id": "SIM1-Q66",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 66 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q04",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q09",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q11",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q21",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica proporcionalidade entre artesãos cestas e dias"
+    },
+    {
+      "item_id": "SIM1-Q67",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 67 · percurso comum",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q07",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q08",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q12",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q22",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Infere parâmetros de função exponencial por dois pontos"
+    },
+    {
+      "item_id": "SIM1-Q68",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 68 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q27",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q23",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Compara controles experimentais de Redi e Pasteur"
+    },
+    {
+      "item_id": "SIM1-Q69",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 69 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": false,
+      "motivos_invalidade": [
+        "Quadro não rotula alternativas e contém mais de uma associação cientificamente correta"
+      ],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "erro",
+          "evidencia": "Quadro não rotula alternativas e contém mais de uma associação cientificamente correta"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q32",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q43",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q24",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Quadro não rotula alternativas e contém mais de uma associação cientificamente correta"
+    },
+    {
+      "item_id": "SIM1-Q70",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 70 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q44",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q25",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Resolve equilíbrio com atrito estático em intervalo"
+    },
+    {
+      "item_id": "SIM1-Q71",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 71 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q31",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q34",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": null,
+      "justificativa": "Combina densidade massa miscibilidade e empuxo em afirmações compostas"
+    },
+    {
+      "item_id": "SIM1-Q72",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 72 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q23",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q27",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Recorda classe estrutura e enzima da lactose"
+    },
+    {
+      "item_id": "SIM1-Q73",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 73 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q38",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q31",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q40",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q28",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Balanceia reação aplica pureza rendimento e volume molar"
+    },
+    {
+      "item_id": "SIM1-Q74",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 74 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": false,
+      "motivos_invalidade": [
+        "As componentes vetoriais das três forças não aparecem na versão final"
+      ],
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "erro",
+          "evidencia": "As componentes vetoriais das três forças não aparecem na versão final"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q44",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q41",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q29",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "As componentes vetoriais das três forças não aparecem na versão final"
+    },
+    {
+      "item_id": "SIM1-Q75",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 75 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q41",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q35",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q30",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona atrito estático mínimo à aceleração do vagão"
+    },
+    {
+      "item_id": "SIM1-Q76",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 76 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q34",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q38",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q31",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Identifica sequência de peneiração flotação e filtração"
+    },
+    {
+      "item_id": "SIM1-Q77",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 77 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q24",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q43",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q32",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Interpreta evolução de HDL e LDL no gráfico"
+    },
+    {
+      "item_id": "SIM1-Q78",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 78 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q23",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q27",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q33",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona vilosidades área e distância de difusão"
+    },
+    {
+      "item_id": "SIM1-Q79",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 79 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q31",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q38",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q34",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Associa espectros discretos ao modelo de Bohr"
+    },
+    {
+      "item_id": "SIM1-Q80",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 80 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q37",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q41",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q35",
+        "nota_editorial": 8,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica segunda lei à força normal em elevador"
+    },
+    {
+      "item_id": "SIM1-Q81",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 81 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q23",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q24",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q27",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q36",
+        "nota_editorial": 5,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Reconhece função da mitocôndria em esquema celular"
+    },
+    {
+      "item_id": "SIM1-Q82",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 82 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q35",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q41",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q37",
+        "nota_editorial": 8,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Converte área e aplica princípio de Pascal"
+    },
+    {
+      "item_id": "SIM1-Q83",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 83 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q31",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q40",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q38",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra história da tabela e tendências periódicas"
+    },
+    {
+      "item_id": "SIM1-Q84",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 84 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q23",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q27",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q45",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q39",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Distingue papel do oxigênio e origem do dióxido de carbono"
+    },
+    {
+      "item_id": "SIM1-Q85",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 85 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q38",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q42",
+          "nota_editorial": 2,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q40",
+        "nota_editorial": 3,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona geometria molecular e soma de dipolos"
+    },
+    {
+      "item_id": "SIM1-Q86",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 86 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q35",
+          "nota_editorial": 8,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q41",
+        "nota_editorial": 7,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Converte velocidade e calcula distância em milissegundos"
+    },
+    {
+      "item_id": "SIM1-Q87",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 87 · percurso comum",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q40",
+          "nota_editorial": 3,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q28",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q38",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q42",
+        "nota_editorial": 2,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Combina Lewis função inorgânica titulação e estequiometria"
+    },
+    {
+      "item_id": "SIM1-Q88",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 88 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        },
+        {
+          "tipo": "outro",
+          "evidencia": "A figura nomeia estruturas e reduz a discriminação"
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q24",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q32",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q36",
+          "nota_editorial": 5,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q43",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Relaciona microtúbulos ao fuso e actomiosina à citocinese"
+    },
+    {
+      "item_id": "SIM1-Q89",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 89 · percurso comum",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q29",
+          "nota_editorial": 6,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q30",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q41",
+          "nota_editorial": 7,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q44",
+        "nota_editorial": 6,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Aplica terceira lei de Kepler à razão de semieixos"
+    },
+    {
+      "item_id": "SIM1-Q90",
+      "localizacao": "simulado_01_ssa1_ORGANIZADO_CORRIGIDO.docx · posição 90 · percurso comum",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "motivos_invalidade": [],
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "ruidos": [
+        {
+          "tipo": "outro",
+          "evidencia": "A versão vigente identifica visualmente a alternativa correta com C, Correta ou Gabarito."
+        }
+      ],
+      "comparadores": [
+        {
+          "id": "SSA1-2025-D2-Q23",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q27",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        },
+        {
+          "id": "SSA1-2025-D2-Q39",
+          "nota_editorial": 4,
+          "fonte": "SSA 1 2025 oficial",
+          "motivo_semelhanca": "comparador oficial já selecionado na calibração do espelho 2025"
+        }
+      ],
+      "espelho": {
+        "id": "SSA1-2025-D2-Q45",
+        "nota_editorial": 4,
+        "fonte": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "justificativa": "Integra leitura de gráfico e prevenção de ISTs"
+    }
+  ],
+  "resultados_ssa": {
+    "geral": null,
+    "por_area": {}
+  }
+}

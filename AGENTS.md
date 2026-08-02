@@ -1,10 +1,21 @@
 # Memória permanente do Guia do PAS
 
+> **Hierarquia:** este arquivo concentra as regras gerais. A proibição absoluta de Wikimedia
+> Commons e OpenStax está definida canonicamente em `CLAUDE.md`, é a única exceção a essa
+> centralização e prevalece sobre qualquer orientação visual anterior.
+
 ## Natureza do repositório
 
 Este é um repositório operacional de longo prazo para acompanhar o trabalho recorrente de Davi no Guia do PAS e em frentes relacionadas do cursinho. Não é um projeto descartável dos dois simulados atuais. Toda solução deve ser pensada para reaproveitamento, evolução e auditoria em ciclos futuros.
 
 O escopo pode incluir coordenação de simulados, recrutamento e distribuição de itens, pesquisa de provas oficiais, organização de corpus, elaboração e revisão de questões, montagem de cadernos, gabaritos, pagamentos, materiais e outros fluxos profissionais que o usuário trouxer para este repositório.
+
+## Organização
+
+- `estrutura_provas/`: processos e modelos aplicáveis a diferentes provas e bancas.
+- `simulados_ssa_upe/`: dados, decisões, corpus e operação exclusivos do SSA/UPE.
+- `calibracao_dificuldade/`: modelos, esquemas, agregados e skill compartilhada para estimar e validar dificuldade.
+- Não duplicar no subprojeto SSA uma fonte compartilhada; referenciá-la a partir de `estrutura_provas/` e manter no subprojeto apenas a especialização necessária.
 
 ## Limites
 
@@ -33,6 +44,8 @@ O escopo pode incluir coordenação de simulados, recrutamento e distribuição 
 6. Montar o caderno apenas com itens aprovados.
 7. Conferir prova, gabarito e pagamentos.
 8. Registrar aprendizados para o ciclo seguinte.
+
+O fluxo-base, o método de espelho, o checklist e os modelos comuns ficam em `estrutura_provas/`.
 
 ## Estado inicial do SSA/UPE
 

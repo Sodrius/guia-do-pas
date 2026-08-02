@@ -1,0 +1,174 @@
+=== Arte (n=23) ===
+    8 (34.8%)  Teoria de Artes Cênicas
+    6 (26.1%)  Arte contemporânea
+    3 (13.0%)  Análise artística
+    2 ( 8.7%)  Teoria Musical
+    2 ( 8.7%)  Pré-história, Antiguidade e Idade Média
+    1 ( 4.3%)  Arte neoclássica
+    1 ( 4.3%)  Idade média e renascimento
+
+=== Biologia (n=42) ===
+    5 (11.9%)  Bioquímica
+    5 (11.9%)  Citologia e Transportes
+    4 ( 9.5%)  Origem da Vida
+    4 ( 9.5%)  Sistema Reprodutor e Embriologia
+    3 ( 7.1%)  Histologia humana
+    3 ( 7.1%)  Artrópodes e Equinodermos
+    2 ( 4.8%)  Divisão e ciclo celular
+    2 ( 4.8%)  Sistema Imune
+    2 ( 4.8%)  Metabolismo Energético
+    2 ( 4.8%)  Desequilíbrios Ambientais
+    2 ( 4.8%)  Sistema Digestório
+    2 ( 4.8%)  Sistema Nervoso e endócrino
+    1 ( 2.4%)  Material genético
+    1 ( 2.4%)  Sistema Osteomuscular
+    1 ( 2.4%)  O efeito das drogas no ser humano e na saúde pública
+    1 ( 2.4%)  Cadeia Alimentar e Fluxo Energético
+    1 ( 2.4%)  Introdução à Ecologia
+    1 ( 2.4%)  Teorias Evolutivas
+
+=== Educação Física (n=2) ===
+    2 (100.0%)  Esporte e benefícios para o indivíduo
+
+=== Filosofia (n=18) ===
+    4 (22.2%)  Nascimento da filosofia e os pré-socráticos
+    3 (16.7%)  Método científico
+    3 (16.7%)  Filosofia contemporânea
+    2 (11.1%)  Ética e moral
+    2 (11.1%)  Racionalismo, empirismo e contratualismo
+    1 ( 5.6%)  Conceitos básicos de lógica: Argumento, validade, falsidade, falácia.
+    1 ( 5.6%)  Sócrates, Platão e Aristóteles
+    1 ( 5.6%)  Escola de Frankfurt
+    1 ( 5.6%)  Existencialismo e Schopenhauer
+
+=== Física (n=40) ===
+    7 (17.5%)  Forças e soma vetorial
+    6 (15.0%)  Trabalho e energia
+    5 (12.5%)  MCU - Movimento Circular Uniforme e Uniformemente variado
+    5 (12.5%)  Mecânica impulsiva e colisões
+    4 (10.0%)  Queda Livre e Lançamentos
+    3 ( 7.5%)  Leis de Newton e suas aplicações
+    2 ( 5.0%)  Hidrostática
+    2 ( 5.0%)  MRU e MRUV
+    1 ( 2.5%)  Força magnética
+    1 ( 2.5%)  Leis de kepler
+    1 ( 2.5%)  Gravitação
+    1 ( 2.5%)  Cinemática vetorial
+    1 ( 2.5%)  Calor e troca de calor
+    1 ( 2.5%)  Centro de massa e torque
+
+=== Geografia (n=44) ===
+   11 (25.0%)  Questão ambiental e Saneamento básico
+   11 (25.0%)  Geologia, relevo e solos
+    7 (15.9%)  Climatologia
+    3 ( 6.8%)  Domínios morfoclimáticos brasileiros
+    3 ( 6.8%)  Atualidades
+    2 ( 4.5%)  Cartografia, escalas e fuso horário
+    2 ( 4.5%)  Hidrografia
+    1 ( 2.3%)  Agricultura e agropecuária - contexto brasileiro
+    1 ( 2.3%)  Urbanização
+    1 ( 2.3%)  Agricultura e agropecuária - contexto global e conceitos
+    1 ( 2.3%)  Nova ordem mundial e Globalização
+    1 ( 2.3%)  Fontes de Energia
+
+=== História (n=38) ===
+    7 (18.4%)  Historiografia
+    7 (18.4%)  Grécia antiga
+    4 (10.5%)  Antiguidade oriental
+    3 ( 7.9%)  Roma antiga
+    3 ( 7.9%)  Baixa idade média
+    2 ( 5.3%)  Mundo islâmico na Idade Média
+    2 ( 5.3%)  Início da colonização
+    2 ( 5.3%)  Alta idade média
+    1 ( 2.6%)  Primeira República
+    1 ( 2.6%)  Iluminismo
+    1 ( 2.6%)  Transformações da europa no século xix
+    1 ( 2.6%)  Reformas Religiosas
+    1 ( 2.6%)  Renascimento na História
+    1 ( 2.6%)  Pré-História
+    1 ( 2.6%)  Absolutismo e mercantilismo
+    1 ( 2.6%)  Os povos originários
+
+=== LE (n=44) ===
+   22 (50.0%)  Espanhol
+   22 (50.0%)  Inglês
+
+=== Matemática (n=97) ===
+   12 (12.4%)  Razão, proporção e regra de 3
+   10 (10.3%)  Função quadrática
+    8 ( 8.2%)  Progressão aritmética
+    6 ( 6.2%)  Medidas de tendência central
+    5 ( 5.2%)  Função afim
+    5 ( 5.2%)  Quadriláteros
+    5 ( 5.2%)  Introdução à estatística
+    4 ( 4.1%)  Função exponencial
+    3 ( 3.1%)  Circunferência
+    3 ( 3.1%)  Prismas
+    3 ( 3.1%)  Unidades de medida
+    3 ( 3.1%)  Raciocínio lógico
+    2 ( 2.1%)  Triângulos
+    2 ( 2.1%)  Mínimo múltiplo comum (MMC) e Mínimo divisor comum (MDC)
+    2 ( 2.1%)  Potenciação
+    2 ( 2.1%)  Interpretação de gráficos e tabelas
+    2 ( 2.1%)  Sistemas Lineares
+    2 ( 2.1%)  Porcentagem, Aumentos e Descontos
+    2 ( 2.1%)  Porcentagem
+    2 ( 2.1%)  Progressão geométrica
+    2 ( 2.1%)  Funções compostas
+    1 ( 1.0%)  Permutação e Arranjo
+    1 ( 1.0%)  Estudo da reta
+    1 ( 1.0%)  Escalas
+    1 ( 1.0%)  Introdução à matemática financeira
+    1 ( 1.0%)  Poliedros e planificação de sólidos
+    1 ( 1.0%)  Funções trigonométricas
+    1 ( 1.0%)  Cilindros
+    1 ( 1.0%)  Combinação
+    1 ( 1.0%)  Conjuntos e Conjuntos Numéricos
+    1 ( 1.0%)  Triângulo retângulo e relaçoes trigonométricas
+    1 ( 1.0%)  Medidas de dispersão
+    1 ( 1.0%)  Estudo da circunferência
+
+=== Português (n=66) ===
+   33 (50.0%)  Compreensão e Interpretação textual
+    8 (12.1%)  Barroco
+    7 (10.6%)  Arcadismo e Neoclassicismo
+    5 ( 7.6%)  Interpretação de imagens, charges e tirinhas
+    4 ( 6.1%)  Tipologia Textual
+    2 ( 3.0%)  Outros gêneros textuais
+    1 ( 1.5%)  Morfologia
+    1 ( 1.5%)  Quinhentismo
+    1 ( 1.5%)  Período composto
+    1 ( 1.5%)  Concordância verbal e nominal
+    1 ( 1.5%)  Período simples
+    1 ( 1.5%)  Variação linguística
+    1 ( 1.5%)  Produções Contemporâneas
+
+=== Química (n=37) ===
+    9 (24.3%)  Leis ponderais e Estequiometria
+    4 (10.8%)  Estrutura e modelos atômicos
+    4 (10.8%)  Ligações Químicas
+    3 ( 8.1%)  Radioatividade
+    3 ( 8.1%)  Ácidos e bases
+    2 ( 5.4%)  Funções orgânicas e nomenclaturas
+    2 ( 5.4%)  Tabela Periódica
+    1 ( 2.7%)  Transformações da matéria
+    1 ( 2.7%)  Princípios da química orgânica
+    1 ( 2.7%)  Reações inorgânicas
+    1 ( 2.7%)  Polaridade
+    1 ( 2.7%)  Propriedades da Matéria
+    1 ( 2.7%)  Reações orgânicas
+    1 ( 2.7%)  Eletroquímica
+    1 ( 2.7%)  Propriedades dos compostos orgânicos
+    1 ( 2.7%)  Estados físicos e separação de misturas
+    1 ( 2.7%)  Equilíbrio iônico
+
+=== Sociologia (n=21) ===
+    5 (23.8%)  Antropologia e cultura
+    5 (23.8%)  Nascimento da sociologia, Comte, Durkheim e o Positivismo
+    3 (14.3%)  Max Weber e Karl Marx
+    3 (14.3%)  Política, poder e Estado
+    2 ( 9.5%)  Gênero e diversidade sexual
+    1 ( 4.8%)  Questão indígena e Meio ambiente
+    1 ( 4.8%)  Juventude, cultura e meios de comunicação
+    1 ( 4.8%)  Construção étnico-racial do Brasil e o Racismo estrutural
+

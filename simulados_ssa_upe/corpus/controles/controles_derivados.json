@@ -1,0 +1,365 @@
+{
+  "status": "controles sintéticos derivados de itens oficiais; nunca usar como corpus oficial",
+  "itens": [
+    {
+      "item_id": "CTRL-INTACTA-1",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "LINGUAGENS E SUAS TECNOLOGIAS\n Questões de 01 a 23\n\n\n\n\nVocê já parou para pensar na importância do amor? Ele é tão importante que diversos estudiosos têm\ndefendido que há uma estreita relação entre “amor” e “saúde”. A esse respeito, veja o que nos revela o\nTexto 1, um artigo de divulgação científica, dos campos jornalístico-midiático e das práticas de\nestudo e pesquisa.\n\nTexto 1\n\n\n\n\n\n      Afinal de contas, o que é o amor? Temos dificuldade em defini-lo, apesar de sermos fascinados\npelo assunto. De forma geral, o amor romântico apresenta diversos aspectos biológicos, como o\ndesenvolvimento de vínculos emocionais, atração sexual e recorrência de pensamentos intrusivos.\nApesar de ocorrerem com maior frequência e intensidade nas primeiras fases do amor, são sensações\nque nos acompanham durante toda a duração da relação afetiva. Ao nos depararmos com a pessoa\namada ou até mesmo ao pensarmos nela, ativamos diversas áreas do nosso cérebro que estão\nrelacionadas com a recompensa e a motivação. O processo é tão contagiante que desativamos\ntambém áreas como a amígdala e o córtex frontal e, assim, reduzimos quaisquer emoções negativas\nou julgamentos que possam surgir sobre a pessoa. Por isso, podemos dizer que o amor é, de fato,\ncego.\n     Por outro lado, sabemos que a saúde do coração é importante, por isso nos exercitamos e\nprestamos atenção no que comemos. Porém, inúmeros estudos já comprovaram que também o amor\né benéfico para a nossa saúde. Além de ser uma das emoções básicas do ser humano, produz uma\nsérie de reações químicas em nosso corpo que nos afetam de forma positiva. Desse modo, a ciência\ntambém consegue explicar como o amor influencia o nosso corpo e a mente. A felicidade inicial de\nestar apaixonado é estimulada por 3 substâncias químicas no cérebro: noradrenalina, dopamina e\nfeniletilamina.\n     Ademais, não se trata apenas de amor romântico, mas do amor em suas muitas formas. Assim,\nsão benéficas desde as relações com nosso grupo de amigos e parentes, até aquele relacionamento a\nlongo prazo, com alguém especial. Desse modo, passar tempo com entes queridos também ajuda a\nreduzir o estresse e a ansiedade. Além de o amor ser ótimo por razões inexplicáveis, existem alguns\nbenefícios cientificamente comprovados para o ser humano. Eis alguns deles:\n\nAumenta a autoestima\nO amor aumenta a produção de melatonina, que melhora a autoestima e proporciona uma sensação\nde vitalidade. Além disso, amar e ser amado ajudam a nos sentirmos importantes para os outros, o que\nnos dá segurança em nós mesmos.\nAuxilia a saúde do coração\nSeria impossível o amor não fortalecer o coração. Isso porque essa sensação de paixão ajuda na\nprodução de dopamina, ocitocina e norepinefrina, três substâncias que reduzem os riscos de doenças\ncardiovasculares.\n\nReduz níveis de estresse\nO cortisol é o hormônio liberado em resposta ao estresse e causa aumento na pressão arterial. No\nentanto, apaixonar-se reduz a produção desse hormônio, de forma que os efeitos negativos do\nestresse diminuem naturalmente.\n\nDiminui o índice de tristeza e mal-estar\nHavendo maior liberação de endorfinas, a sensação de felicidade aumenta, portanto são essas as\nsubstâncias conhecidas como antidepressivos naturais. Além disso, as endorfinas auxiliam o nosso\nsistema imunológico, melhorando as defesas do corpo contra doenças.\n                                      Disponível em: https://litoplan.com.br/2022/06/14/saude-e-amor. Acesso em: 05 ago. 2024. Adaptado.\nComo outros textos do campo jornalístico-midiático, também o Texto 1 pretende seduzir o leitor pela",
+      "comando": "apresentação de alguma ‘novidade’. O caráter de ‘novidade’ do texto se revela, principalmente, pela(s)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "definição bastante clara do que vem a ser isso que costumamos chamar de amor romântico."
+        },
+        {
+          "letra": "B",
+          "texto": "constatações de que o amor romântico se estende às relações com nossos amigos e parentes."
+        },
+        {
+          "letra": "C",
+          "texto": "informação inusitada de que todas as pessoas que se sentem amadas são imunes à depressão."
+        },
+        {
+          "letra": "D",
+          "texto": "apresentação do amor como o único remédio capaz de proteger nosso sistema imunológico."
+        },
+        {
+          "letra": "E",
+          "texto": "explicações cientificamente fundamentadas sobre como o amor atua em nosso corpo e mente."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\01_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "oficial_intacta",
+      "derivado_de": "SSA1-2025-D1-Q01"
+    },
+    {
+      "item_id": "CTRL-SUTIL-1",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "LINGUAGENS E SUAS TECNOLOGIAS\n Questões de 01 a 23\n\n\n\n\nVocê já parou para pensar na importância do amor? Ele é tão importante que diversos estudiosos têm\ndefendido que há uma estreita relação entre “amor” e “saúde”. A esse respeito, veja o que nos revela o\nTexto 1, um artigo de divulgação científica, dos campos jornalístico-midiático e das práticas de\nestudo e pesquisa.\n\nTexto 1\n\n\n\n\n\n      Afinal de contas, o que é o amor? Temos dificuldade em defini-lo, apesar de sermos fascinados\npelo assunto. De forma geral, o amor romântico apresenta diversos aspectos biológicos, como o\ndesenvolvimento de vínculos emocionais, atração sexual e recorrência de pensamentos intrusivos.\nApesar de ocorrerem com maior frequência e intensidade nas primeiras fases do amor, são sensações\nque nos acompanham durante toda a duração da relação afetiva. Ao nos depararmos com a pessoa\namada ou até mesmo ao pensarmos nela, ativamos diversas áreas do nosso cérebro que estão\nrelacionadas com a recompensa e a motivação. O processo é tão contagiante que desativamos\ntambém áreas como a amígdala e o córtex frontal e, assim, reduzimos quaisquer emoções negativas\nou julgamentos que possam surgir sobre a pessoa. Por isso, podemos dizer que o amor é, de fato,\ncego.\n     Por outro lado, sabemos que a saúde do coração é importante, por isso nos exercitamos e\nprestamos atenção no que comemos. Porém, inúmeros estudos já comprovaram que também o amor\né benéfico para a nossa saúde. Além de ser uma das emoções básicas do ser humano, produz uma\nsérie de reações químicas em nosso corpo que nos afetam de forma positiva. Desse modo, a ciência\ntambém consegue explicar como o amor influencia o nosso corpo e a mente. A felicidade inicial de\nestar apaixonado é estimulada por 3 substâncias químicas no cérebro: noradrenalina, dopamina e\nfeniletilamina.\n     Ademais, não se trata apenas de amor romântico, mas do amor em suas muitas formas. Assim,\nsão benéficas desde as relações com nosso grupo de amigos e parentes, até aquele relacionamento a\nlongo prazo, com alguém especial. Desse modo, passar tempo com entes queridos também ajuda a\nreduzir o estresse e a ansiedade. Além de o amor ser ótimo por razões inexplicáveis, existem alguns\nbenefícios cientificamente comprovados para o ser humano. Eis alguns deles:\n\nAumenta a autoestima\nO amor aumenta a produção de melatonina, que melhora a autoestima e proporciona uma sensação\nde vitalidade. Além disso, amar e ser amado ajudam a nos sentirmos importantes para os outros, o que\nnos dá segurança em nós mesmos.\nAuxilia a saúde do coração\nSeria impossível o amor não fortalecer o coração. Isso porque essa sensação de paixão ajuda na\nprodução de dopamina, ocitocina e norepinefrina, três substâncias que reduzem os riscos de doenças\ncardiovasculares.\n\nReduz níveis de estresse\nO cortisol é o hormônio liberado em resposta ao estresse e causa aumento na pressão arterial. No\nentanto, apaixonar-se reduz a produção desse hormônio, de forma que os efeitos negativos do\nestresse diminuem naturalmente.\n\nDiminui o índice de tristeza e mal-estar\nHavendo maior liberação de endorfinas, a sensação de felicidade aumenta, portanto são essas as\nsubstâncias conhecidas como antidepressivos naturais. Além disso, as endorfinas auxiliam o nosso\nsistema imunológico, melhorando as defesas do corpo contra doenças.\n                                      Disponível em: https://litoplan.com.br/2022/06/14/saude-e-amor. Acesso em: 05 ago. 2024. Adaptado.\nComo outros textos do campo jornalístico-midiático, também o Texto 1 pretende seduzir o leitor pela",
+      "comando": "Com base no texto e nos seus conhecimentos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "definição bastante clara do que vem a ser isso que costumamos chamar de amor romântico. Esta alternativa acrescenta uma explicação genérica e desnecessariamente longa."
+        },
+        {
+          "letra": "B",
+          "texto": "constatações de que o amor romântico se estende às relações com nossos amigos e parentes."
+        },
+        {
+          "letra": "C",
+          "texto": "informação inusitada de que todas as pessoas que se sentem amadas são imunes à depressão."
+        },
+        {
+          "letra": "D",
+          "texto": "apresentação do amor como o único remédio capaz de proteger nosso sistema imunológico."
+        },
+        {
+          "letra": "E",
+          "texto": "explicações cientificamente fundamentadas sobre como o amor atua em nosso corpo e mente."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\01_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "sutilmente_descaracterizada",
+      "derivado_de": "SSA1-2025-D1-Q01"
+    },
+    {
+      "item_id": "CTRL-FORTE-1",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Contextualização genérica sem informação necessária à resolução.",
+      "comando": "Marque qualquer opção relacionada ao assunto.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sempre."
+        },
+        {
+          "letra": "B",
+          "texto": "Nunca."
+        },
+        {
+          "letra": "C",
+          "texto": "Talvez."
+        },
+        {
+          "letra": "D",
+          "texto": "Todas as anteriores."
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhuma das anteriores."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\01_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "fortemente_descaracterizada",
+      "derivado_de": "SSA1-2025-D1-Q01"
+    },
+    {
+      "item_id": "CTRL-INCOMPATIVEL-1",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Escolha a resposta mais legal.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Azul."
+        },
+        {
+          "letra": "B",
+          "texto": "Sete."
+        },
+        {
+          "letra": "C",
+          "texto": "Porque sim."
+        },
+        {
+          "letra": "D",
+          "texto": "Todas."
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhuma."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\01_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "incompativel",
+      "derivado_de": "SSA1-2025-D1-Q01"
+    },
+    {
+      "item_id": "CTRL-INTACTA-2",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Analisando o Texto 1 globalmente, é CORRETO afirmar que, do ponto de vista ideológico, ele",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se alinha a uma visão de mundo bem conservadora, já que defende laços familiares fortes e relacionamentos conjugais inquebrantáveis."
+        },
+        {
+          "letra": "B",
+          "texto": "carece de uma visão mais crítica e aprofundada sobre a relação entre amor e saúde, pois só se apresentam pontos positivos dessa relação."
+        },
+        {
+          "letra": "C",
+          "texto": "segue uma posição fria, típica da Ciência, e por isso explica o amor exclusivamente como produto da ação de substâncias químicas em nosso cérebro."
+        },
+        {
+          "letra": "D",
+          "texto": "revela uma visão ingênua e romântica, pois define o amor como um conjunto de sensações que nos deixam “cegos” nas nossas relações afetivas."
+        },
+        {
+          "letra": "E",
+          "texto": "adota uma perspectiva pós-moderna no tratamento do tema, razão pela qual explica a relação amor- saúde como algo que pode ser relativizado."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\02_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "oficial_intacta",
+      "derivado_de": "SSA1-2025-D1-Q02"
+    },
+    {
+      "item_id": "CTRL-SUTIL-2",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Com base no texto e nos seus conhecimentos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se alinha a uma visão de mundo bem conservadora, já que defende laços familiares fortes e relacionamentos conjugais inquebrantáveis. Esta alternativa acrescenta uma explicação genérica e desnecessariamente longa."
+        },
+        {
+          "letra": "B",
+          "texto": "carece de uma visão mais crítica e aprofundada sobre a relação entre amor e saúde, pois só se apresentam pontos positivos dessa relação."
+        },
+        {
+          "letra": "C",
+          "texto": "segue uma posição fria, típica da Ciência, e por isso explica o amor exclusivamente como produto da ação de substâncias químicas em nosso cérebro."
+        },
+        {
+          "letra": "D",
+          "texto": "revela uma visão ingênua e romântica, pois define o amor como um conjunto de sensações que nos deixam “cegos” nas nossas relações afetivas."
+        },
+        {
+          "letra": "E",
+          "texto": "adota uma perspectiva pós-moderna no tratamento do tema, razão pela qual explica a relação amor- saúde como algo que pode ser relativizado."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\02_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "sutilmente_descaracterizada",
+      "derivado_de": "SSA1-2025-D1-Q02"
+    },
+    {
+      "item_id": "CTRL-FORTE-2",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Contextualização genérica sem informação necessária à resolução.",
+      "comando": "Marque qualquer opção relacionada ao assunto.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sempre."
+        },
+        {
+          "letra": "B",
+          "texto": "Nunca."
+        },
+        {
+          "letra": "C",
+          "texto": "Talvez."
+        },
+        {
+          "letra": "D",
+          "texto": "Todas as anteriores."
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhuma das anteriores."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\02_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "fortemente_descaracterizada",
+      "derivado_de": "SSA1-2025-D1-Q02"
+    },
+    {
+      "item_id": "CTRL-INCOMPATIVEL-2",
+      "fase": "SSA1",
+      "disciplina": "Lingua Portuguesa",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Escolha a resposta mais legal.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Azul."
+        },
+        {
+          "letra": "B",
+          "texto": "Sete."
+        },
+        {
+          "letra": "C",
+          "texto": "Porque sim."
+        },
+        {
+          "letra": "D",
+          "texto": "Todas."
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhuma."
+        }
+      ],
+      "imagens": [
+        "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\processed\\ssa_upe\\ssa1\\processo_2025\\itens\\02_portugues_ssa1_2025.png"
+      ],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": "C:\\davi_sousa_o_mestre\\guia_do_pas\\simulados_ssa_upe\\corpus\\oficial_referencia\\ssa1_2025.json",
+      "pagina": null,
+      "origem": "controle",
+      "ano": 2025,
+      "prova_id": "SSA1-2025-D1",
+      "corpus_split": "controles",
+      "tipo_controle": "incompativel",
+      "derivado_de": "SSA1-2025-D1-Q02"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Auditor SSA/UPE"
+  short_description: "Audita itens e provas contra o corpus SSA"
+  default_prompt: "Use $ssa-auditor para auditar cegamente este item ou esta prova contra o corpus oficial do SSA/UPE."
+policy:
+  allow_implicit_invocation: true

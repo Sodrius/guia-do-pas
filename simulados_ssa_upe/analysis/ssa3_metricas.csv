@@ -1,0 +1,21 @@
+ano_processo,dia,questoes,organizacao,componentes_ou_faixas,alternativas,duracao_minutos,nulas_gabarito_definitivo,quantidade_nulas,status_corpus_local,observacao
+2017,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,17,1,validado,
+2017,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,39,1,validado,
+2018,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,,0,validado,
+2018,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,2;26;43,3,validado,
+2019,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,,0,validado,
+2019,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,20,1,validado,
+2020,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,15,1,validado,manual 2020 confirma disciplinas isoladas (ANEXO III)
+2020,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,34,1,validado,
+2021,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,16;23,2,validado,manual 2021 idêntico ao de 2020 na estrutura e nas obras indicadas
+2021,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,27,1,validado,
+2022,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,,0,validado,
+2022,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,21,1,validado,
+2023,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,17;18,2,validado,
+2023,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,8;27,2,validado,
+2024,1,42,disciplinas,"Língua Portuguesa 1-12; Matemática 13-24; Língua Estrangeira (Inglês/Espanhol) 25-34; Filosofia 35-42",5,,,0,validado,último processo no formato disciplinar de 100 itens
+2024,2,58,disciplinas,"Biologia 1-10; Química 11-20; Física 21-30; História 31-40; Geografia 41-50; Sociologia 51-58",5,,17;22,2,validado,
+2025,1,45,areas,"Linguagens e suas Tecnologias 1-17 (Português/Gramática/Literatura) + Língua Estrangeira 18-23 (Inglês ou Espanhol); Ciências Humanas e Sociais Aplicadas 24-45",5,270,34,1,validado_sem_camada_texto,"virada de formato (100->95); caderno escaneado, sem recorte/metadado item a item ainda (17 âncoras pendentes em segmentar_ssa3.py)"
+2025,2,50,areas,"Matemática e suas Tecnologias 1-23; Ciências da Natureza e suas Tecnologias 24-50",5,270,47,1,validado,recortes e metadados completos (50/50)
+2026,1,45,areas,"Linguagens e suas Tecnologias 1-17 (Português/Gramática/Literatura) + Língua Estrangeira 18-23 (Inglês ou Espanhol); Ciências Humanas e Sociais Aplicadas 24-45",5,270,,0,validado,recortes e metadados completos (45/45); manual 2026 confirma áreas BNCC (ANEXO IV)
+2026,2,50,areas,"Matemática e suas Tecnologias 1-23; Ciências da Natureza e suas Tecnologias 24-50",5,270,36,1,validado,recortes e metadados completos (50/50)

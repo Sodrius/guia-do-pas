@@ -1,0 +1,38 @@
+# Configuração local de ferramentas
+.claude/settings.local.json
+
+# Artefatos locais do Python
+__pycache__/
+*.py[cod]
+
+# Calibração de dificuldade: dados grandes, transitórios ou individuais
+calibracao_dificuldade/dados/brutos/enem/*
+!calibracao_dificuldade/dados/brutos/enem/.gitkeep
+calibracao_dificuldade/dados/provas_autorais_sem_canonico/*
+!calibracao_dificuldade/dados/provas_autorais_sem_canonico/.gitkeep
+calibracao_dificuldade/dados/respostas_anonimas/individuais/*
+!calibracao_dificuldade/dados/respostas_anonimas/individuais/.gitkeep
+calibracao_dificuldade/dados/temporarios/
+calibracao_dificuldade/.tmp_ssa1v1_latest/
+
+# Saída gerada pelas rodadas de auditoria (26k arquivos, regenerável)
+simulados_ssa_upe/reports/
+
+# Corpus pesado: PDFs oficiais e derivados, remontáveis por
+# simulados_ssa_upe/scripts/montar_provas_oficiais.ps1
+simulados_ssa_upe/corpus/provas_oficiais/**
+!simulados_ssa_upe/corpus/provas_oficiais/**/
+!simulados_ssa_upe/corpus/provas_oficiais/**/*.md
+
+# Área de trabalho transitória
+upar coisas/revisao_tmp/
+
+# Cadernos, provas e scans: binários pesados que vivem no disco e no Drive,
+# não no histórico do git. Texto, dados e scripts continuam versionados.
+*.doc
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.ogg

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "grouping_rule": "prova_id ou ano; nunca sortear questões da mesma prova entre splits",
+  "answer_storage": "gabaritos.json separado do conteúdo cego",
+  "splits": {
+    "oficial_referencia": "Exemplos identificados permitidos aos agentes; dividir por prova/ano.",
+    "oficial_validacao": "Calibração de pesos e limites; nunca misturar provas com o teste.",
+    "oficial_teste_oculto": "Rótulos ocultos dos julgadores; separar por prova/ano.",
+    "controles": "Controles de competência, fora das métricas da prova do usuário.",
+    "autorais_historicas": "Histórico para avaliação distributiva, nunca como catálogo fixo de defeitos."
+  },
+  "warning": "Não inserir questões fictícias como corpus oficial."
+}

@@ -1,0 +1,3511 @@
+{
+  "grupo": "SSA2-2025",
+  "regra_split": "ano inteiro; nenhuma questão deste grupo aparece em outro split",
+  "hashes_fontes": {
+    "SSA2_2025_Prova_Dia1.pdf": "e9646381575bd669a1a9cd94c5bbf5eb219c48c9d4379f96944197fab3e679c3",
+    "SSA2_2025_Prova_Dia2.pdf": "c215073139c444d01b917bd78b1ba67b78a3db1e40bae028acbcf7decd26ce41"
+  },
+  "status": "extração automática; conferir itens visuais e paginação",
+  "itens": [
+    {
+      "item_id": "SSA2-2025-D1-Q01",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Dados como tema, autoria, seleção das informações e pontos de vista adotados no Texto 1 revelam",
+      "comando": "que seu autor",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "busca denunciar o desrespeito aos direitos dos povos indígenas, especialmente, à comunidade universitária da USP."
+        },
+        {
+          "letra": "B",
+          "texto": "atua em contexto público a fim de desmistificar uma visão inadequada e discriminatória sobre os povos indígenas do Brasil."
+        },
+        {
+          "letra": "C",
+          "texto": "difunde a existência de grupos indígenas isolados para defender seus direitos de acesso a bens civilizatórios, como educação e saúde."
+        },
+        {
+          "letra": "D",
+          "texto": "restringe o problema relativo aos povos indígenas a um público específico, aquele que se engaja em prol dessa causa."
+        },
+        {
+          "letra": "E",
+          "texto": "objetiva denunciar as péssimas condições de vida dos indígenas que vivem em São Paulo, a fim de obter apoio para esses grupos. LINGUAGENS E SUAS TECNOLOGIAS Questões de 01 a 23 SSA UPE – 2ª FASE 1º DIA 4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q02",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A autenticidade das informações que constam no Texto 1 é assegurada ao leitor em razão,",
+      "comando": "principalmente,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do reconhecido prestígio da USP, em cuja editora o texto foi publicado."
+        },
+        {
+          "letra": "B",
+          "texto": "de o autor reunir dados referendados por suas pesquisas na Universidade."
+        },
+        {
+          "letra": "C",
+          "texto": "do emprego de dados e contextos amplamente admitidos como evidência."
+        },
+        {
+          "letra": "D",
+          "texto": "da associação da imagem do autor ao indígena das páginas da História."
+        },
+        {
+          "letra": "E",
+          "texto": "da presença de dados facilmente acessados em qualquer site da internet."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q03",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Releia: “Os indígenas isolados que vivem no mundo contemporâneo não existem para grande parte da sociedade. Que sorte a deles! Por outro lado, é um perigo em uma sociedade com fome de capitalismo”. Assinale a alternativa que resume CORRETAMENTE o posicionamento argumentativo desse",
+      "comando": "trecho.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quem vive no mundo contemporâneo não pode acreditar no fato de que existem alguns indígenas isolados no Brasil."
+        },
+        {
+          "letra": "B",
+          "texto": "Grande parte da nossa sociedade tem a sorte de não conviver com os indígenas que vivem isolados do mundo civilizado."
+        },
+        {
+          "letra": "C",
+          "texto": "Os indígenas que se mantêm isolados da sociedade correm mais riscos que aqueles integrados às grandes cidades."
+        },
+        {
+          "letra": "D",
+          "texto": "O capitalismo é um dos grandes riscos, principalmente para uma parte da nossa sociedade contemporânea."
+        },
+        {
+          "letra": "E",
+          "texto": "Os indígenas isolados têm vantagem quando ignorados pela sociedade, mas a ganância capitalista é uma grave ameaça. Texto 2 O livro traça um panorama sobre os povos indígenas isolados, de diversos territórios e regiões do Brasil, e reúne artigos de pesquisadores que se debruçaram sobre diferentes temas e regiões, trazendo, em grande parte dos casos, a perspectiva dos indígenas contatados que compartilham o território com os grupos isolados. Uirá Garcia escreve sobre os Awá Guajás, do Maranhão. Bruce Albert e Estevão Bertoni, sobre os isolados da Terra Indígena Yanomami (RR). Karen Shiratori, sobre os kawahivas que perambulam pelo sul do Amazonas, próximos aos índios Tenharim. O prefácio é de Eduardo Viveiros de Castro. O livro traz o depoimento dos coordenadores das Frentes de Proteção Etnoambiental da Funai, visões do front de quem SSA UPE – 2ª FASE 1º DIA 5 vive e atua nos rincões mais afastados da Amazônia. Essas populações resistem nos últimos redutos de floresta, enquanto as dos não indígenas aproximam-se cada vez mais em sua busca por riquezas. Em algumas regiões, como a dos Kawahivas do Rio Pardo, no Mato Grosso, ou a dos os Awá Guajás, no Maranhão, os isolados sobrevivem a seu modo a poucos quilômetros de garimpeiros, caçadores e madeireiros. Uma vida em fuga, protegendo-se na invisibilidade que a floresta oferece. brasileira. Acesso em: 21 jun. 2024. Adaptado."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://acervo.socioambiental.org/acervo/publicacoes-isa/cercos-e-resistencias-povos-indigenas-isolados-na-amazonia-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q04",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A resenha do livro “Cercos e Resistências: povos indígenas isolados na Amazônia Brasileira” (Texto 2), publicada em ambiente digital, tem por interlocutor preferencial o público que estuda o tema",
+      "comando": "do livro. Qual elemento atende especialmente ao interesse de estudo do público leitor em questão?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As imagens da capa."
+        },
+        {
+          "letra": "B",
+          "texto": "As informações de identificação da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "Os nomes dos organizadores do livro."
+        },
+        {
+          "letra": "D",
+          "texto": "A cidade e editora de publicação da obra."
+        },
+        {
+          "letra": "E",
+          "texto": "Os hiperlinks, que levam a mais conteúdo."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q05",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os Textos 1 e 2 têm autoria e gêneros diferentes, mas exploram o mesmo tema principal. Uma ideia",
+      "comando": "que eles partilham acerca desse tema aparece no seguinte trecho do Texto 2:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“O livro traça um panorama sobre os povos indígenas isolados, de diversos territórios e regiões do Brasil [...]”."
+        },
+        {
+          "letra": "B",
+          "texto": "“[O livro] reúne artigos de pesquisadores que se debruçaram sobre diferentes temas e regiões [...]”."
+        },
+        {
+          "letra": "C",
+          "texto": "“O livro traz o depoimento [...] de quem vive e atua nos rincões mais afastados da Amazônia”."
+        },
+        {
+          "letra": "D",
+          "texto": "“Essas populações resistem [...] enquanto os não indígenas aproximam-se cada vez mais em sua busca por riquezas”."
+        },
+        {
+          "letra": "E",
+          "texto": "“Em algumas regiões, como a dos Kawahivas do Rio Pardo, no Mato Grosso, ou a dos Awá Guajás, no Maranhão, os isolados sobrevivem a seu modo [...]”."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q06",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Considerando o tema do livro resenhado e o vocabulário do Texto 2, assinale a alternativa em que",
+      "comando": "as duas expressões são as de maior interesse do público leitor preferencial do livro.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Panorama; diversos territórios."
+        },
+        {
+          "letra": "B",
+          "texto": "Povos indígenas isolados; artigos de pesquisadores."
+        },
+        {
+          "letra": "C",
+          "texto": "Regiões do Brasil; perspectiva dos indígenas."
+        },
+        {
+          "letra": "D",
+          "texto": "O prefácio; o depoimento."
+        },
+        {
+          "letra": "E",
+          "texto": "Amazônia; Mato Grosso. Texto 3 Meu canto de morte, Guerreiros, ouvi: Sou filho das selvas, Nas selvas cresci; Guerreiros, descendo Da tribo Tupi. Da tribo pujante, Que agora anda errante Por fado inconstante, Guerreiros, nasci: Sou bravo, sou forte, Sou filho do Norte; Meu canto de morte, Guerreiros, ouvi. GONÇALVES DIAS, A. I-Juca Pirama. Excerto. Glossário: *pujante: forte. *errante: andante, sem rumo. *fado: destino, sina. SSA UPE – 2ª FASE 1º DIA 6"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q07",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 3, trecho de um poema de Gonçalves Dias, de 1851, traz o discurso de um indígena que fala de si mesmo e do seu povo. Apesar da diferença de épocas, há um ponto em comum entre a realidade criada para o indígena do poema e a vivenciada pelos indígenas do nosso tempo",
+      "comando": "(Textos 1 e 2), no que se refere",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao habitat dos indígenas de hoje, que é restrito à selva."
+        },
+        {
+          "letra": "B",
+          "texto": "à altivez dos indígenas do passado, revelada nas guerras tribais."
+        },
+        {
+          "letra": "C",
+          "texto": "à preservação de rituais ancestrais, como o “canto de morte”."
+        },
+        {
+          "letra": "D",
+          "texto": "à submissão do indígena de hoje aos valores ditos modernos."
+        },
+        {
+          "letra": "E",
+          "texto": "a um presente e futuro ainda incertos para os indígenas. Texto 4 Em missão de paz, os irmãos salesianos chegaram à terra dos Bororos, em Mato Grosso, em 1895. Anteriormente, já havia sido tentado contato com os índios, mas o conflito pela terra provocou muitas mortes, resultando na fuga dos índios, que não aceitavam se submeter nem abandonar seus costumes."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://brasilianafotografica.bn.gov.br/?tag=indios Acesso em: 22 jun. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q04-V2",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na contemporaneidade, os povos indígenas resistem à submissão expressa no Texto 4 e defendem a proteção da terra e dos indígenas isolados.",
+      "comando": "Estão CORRETAS, apenas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 e 3."
+        },
+        {
+          "letra": "B",
+          "texto": "1 e 4."
+        },
+        {
+          "letra": "C",
+          "texto": "2 e 3."
+        },
+        {
+          "letra": "D",
+          "texto": "2 e 4."
+        },
+        {
+          "letra": "E",
+          "texto": "2, 3 e 4. Padre Antônio Malan, inspetor da Missão Salesiana, e o bororo Miguel, filho do capitão Major. 1908."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q09",
+      "fase": "SSA2",
+      "disciplina": "Arte",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "As danças de salão, como a salsa, o tango e o forró, têm uma longa história e são conhecidas por suas dinâmicas de parceria. Tradicionalmente, esses papéis são divididos em uma pessoa que conduz e uma outra pessoa sendo conduzida, processo que caracteriza essa dança como Dança de Salão.",
+      "comando": "Como as danças de salão podem refletir e reforçar os padrões normativos de gênero?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Promovendo igualdade de papéis no processo de condução entre homens e mulheres."
+        },
+        {
+          "letra": "B",
+          "texto": "Incentivando padrões em que ambos os parceiros experimentem os papéis de condutor e conduzido."
+        },
+        {
+          "letra": "C",
+          "texto": "Estabelecendo papéis fixos de condutor para homens e conduzido para mulheres."
+        },
+        {
+          "letra": "D",
+          "texto": "Eliminando qualquer forma de distinção de papéis durante a prática da dança."
+        },
+        {
+          "letra": "E",
+          "texto": "Garantindo que as mulheres sempre tomem a iniciativa na dança no papel de conduzir."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q10",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "As práticas de aventura na natureza, como o montanhismo, o rafting e o trekking, promovem o contato direto com ambientes naturais. Contudo, essas atividades podem causar impactos ambientais significativos se não forem realizadas de forma sustentável. fundo_60429822.htm. Acesso em: 05 ago. 2024. A imagem traz um grupo de montanhistas escalando uma montanha, com uma paisagem natural ao fundo.",
+      "comando": "Quais são algumas das principais preocupações ambientais relacionadas ao montanhismo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Aumento da biodiversidade local e melhoria da qualidade do ar e da terra."
+        },
+        {
+          "letra": "B",
+          "texto": "Destruição da vegetação, erosão do solo e poluição causada por resíduos deixados pelos praticantes."
+        },
+        {
+          "letra": "C",
+          "texto": "Criação de novos habitats e recuperação de áreas degradadas."
+        },
+        {
+          "letra": "D",
+          "texto": "Redução da emissão de gases de efeito estufa e combate às mudanças climáticas."
+        },
+        {
+          "letra": "E",
+          "texto": "Melhoria das condições dos ecossistemas aquáticos próximos. SSA UPE – 2ª FASE 1º DIA 8 Texto 5"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://br.freepik.com/fotos-premium/um-grupo-de-pessoas-subindo-uma-montanha-com-uma-montanha-ao-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q11",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 5 é parte de um artigo escrito há alguns anos pelo célebre escritor brasileiro Jorge Amado.",
+      "comando": "Quanto à perspectiva adotada em relação ao tema, é CORRETO afirmar que o escritor",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concebe um artista humanizado pela luta cotidiana, parte de sua arte."
+        },
+        {
+          "letra": "B",
+          "texto": "argumenta a favor de uma imagem introspectiva, reflexiva, de artista."
+        },
+        {
+          "letra": "C",
+          "texto": "considera que o artista deve se isolar para exercer bem o seu ofício."
+        },
+        {
+          "letra": "D",
+          "texto": "critica a atuação de artistas e intelectuais nos acontecimentos políticos."
+        },
+        {
+          "letra": "E",
+          "texto": "defende que a “arte pela arte” marque a posição dos artistas no mundo."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q13",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O poema de Olavo Bilac (Texto 6) tematiza o próprio fazer poético. Acerca de alguns recursos",
+      "comando": "estilísticos e linguísticos do poema, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A repetição da conjunção “e”, no quarto verso da primeira estrofe, tem como efeito estético construir a imagem dos gestos repetitivos e extenuantes de um trabalhador."
+        },
+        {
+          "letra": "B",
+          "texto": "Ao comparar o poeta a um frade beneditino, o autor evidencia o seu objetivo mais importante, que é o da sacralização da arte poética."
+        },
+        {
+          "letra": "C",
+          "texto": "Com a palavra “mestre”, empregada na terceira estrofe do poema, o autor pretende imprimir, no poema, os méritos da pessoa que ensina a sua arte."
+        },
+        {
+          "letra": "D",
+          "texto": "A figura dos “andaimes do edifício” é empregada pelo poeta como uma metáfora positiva, com a pretensão de fazer referência à beleza da arte poética."
+        },
+        {
+          "letra": "E",
+          "texto": "O emprego da inicial maiúscula em “Verdade” e “Beleza” pretende particularizar conceitos que são fundamentais para referir os ideais da literatura contemporânea. Texto 7 Alexandrino Um, dois, três, quatro Um, dois, três, quatro Um, dois, três, quatro, cinco Seis, sete, oito, nove, dez, onze, doze Alexandrino, Alexandrino O baile é livre pra novinha e pro menino Alexandrino, Alexandrino Olavo Brás Martins dos Guimarães Bilac [...] Caetano Veloso e Moreno Veloso. In: Ofertório. Uns Produções Artísticas; Universal Music, 2018 *alexandrino adjetivo, substantivo masculino. De Alexandria, no Egito. Poética: verso de doze sílabas. Arte alexandrina: arte refinada. Poesia alexandrina, poesia grega, erudita e refinada, que floresceu em Alexandria, nos sécs. III e II a.C. Adaptado do Dicionário On-line de Português SSA UPE – 2ª FASE 1º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q14",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Percebe-se que o Texto 7, uma canção de nosso tempo, “conversa” com Olavo Bilac e sua",
+      "comando": "produção pela citação do nome completo do poeta e por recorrer a outras referências, tais como",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a repetição de versos."
+        },
+        {
+          "letra": "B",
+          "texto": "a temática muito refinada."
+        },
+        {
+          "letra": "C",
+          "texto": "o verso de doze sílabas."
+        },
+        {
+          "letra": "D",
+          "texto": "a alusão à cultura popular."
+        },
+        {
+          "letra": "E",
+          "texto": "o excesso de erudição. Texto 8 Acesso em: 29 ago. 2024."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q15",
+      "fase": "SSA2",
+      "disciplina": "Arte",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 8, a imagem de um baile funk, poderia servir de ilustração a “Alexandrino”, de Caetano e",
+      "comando": "Moreno Veloso (Texto 7), que reúne recursos da poesia e da música funk para sugerir efeitos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abstratos."
+        },
+        {
+          "letra": "B",
+          "texto": "visuais."
+        },
+        {
+          "letra": "C",
+          "texto": "rítmicos."
+        },
+        {
+          "letra": "D",
+          "texto": "táteis."
+        },
+        {
+          "letra": "E",
+          "texto": "sombrios. Baile Funk SSA UPE – 2ª FASE 1º DIA 11"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.google.com/imgres?q=baile%20funk"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q16",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A popularidade dos jogos eletrônicos tem crescido significativamente entre os adolescentes, levantando preocupações sobre o potencial de desenvolvimento de vícios em relação a esse público. Quais são alguns dos sinais de que um adolescente pode estar desenvolvendo um vício em jogos",
+      "comando": "eletrônicos?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Isolamento social, queda no desempenho escolar, alteração no sono e mudanças no humor."
+        },
+        {
+          "letra": "B",
+          "texto": "Redução do tempo de jogo com isolamento social e maior engajamento em atividades físicas e mentais."
+        },
+        {
+          "letra": "C",
+          "texto": "Aumento do desempenho acadêmico provocado pelo isolamento social e mais tempo dedicado aos estudos."
+        },
+        {
+          "letra": "D",
+          "texto": "Participação ativa e isolada em esportes e atividades ao ar livre e com grupos de amigos."
+        },
+        {
+          "letra": "E",
+          "texto": "Interesse crescente em hobbies variados, inclusive jogos virtuais e equilíbrio entre atividades diárias."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q17",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A ginástica de conscientização corporal, como o Pilates e o Yoga, foca no desenvolvimento da percepção corporal, na respiração e na consciência dos movimentos. Essas práticas têm demonstrado benefícios significativos para a saúde mental, especialmente em adolescentes. Como a prática regular de ginástica de conscientização corporal pode beneficiar a saúde mental dos",
+      "comando": "adolescentes?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Aumentando a competitividade e a pressão para o desempenho de atividades calmas e tranquilas."
+        },
+        {
+          "letra": "B",
+          "texto": "Promovendo o isolamento social e a descontração entre os praticantes em ambientes silenciosos."
+        },
+        {
+          "letra": "C",
+          "texto": "Incentivando as atividades mais paradas tendo em vista uma vida menos ativa e mais calma."
+        },
+        {
+          "letra": "D",
+          "texto": "Reduzindo o estresse, melhorando o humor e aumentando a capacidade de concentração pelos praticantes."
+        },
+        {
+          "letra": "E",
+          "texto": "Aumentando a ansiedade e os níveis de estresse para que os adolescentes sejam mais produtivos em suas atividades diárias. SSA UPE – 2ª FASE 1º DIA 12 As questões de 18 a 23 avaliam o conhecimento de língua estrangeira (Inglês ou Espanhol) de acordo com a sua opção de idioma indicado no ato da inscrição. Questões de 18 a 23 (Opção Inglês) Text 9 (for questions 18, 19, 20, 21, and 22) Biking Little Venice: A Bike Tour of London’s Beautiful Regent’s Canal If you were under the impression that the Thames has a monopoly on London’s waterfront biking scene, allow us to introduce you to one of the city’s hidden cycling treasures: The Regent’s Canal. Or as it’s affectionately known around these parts, Little Venice. To be accurate, “Little Venice” only technically refers to the meeting point between the Regent’s and Paddington Arm Canals, located about a five-minute stroll northwest of the Paddington underground station in West London. However, this narrow, picturesque channel of moored boats and lush English foliage serves as the all-important trailhead for a surprisingly enjoyable 10 mile bike ride, guiding visitors past beautiful parks, regal estates, lively districts, hidden cafes, and some of the most cramped bridge underpasses you’ve ever pedaled beneath. Hey, this is 1820’s London we’re talking about, here. You’ll have to forgive them for not putting the newly invented bicycle front and center in their construction plans. Though it’s not uncommon for residents to use the canal as a direct, traffic-free means of transportation from Point A to Point B, if you’re a first timer you’ll probably want to take your time to explore some of the unique stops along the way. Take Granary Square, for example. This trendy addition to King’s Cross is marked by its telltale tiered green steps that descend down to the canal, but just above you’ll find terraced restaurants, cafes, and a series of choreographed fountains you can control from an app on your smartphone. On warm summer afternoons and evenings, consider this plaza a must see. […] In all, though there are no dedicated bike lanes and you’ll more than likely have to contend with a few crowded stretches, the Regent’s Canal is undeniably one of the highlights of the London cycling scene. Check out Spinlister’s detailed bike map to get oriented, then give yourself a day to come experience this hidden gem for yourself. By John Wachunas@Spinlister Acesso em: 22 jul. 2024. Adaptado. 1 2 4 6 3 5 SSA UPE – 2ª FASE 1º DIA 13"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://medium.com/@JohnWachunasSpinlister/biking-little-venice-a-bike-tour-of-london-s-beautiful-regent-s-canal."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q18",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "What kind of text is it?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A short story."
+        },
+        {
+          "letra": "B",
+          "texto": "A formal report."
+        },
+        {
+          "letra": "C",
+          "texto": "An advertisement."
+        },
+        {
+          "letra": "D",
+          "texto": "An informative article."
+        },
+        {
+          "letra": "E",
+          "texto": "A letter to the editor."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q19",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Considerando o propósito comunicativo do Texto 9, no seu todo, é CORRETO afirmar que o autor",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "descreve alguns restaurantes e bares, explorando, ainda, várias áreas fascinantes de Londres, na perspectiva do Tâmisa."
+        },
+        {
+          "letra": "B",
+          "texto": "faz uma exposição eminentemente técnica dos aspectos geográficos da desconhecida zona leste da capital do Reino Unido."
+        },
+        {
+          "letra": "C",
+          "texto": "apresenta uma rota ciclística pouco conhecida de Londres, fornecendo detalhes de lugares legais que podem ser explorados na região."
+        },
+        {
+          "letra": "D",
+          "texto": "narra alguns fatos relevantes envolvendo ciclistas que costumam explorar áreas muito remotas, a exemplo das vias aquáticas de Londres."
+        },
+        {
+          "letra": "E",
+          "texto": "divulga, principalmente para o público jovem, os melhores passeios ciclísticos nas áreas centrais de Londres, à beira do rio Tâmisa."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q20",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "In the excerpt: “On warm summer afternoons and evenings, consider this plaza a must see",
+      "comando": "paragraph), the underlined word refers to",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "the Regent’s Canal."
+        },
+        {
+          "letra": "B",
+          "texto": "the Paddington subway station."
+        },
+        {
+          "letra": "C",
+          "texto": "Little Venice."
+        },
+        {
+          "letra": "D",
+          "texto": "Granary Square."
+        },
+        {
+          "letra": "E",
+          "texto": "King’s Cross railway station."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q21",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o início do 6º parágrafo: In all, though there are no dedicated bike lanes and you’ll more than likely have to contend with a few crowded stretches […].",
+      "comando": "A expressão grifada pode ser substituída, sem mudança de sentido, por",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": "Yet"
+        },
+        {
+          "letra": "C",
+          "texto": "Unless"
+        },
+        {
+          "letra": "D",
+          "texto": "Even so"
+        },
+        {
+          "letra": "E",
+          "texto": "Finally"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q22",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No trecho “Check out Spinlister’s detailed bike map to get oriented, then give yourself a day to come",
+      "comando": "experience this hidden gem for yourself.”, as formas verbais destacadas indicam que o autor",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "faz recomendações/ sugestões aos ciclistas de Londres."
+        },
+        {
+          "letra": "B",
+          "texto": "instrui sobre algumas manobras de trânsito nos bairros citados."
+        },
+        {
+          "letra": "C",
+          "texto": "dá dicas para pedalar em grupo nos canais de Little Venice."
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "revela um segredo valioso para quem mora em Little Venice. Despite that aconselha os ciclistas a andarem sempre com um mapa de Londres. SSA UPE – 2ª FASE 1º DIA 14 Text 10 By Charles Schulz.Disponível em: https://br.pinterest.com/pin/19069998416051517/. Acesso em: 22 jul. 2024."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q23",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "No último quadro, a fala da personagem Sally, irmã do Charlie Brown, deixa transparecer que ela",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dirige a Charlie uma mensagem carregada de empatia e afeto."
+        },
+        {
+          "letra": "B",
+          "texto": "se mostra irônica, porém está sendo realista diante da situação."
+        },
+        {
+          "letra": "C",
+          "texto": "se revela um tanto imatura para enfrentar o mundo de hoje."
+        },
+        {
+          "letra": "D",
+          "texto": "passa a acreditar que há mais pessoas bondosas no mundo."
+        },
+        {
+          "letra": "E",
+          "texto": "entende as razões de seu irmão, mas quer mostrar superioridade. SSA UPE – 2ª FASE 1º DIA 15 Questões de 18 a 23 (Opção Espanhol) Texto para las cuestiones 18, 19, 20 y 21 Texto 9 ¿Eres viajero del Metro de Madrid? Ahora puedes calcular tu huella de carbono 18 DE JUNIO DE 2024 La falta de conciencia medioambiental ha sido bautizada como “Jimmy” y, como parte de la iniciativa, se llevará a cabo una plantación de árboles en Madrid junto a Reforesta (el objetivo es llegar a 250 árboles plantados) Según el estudio “Peoples' Climate Vote” del Programa de Desarrollo de las Naciones Unidas (UNDP), casi dos tercios de las personas en todo el mundo están de acuerdo en que la crisis climática es una emergencia. Sin embargo, la mayoría de las veces carecen del conocimiento y la orientación sobre cómo actuar individualmente. Con ese fin, los principales medios de comunicación mundiales tienen un papel vital que desempeñar en influir positivamente en los consumidores. Utilizando espacios publicitarios libres del metro, la campaña trabajará la concienciación, ofreciendo a los usuarios información clave sobre los principales contribuidores a su huella y fomentará el uso del Metro como alternativa más sostenible. Como incentivo adicional, se plantarán árboles en Madrid, con el objetivo de alcanzar los 250 en colaboración con Reforesta, una asociación sin ánimo de lucro dedicada a la promoción del desarrollo sostenible a través de la conservación y restauración de los bosques. Esta acción no solo busca reforzar el compromiso ambiental, sino también fomentar la participación comunitaria y el sentido de responsabilidad que cada uno de nosotros tenemos para con el entorno. Disponible en: https://www.elpublicista.es/anunciantes/eres-viajero-metro-madrid-ahora-puedes-calcular-tu-huella. Acceso en: 04 jul. 2024. Adaptado."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q18-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Según el Texto 9, ¿Para qué sirve el cálculo de la huella de carbono a que se refiere la campaña",
+      "comando": "publicitaria?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Calcular el impacto de las huellas de los usuarios en el medio ambiente y fomentar el uso del metro."
+        },
+        {
+          "letra": "B",
+          "texto": "Calcular las huellas de los usuarios del metro buscando fomentar el respeto al medio ambiente y el uso del Metro."
+        },
+        {
+          "letra": "C",
+          "texto": "Ofrecer cálculos precisos sobre las huellas de los usuarios del Metro para fomentar el uso del Metro."
+        },
+        {
+          "letra": "D",
+          "texto": "Ofrecer informaciones a los usuarios sobre los contribuidores de su huella para el medio ambiente y fomentar el uso del Metro."
+        },
+        {
+          "letra": "E",
+          "texto": "Ofrecer cálculos precisos sobre las huellas de los madrileños para fomentar el respeto al medio ambiente y el uso del Metro. SSA UPE – 2ª FASE 1º DIA 16"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q19-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "De acuerdo con el Texto 9, ¿cuál es el objetivo principal de la campaña publicitaria bautizada",
+      "comando": "“Jimmy”?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Movilizar a los pasajeros del metro por una vida más sana."
+        },
+        {
+          "letra": "B",
+          "texto": "Estimular los madrileños a cuidar la salud y el medio ambiente."
+        },
+        {
+          "letra": "C",
+          "texto": "Inquietar a los madrileños acerca de los hábitos para una vida sana."
+        },
+        {
+          "letra": "D",
+          "texto": "Incitar a los usuarios del metro a cuidarse y a respetar el medio ambiente."
+        },
+        {
+          "letra": "E",
+          "texto": "Concienciar a los usuarios del metro sobre problemas del medio ambiente."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q20-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Tras la lectura del Texto 9, se puede observar en la imagen y en el subtítulo presentes que “Jimmy”",
+      "comando": "es un",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "personaje real."
+        },
+        {
+          "letra": "B",
+          "texto": "personaje ficticio."
+        },
+        {
+          "letra": "C",
+          "texto": "ciudadano común."
+        },
+        {
+          "letra": "D",
+          "texto": "pasajero del metro."
+        },
+        {
+          "letra": "E",
+          "texto": "pasajero cotidiano."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q21-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "De acuerdo con el Texto 9, ¿cuál es el público clave para esta campaña publicitaria?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "La población española."
+        },
+        {
+          "letra": "B",
+          "texto": "La población madrileña."
+        },
+        {
+          "letra": "C",
+          "texto": "Los usuarios del metro de Madrid."
+        },
+        {
+          "letra": "D",
+          "texto": "Los usuarios de transportes públicos."
+        },
+        {
+          "letra": "E",
+          "texto": "Los usuarios del metro europeo. Texto para las cuestiones 22 y 23 Texto 10 Lea parte de la receta que sigue de un plato típico de Venezuela Cómo hacer arepas, con recetas y consejos La masa:"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q22-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "El Texto 10, como dicho, pertenece al género receta y fue escrito para un blog personal. Elija la",
+      "comando": "opción CORRECTA sobre el género explorado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pesar de ser un texto instructivo, el texto subvierte, en partes, esta característica, visto que su autor escribe las instrucciones de preparo de modo menos imperativo. Esto se concreta a través de verbos en segunda persona del singular."
+        },
+        {
+          "letra": "B",
+          "texto": "El texto es un prototipo de una receta, pues todas las características de este género están presentes, como verbos en el modo imperativo, instrucciones detalladas sobre el proceso de preparación y ausencia de partes en que el autor “conversa” con el lector."
+        },
+        {
+          "letra": "C",
+          "texto": "Por estar ubicado en un blog, la receta de arepas venezolanas no debería traer la opinión del autor, tampoco presentar posibilidades de hacer la comida, pues, según las características de este género, no se puede generar dudas para el lector cuanto al preparo de la receta."
+        },
+        {
+          "letra": "D",
+          "texto": "El texto está ubicado en un blog y, desde el título, deja claro que también llevará consejos de preparo al lector. Esto permite que el autor haga un texto instructivo menos “fijo”, es decir, menos moldeado por características clásicas del género receta. Esto se concreta, por ejemplo, en los pasos 2, 4 y 5."
+        },
+        {
+          "letra": "E",
+          "texto": "El fenómeno de la internet sigue cambiando el modo como producimos textos considerados “clásicos”. Se trata de un movimiento lingüístico que refleja nuevas condiciones de producción. Sin embargo, el texto no puede ser considerado una receta, ya que su texto también podría ser adaptado para un video."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q23-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Sobre los usos lingüísticos presentes en el texto, elija la opción CORRECTA:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "El verbo soler, presente en “Para las arepas solemos emplear harina PAN” y en “Aunque en algunas recetas de amigos venezolanos le suelen poner una pizca”, sugiere que los procedimientos presentados son un hábito frecuente, pero no obligatorios."
+        },
+        {
+          "letra": "B",
+          "texto": "El uso del artículo la en “no necesitamos sal (la pondremos en el relleno)” ejemplifica un error ortográfico, pues lo correcto, según la concordancia nominal, sería “lo”. Sin embargo, como el texto fue escrito para un blog, equívocos como este son posibles."
+        },
+        {
+          "letra": "C",
+          "texto": "El verbo freír, presente en “especial de maíz para freír arepas”, tiene uso exclusivo para el campo gastronómico, así que no es admitido en otros contextos, como literarios y coloquiales."
+        },
+        {
+          "letra": "D",
+          "texto": "La construcción una vez, presente en “una vez conseguida nuestra masa, la dejamos reposar unos minutos”, podría ser sustituida por “a la vez”, sin perjuicios para la comprensión del lector."
+        },
+        {
+          "letra": "E",
+          "texto": "La conjunción aunque, presente en “elegid es que más os guste, aunque os recomiendo la harina de maíz blanco o amarillo”, está clasificada como adversativa, o sea, enlaza unidades sintácticas cuyos significados se oponen discursivamente. SSA UPE – 2ª FASE 1º DIA 18"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q24",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a notícia a seguir. Acesso em: 01 jul. 2024. A notícia apresenta uma situação de tentativa de ajuda humanitária e saída dos palestinos e demais moradores da Faixa de Gaza para o Egito em função do conflito na região.",
+      "comando": "A partir dessa situação geopolítica, é CORRETO afirmar que essa é uma travessia",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": "aquática pelo Canal de Suez."
+        },
+        {
+          "letra": "C",
+          "texto": "transcontinental pelo Deserto do Saara."
+        },
+        {
+          "letra": "D",
+          "texto": "de cabotagem no Mar Vermelho."
+        },
+        {
+          "letra": "E",
+          "texto": "no Oriente Médio pelo Rio Nilo."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.cnnbrasil.com.br/internacional/egito-fechou-passagem-de-rafah-na-fronteira-com-gaza-entenda/."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q25",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o trecho. Por ocasião da organização da nova administração política, militar e financeira das províncias brasileiras, ficou determinado que as províncias seriam governadas por Juntas Provisórias de Governo, que substituiriam os antigos governadores régios. Essa medida traria sérias consequências em Pernambuco, que, desde 1817, vinha sendo governado pelo Capitão-General Luís do Rego Barreto. Beberibe no contexto da Independência do Brasil. CLIO: Revista de Pesquisa Histórica (Recife. Online), ISSN: 2525-5649, vol. 39, Jul-Dez, 2021. Adaptado.",
+      "comando": "O ator político citado ficou conhecido por defender a/o",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Autocracia liberal."
+        },
+        {
+          "letra": "B",
+          "texto": "Democracia direta."
+        },
+        {
+          "letra": "C",
+          "texto": "Sistema régio indireto."
+        },
+        {
+          "letra": "D",
+          "texto": "República Parlamentar."
+        },
+        {
+          "letra": "E",
+          "texto": "Monarquia absoluta. CIÊNCIAS HUMANAS E SOCIAIS APLICADAS Questões de 24 a 45 terrestre da Ásia para África. SSA UPE – 2ª FASE 1º DIA 19"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "CABRAL, Flávio José Gomes. Avante, soldados pernambucanos, o mundo nos observa: A junta de Goiana e a Convenção de"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q26",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a tirinha a seguir. QUINO, J. L. Toda Mafalda. São Paulo: Martins Fontes, 1993. p. 385. No diálogo, Liberdade chama à atenção de Mafalda para a ideia de uma realidade resultante de decisões, interesses particulares ou coletivos e ideologias determinadas pela ação humana. Os questionamentos e os argumentos de Liberdade sobre a compreensão dos processos históricos e",
+      "comando": "dinâmicos na construção conceitual são caracterizados pelo pensamento de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "endoculturação."
+        },
+        {
+          "letra": "B",
+          "texto": "desnaturalização."
+        },
+        {
+          "letra": "C",
+          "texto": "psicologização."
+        },
+        {
+          "letra": "D",
+          "texto": "sincretização."
+        },
+        {
+          "letra": "E",
+          "texto": "sistematização."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q27",
+      "fase": "SSA2",
+      "disciplina": "Arte",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe os dois quadros do pintor Diego Velázquez. Velha Fritando Ovos - Diego Velázquez 1618 an-old-woman-cooking-eggs. Acesso em: 10 jun. 2024. Quais são as duas características presentes nessas obras de arte que refletem, de forma proeminente,",
+      "comando": "o contexto histórico em que foram criadas?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Abstração geométrica e natureza exuberante."
+        },
+        {
+          "letra": "B",
+          "texto": "Narrativa linear e excesso de eventos históricos."
+        },
+        {
+          "letra": "C",
+          "texto": "Valorização do cotidiano e representação da realeza."
+        },
+        {
+          "letra": "D",
+          "texto": "Utilização de cores vibrantes e aspectos da vida urbana."
+        },
+        {
+          "letra": "E",
+          "texto": "Apresentação de temas mitológicos e uso da perspectiva ilusória. As meninas - Diego Velázquez – 1656 50355098. Acesso em: 10 jun. 2024. SSA UPE – 2ª FASE 1º DIA 20"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://artsandculture.google.com/asset/",
+        "https://www.bbc.com/mundo/noticias-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q28",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. As condições econômicas transformaram, em primeiro lugar, a massa do povo em trabalhadores. A dominação do capital sobre os trabalhadores criou a situação comum e os interesses comuns dessa classe. Assim, essa massa já é uma classe em relação ao capital, mas não ainda uma classe para si mesma. Na luta, da qual indicamos apenas algumas fases, essa massa se une e forma uma classe para si. MARX, Karl. Miséria da filosofia. São Paulo: Global, 1985. p. 90.",
+      "comando": "Para o autor, as transformações nas relações só serão possíveis quando",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a classe dominante desenvolver estruturas de repressão social eficazes e globais."
+        },
+        {
+          "letra": "B",
+          "texto": "os trabalhadores organizarem movimentos de massa e desestruturação dos grupos."
+        },
+        {
+          "letra": "C",
+          "texto": "o grupo oprimido se identificar como tal e perceber o processo de opressão imposto."
+        },
+        {
+          "letra": "D",
+          "texto": "as estruturas sociais atenderem às necessidades e planos dos mercados econômicos."
+        },
+        {
+          "letra": "E",
+          "texto": "as elites, tendo o capital necessário, investirem em postos de trabalho assalariados."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q29",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise o gráfico a seguir. Acesso em: 11 jul. 2024. Ele apresenta projeção de dados dos impactos da pandemia da Covid-19 sobre a África Subsaariana.",
+      "comando": "Assinale a alternativa que registra CORRETAMENTE o que se percebe na leitura do gráfico.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Manutenção da extrema pobreza, que se agrega à falta de educação e de investimento em saúde pública provocada pela presença de colonizadores asiáticos."
+        },
+        {
+          "letra": "B",
+          "texto": "Estagnação da extrema pobreza, somada com as guerras civis, as perseguições políticas e impactos ambientais causados pelos desacordos entre as tribos locais."
+        },
+        {
+          "letra": "C",
+          "texto": "Redução da extrema pobreza, financiada pelos países europeus, que se relaciona com as políticas de auxílio fiscal e a redução de barreiras nas importações."
+        },
+        {
+          "letra": "D",
+          "texto": "Avanço da extrema pobreza, somada aos impactos ambientais devido à presença de multinacionais que exploram os recursos naturais no norte do continente."
+        },
+        {
+          "letra": "E",
+          "texto": "Crescimento da extrema pobreza, que se relaciona com as condições materiais atuais do continente, fortemente impactadas pelo imperialismo europeu. SSA UPE – 2ª FASE 1º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.imf.org/pt/News/Articles/2021/04/12/na041521-six-charts-show-the-challenges-faced-by-sub-saharan-africa."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q30",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise a imagem a seguir. A ferrovia transnordestina é uma obra do Governo Federal que teve início em 2006, mas ainda não foi finalizada. A ferrovia corta 53 municípios nos estados do Piauí, Ceará e Pernambuco. Acerca da dinâmica regional e dos impactos relacionados ao projeto de implantação da",
+      "comando": "transnordestina, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a obra irá instigar uma maior mobilidade de passageiros entre os três estados influenciando na migração pendular."
+        },
+        {
+          "letra": "B",
+          "texto": "a ferrovia se estabelece como um ramal de transporte articulado com os portos para a distribuição de mercadorias no sertão."
+        },
+        {
+          "letra": "C",
+          "texto": "a construção da ferrovia gerou um desenvolvimento econômico para os municípios cortados pelos trilhos."
+        },
+        {
+          "letra": "D",
+          "texto": "a ferrovia será responsável pelo escoamento da produção de grãos, minérios e combustíveis para o exterior."
+        },
+        {
+          "letra": "E",
+          "texto": "a escolha da localização da ferrovia é relativa aos menores índices de desenvolvimento humano da região. SSA UPE – 2ª FASE 1º DIA 22"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://ipesi.com.br/a-transnordestina-finalmente-sera-concluida/. Acesso em: 03 jul. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q31",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Na Idade de Ouro do Império Iorubá, entre 1086 e início de 1800, a sociedade era constituída de clássicas aldeias ou vilas, que formavam uma série de reinos. Cada grupo étnico tinha um soberano supremo, o Oba (rei). Apenas a aldeia onde estava instalado o rei era designada cidade, não importando seu tamanho; a qualificação para essa designação estava na importância da existência da moradia/palácio do rei. A sede do potentado era a aldeia, onde se encontrava o palácio real, considerada, assim, a capital real olu ìlú (principal cidade) ou ìlú alade (cidade real). Era, pois, o centro religioso, político, administrativo e econômico de todo o reino. LIMA, Cláudia. A Estrutura social, política e religiosa do Antigo Império Iorubá, como modelo original no processo de hierarquização das casas de culto das religiões afro-brasileiras. In: Revista de Teologia e Ciências da Religião da UNICAP – v.1. n. 2012. Adaptado.",
+      "comando": "As estruturas políticas descritas no texto evidenciam que os antigos reinos Iorubá tinham",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "religião única e ricas tradições artísticas."
+        },
+        {
+          "letra": "B",
+          "texto": "organização social complexa e descentralização política."
+        },
+        {
+          "letra": "C",
+          "texto": "sistemas de governo autônomos e guerras de guerrilha."
+        },
+        {
+          "letra": "D",
+          "texto": "economias primárias com redes de comércio apenas de troca."
+        },
+        {
+          "letra": "E",
+          "texto": "estruturas jurídicas funcionais e constituição única."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q32",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Acaba de sair nos Estados Unidos o novo livro do psicólogo social Jonathan Haidt, “The anxious generation”, pela editora Penguin. No livro, Haidt argumenta que o uso intensivo de mídias sociais rouba das crianças e dos jovens tempo de experimentação e de convívio, causa imediata da atual epidemia de ansiedade e depressão. Mas as raízes do problema, segundo ele, estão nas mudanças culturais que levaram os pais da Geração X a superproteger os filhos. Acesso em: 08 jul. 2024. SSA UPE – 2ª FASE 1º DIA 23 O principal fator que impulsionou as mudanças no comportamento social e o aumento dos problemas",
+      "comando": "nas relações das novas gerações foi o/a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "eliminação seletiva."
+        },
+        {
+          "letra": "B",
+          "texto": "alienação proletária."
+        },
+        {
+          "letra": "C",
+          "texto": "aumento populacional."
+        },
+        {
+          "letra": "D",
+          "texto": "transculturação externa."
+        },
+        {
+          "letra": "E",
+          "texto": "inovação técnico-inventiva."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://oglobo.globo.com/opiniao/pablo-ortellado/coluna/2024/04/midias-sociais-produzem-geracao-ansiosa.ghtml."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q33",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. A causa da degradação ambiental e da crise na relação sociedade-natureza não emerge apenas de fatores conjunturais ou do instinto perverso da humanidade, e as implicações de tal degradação não são decorrentes apenas do uso impróprio dos recursos naturais; mas sim de um conjunto de variáveis interconexas, derivadas das categorias: capitalismo/modernidade, industrialismo/urbanização/tecnocracia. LOUREIRO, Carlos Frederico B. O movimento ambientalista e o pensamento crítico: uma abordagem política. Rio de Janeiro: Quartel, 2006. p. 180. De acordo com o texto, a compreensão dos problemas socioambientais deve possibilitar uma visão",
+      "comando": "crítica com o objetivo de desenvolver uma cultura voltada aos aspectos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "éticos e conscientes na relação do homem com a natureza."
+        },
+        {
+          "letra": "B",
+          "texto": "colonizadores na exploração dos recursos de países ricos."
+        },
+        {
+          "letra": "C",
+          "texto": "conciliadores entre os interesses lucrativos dos mercados."
+        },
+        {
+          "letra": "D",
+          "texto": "inovadores na criação de máquinas ampliadoras da produção."
+        },
+        {
+          "letra": "E",
+          "texto": "gerenciados, permitindo o crescimento econômico regional."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q35",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise os textos a seguir. Texto 1 Pesquisa do Instituto Brasileiro de Geografia e Estatística (IBGE) comprova que a raça é fator predominante na escolha de parceiros conjugais. O casamento entre pessoas de mesma cor é maior entre os brancos (74,5%), pardos (68,5%), índios (65%) e entre pretos (45,1%). Os dados chamam atenção para a maior possibilidade de as mulheres pretas ficarem solteiras. Entre as com mais de 50 anos, elas são maioria na categoria “celibato definitivo”, que nunca viveram com cônjuge. Acesso 19 jul. 2024. Adaptado. Texto 2 A solidão da mulher negra [...] ser mulher e negra é sofrer com a estigmatização da minha cultura, da minha aparência, é ter de construir todos os dias a minha autoestima enquanto mulher, pois eu não sou representada nos principais meios midiáticos, a minha beleza é tida como algo inexistente, o não normal, o não belo, o não perfeito. Os fragmentos revelam influência na formação da população brasileira que impacta na ocupação de espaços, como o do mercado de trabalho. Políticas e ideologias fortaleceram essas ações, marginalizando grupos sociais. Qual alternativa apresenta CORRETAMENTE ideologia(s) que impulsionou(aram) essas ações e a",
+      "comando": "marginalização desse grupo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Concepção da Lei do Ventre Livre, inspirada nos EUA, que cria uma nova imagem da mulher negra e seus filhos."
+        },
+        {
+          "letra": "B",
+          "texto": "Pensamentos eugênicos supremacistas brancos, que tiveram início com os partidos nazifascistas brasileiros."
+        },
+        {
+          "letra": "C",
+          "texto": "Tese do branqueamento da população brasileira, que disseminou mecanismos para clarear a pele da população."
+        },
+        {
+          "letra": "D",
+          "texto": "Ideário da democracia racial, defendida por Darcy Ribeiro, que afirmava a forte discriminação racial no país."
+        },
+        {
+          "letra": "E",
+          "texto": "Teoria do racismo estrutural, construído ao longo do período colonial brasileiro e perpetuado pela Lei Jim Crow."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://oglobo.globo.com/economia/quase-70-dos-casamentos-brasileiros-sao-entre-pessoas-da-mesma-cor-6428113.",
+        "https://www.geledes.org.br/sobre-a-solidao-da-mulher-negra/. Acesso em: 10 de jul. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q36",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o quadro. Os emigrantes / Antônio Rocco | Crédito: Pinacoteca do Estado de São Paulo Acesso em: 10 jun. 2024. SSA UPE – 2ª FASE 1º DIA 25 O contexto apresentado na imagem remonta ao final do século XIX e foi influenciado por um conjunto",
+      "comando": "complexo de fatores, sendo um dos principais a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "expansão colonial e os conflitos territoriais."
+        },
+        {
+          "letra": "B",
+          "texto": "ascensão do nacionalismo e a crise do militarismo."
+        },
+        {
+          "letra": "C",
+          "texto": "desestruturação do sistema social e catástrofes climáticas."
+        },
+        {
+          "letra": "D",
+          "texto": "unificação da Itália e o empobrecimento da população rural."
+        },
+        {
+          "letra": "E",
+          "texto": "disseminação de ideologias revolucionárias e fracasso industrial."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://brasil500anos.ibge.gov.br."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q37",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia os textos a seguir. Texto 1 A agitação vinda do exterior afetou o negro. O negro foi instigado. Valores que não vieram ao mundo por ação sua, valores que não resultaram da elevação sistólica de seu sangue, vieram dançar sua colorida ciranda ao seu redor. Ele passou de um modo de vida a outro, mas não de uma vida a outra. [...] FANON, Frantz. Pele negra, máscaras brancas. São Paulo: Ubu, 2020. p. 230. Texto 2 [...] Deve o negro lutar pra vencer na vida através do seu esforço pessoal para, desse modo, provar que é tão capaz quanto o branco? Ou lutar com e pelo conjunto da população negra? Juntamente com não negros também oprimidos? Ou não? Por um espaço nesta sociedade? Ou pela transformação da mesma? Etc. etc. e tal. GONZALEZ, Lélia; HASENBALG, Carlos. Lugar de negro. Rio de Janeiro: Zahar, 2022. p. 46-47. Os dois textos destacam o debate sobre os processos de mobilização da população negra na garantia",
+      "comando": "de direitos e diminuição das desigualdades. Para isso, deve-se",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "valorizar o protagonismo branco das classes populares, buscando a igualdade racial e a posição das comunidades negras."
+        },
+        {
+          "letra": "B",
+          "texto": "incorporar as ideias de democracia racial como dimensão da convivência harmoniosa dos grupos na sociedade brasileira."
+        },
+        {
+          "letra": "C",
+          "texto": "reconhecer o racismo estrutural como dinâmica social necessária à diminuição das desigualdades e das exclusões."
+        },
+        {
+          "letra": "D",
+          "texto": "combater o discurso antirracista no conhecimento das diferentes etnias negras e de suas culturas na relação institucional."
+        },
+        {
+          "letra": "E",
+          "texto": "controlar as atitudes preconceituosas, a discriminação racial e as demais formas de intolerância relacionadas à raça, etnia e cor. SSA UPE – 2ª FASE 1º DIA 26"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q39",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. A geração freelancer: porque os jovens “zoomers” não querem seguir carreira na sua empresa Os jovens da geração Z não querem seguir protocolos que nortearam o trabalho como as gerações anteriores conheceram. Eles priorizam saúde mental, são comprometidos com sua própria independência, flexibilidade e têm aversão a propósitos, planos de carreiras e horários definidos. Querem ser donos de sua própria força de trabalho, querem se aposentar mais cedo. A rigor, trata-se da primeira geração que entendeu que o trabalho é, normalmente, um fardo e um meio para se obter independência e recursos para viver. Por força da pandemia, esses jovens perceberam que poderiam realmente trabalhar de qualquer lugar, controlando seu próprio tempo e suas demandas, justamente no momento em que ingressavam no mercado de trabalho. Pela leitura do texto, os jovens atuais estão valorizando uma modalidade de trabalho caracterizado",
+      "comando": "como",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sistematizado."
+        },
+        {
+          "letra": "B",
+          "texto": "subalterno."
+        },
+        {
+          "letra": "C",
+          "texto": "teletrabalho."
+        },
+        {
+          "letra": "D",
+          "texto": "meio período."
+        },
+        {
+          "letra": "E",
+          "texto": "colaborador. SSA UPE – 2ª FASE 1º DIA 27"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://consumidormoderno.com.br/geracao-freelancer-jovenszoomers. Acesso em: 08 jul. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q40",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o gráfico a seguir. Com o Censo do IBGE de 2022, identificou-se um aumento de 88,81% da população indígena no",
+      "comando": "Brasil em relação ao Censo de 2010. Sobre esse acontecimento, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a população indígena cresceu em 10 anos em função do aumento das taxas de fecundidade e natalidade."
+        },
+        {
+          "letra": "B",
+          "texto": "a mudança na metodologia de pesquisa do IBGE ocasionou uma maior identificação da população como indígena."
+        },
+        {
+          "letra": "C",
+          "texto": "a descoberta de grupos indígenas em áreas remotas da Amazônia possibilitou a contagem dessa população."
+        },
+        {
+          "letra": "D",
+          "texto": "a melhora na assistência de saúde em áreas remotas ocasionou a diminuição da taxa de mortalidade entre os indígenas."
+        },
+        {
+          "letra": "E",
+          "texto": "a utilização da inteligência artificial no recenseamento de 2022 possibilitou uma maior precisão na captação de dados."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q41",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a fotografia. Subgrupo de Pancada na rendição à volante, 1938. Coleção Pernambucano de Mello. SSA UPE – 2ª FASE 1º DIA 28",
+      "comando": "O movimento destacado na foto tem como principais características sociopolíticas o/a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acesso direto à terra e a reorganização da luta dos camponeses."
+        },
+        {
+          "letra": "B",
+          "texto": "adesão aos interesses latifundiários e igualdade de gênero."
+        },
+        {
+          "letra": "C",
+          "texto": "aliança com o poder central e luta contra a Coluna Prestes."
+        },
+        {
+          "letra": "D",
+          "texto": "rejeição às práticas de redistribuição de terras e crise do coronelismo."
+        },
+        {
+          "letra": "E",
+          "texto": "centralismo em uma liderança militar e identidade urbana."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://livroseideias.wordpress.com/. Acesso em: 10 jun. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q42",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise o infográfico a seguir. ambiente/noticia/2024/05/13/temporais-no-rs-entenda- como-o-relevo-de-porto-alegre-e-as-mares-de- tempestade-travam-escoamento.ghtml. Acesso em: 11 jul. 2024. Esse infográfico possibilita compreender condições geográficas fundamentais que comprovam ser a Região Metropolitana de Porto Alegre suscetível a tragédias ambientais.",
+      "comando": "Assinale a alternativa que apresenta CORRETAMENTE as causa ou efeitos da situação analisada.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ocupação dos tabuleiros costeiros da região metropolitana na área do Lago Guaíba provoca o aumento da velocidade do fluxo dos rios e inundação nas planícies."
+        },
+        {
+          "letra": "B",
+          "texto": "As cidades da região metropolitana se desenvolvem nos terraços fluviais da Lagoa dos Patos, provocando processos erosivos no fundo do Guaíba, aumentando seu nível."
+        },
+        {
+          "letra": "C",
+          "texto": "O desenvolvimento urbano de algumas cidades acompanhou o fluxo dos rios, ocupando suas margens e regenerando a mata ciliar, o que impulsiona os alagamentos."
+        },
+        {
+          "letra": "D",
+          "texto": "A expansão urbana de algumas cidades ocorre sobre as planícies de inundação de vários rios, o que favorece alagamentos e inundações com o quadro de fortes chuvas."
+        },
+        {
+          "letra": "E",
+          "texto": "O avanço metropolitano sobre a porção de Caxias do Sul provoca erosão nas vertentes das colinas, gerando aumento no fluxo de águas na foz e inundações a montante. SSA UPE – 2ª FASE 1º DIA 29"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/meio-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q43",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a tirinha a seguir. QUINO, J. L. Toda Mafalda. São Paulo: Martins Fontes, 1993. Mafalda propõe pensar a igualdade entre os homens por meio das formas de organização social. Para a",
+      "comando": "igualdade ser valorizada no âmbito das relações sociais, é necessário o/a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "valorização do individualismo capitalista."
+        },
+        {
+          "letra": "B",
+          "texto": "respeito aos direitos sociais e políticos."
+        },
+        {
+          "letra": "C",
+          "texto": "desenvolvimento do neoliberalismo."
+        },
+        {
+          "letra": "D",
+          "texto": "defesa das ideologias políticas meritocráticas."
+        },
+        {
+          "letra": "E",
+          "texto": "apreciação dos direitos da classe média."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D1-Q45",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. Nessa imagem, o movimento em destaque se caracteriza como uma importante mobilização em torno da reflexão ética sobre a responsabilidade humana em relação à natureza. As ideias de consciência",
+      "comando": "crítica que norteiam esse movimento",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desenvolvem técnicas e pesquisas exploradoras dos recursos naturais utilizados pela humanidade."
+        },
+        {
+          "letra": "B",
+          "texto": "contestam o lugar da economia e das tecnociências na utilização e exploração do meio ambiente."
+        },
+        {
+          "letra": "C",
+          "texto": "criticam o ambientalismo como forma de proteção e degradação do mundo natural e das relações sociais."
+        },
+        {
+          "letra": "D",
+          "texto": "propõem ações políticas partidárias para uso da natureza atendendo às necessidades industriais."
+        },
+        {
+          "letra": "E",
+          "texto": "impõem novas formas de relação social organizadas pela industrialização e pelo mercado. SSA UPE – 2ª FASE 1º DIA 31 RASCUNHO SSA UPE – 2ª FASE 1º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://ciclovivo.com.br/fique-ligado/eventos/. Acesso em: 08 jul. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q01",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Juliana, aluna estagiária do curso de Bioquímica, acompanhou, periodicamente, o crescimento de uma colônia de bactérias. Na primeira observação, ela constatou um total de 1.500 bactérias. Durante as observações subsequentes, ela constatou que a população da colônia sempre dobrava em relação à observação anterior.",
+      "comando": "Em qual observação da colônia a contagem de Juliana alcançou um total de 375×255 bactérias?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48a"
+        },
+        {
+          "letra": "B",
+          "texto": "50a"
+        },
+        {
+          "letra": "C",
+          "texto": "52a"
+        },
+        {
+          "letra": "D",
+          "texto": "54a"
+        },
+        {
+          "letra": "E",
+          "texto": "56a"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q02",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O consumo de energia elétrica é calculado multiplicando a potência do equipamento em watts (W) pelo tempo de uso em horas (h) e dividindo o resultado por 1.000. O resultado é a quantidade de energia consumida em quilowatts-hora (kWh). O gráfico a seguir representa o histórico de consumo (em kWh) de uma conta de energia elétrica no período de dezembro de 2023 até agosto de 2024. O consumo mensal aparece na parte superior de cada coluna. Nesse período, qual foi aproximadamente a taxa de crescimento do mês de menor consumo em",
+      "comando": "relação ao mês de maior consumo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "44%"
+        },
+        {
+          "letra": "B",
+          "texto": "46%"
+        },
+        {
+          "letra": "C",
+          "texto": "48%"
+        },
+        {
+          "letra": "D",
+          "texto": "49%"
+        },
+        {
+          "letra": "E",
+          "texto": "50% MATEMÁTICA E SUAS TECNOLOGIAS Questões de 01 a 22 SSA - 2ª FASE 2º DIA 4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q03",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O fazendeiro Sr. Everton Oliveira cultiva verduras, laranjas, cajus e abacaxis em um terreno de forma retangular de área igual a 5.000 m2. No esquema da figura a seguir, que representa esse terreno, ele está dividido por dois segmentos em que um deles é uma diagonal, e o outro liga um vértice à metade do lado maior. Se a parte reservada à plantação de verduras tem área de 200 m2, e a parte reservada à plantação de",
+      "comando": "cajus é quatro vezes maior, que percentagem do terreno corresponde à plantação de abacaxis?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "34%"
+        },
+        {
+          "letra": "B",
+          "texto": "29%"
+        },
+        {
+          "letra": "C",
+          "texto": "27%"
+        },
+        {
+          "letra": "D",
+          "texto": "25%"
+        },
+        {
+          "letra": "E",
+          "texto": "22%"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q05",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. 4 bilhões de garrafas de plástico Em artigo publicado na revista acadêmica Science Advances, o pesquisador Roland Geyer, da Universidade da Califórnia, em Santa Bárbara, estima em 8,3 bilhões de toneladas a quantidade de plástico já produzido no mundo. Garrafas de bebida são um dos tipos mais comuns de resíduos de plástico. Estima-se que 480 bilhões de garrafas tenham sido vendidas em todo o mundo até 2016, conforme as informações do infográfico a seguir. Disponíveis em: https://www.bbc.com/portuguese/geral-42308171. Acesso em: 04 abr. 2024. Adaptado. Com base nas informações e nos dados do infográfico, analise as proposições a seguir. I. A Coca-Cola é responsável pela produção de mais de ¼ das garrafas plásticas produzidas pelo mundo, o que contribui para a produção de resíduos. II. Cerca de 33,6 milhões de garrafas plásticas são transformadas em novas garrafas após o processo de reciclagem. III. 1,66 x 108 garrafas são compradas por dia no mundo, o que contribui significativamente para a produção de plásticos enquanto resíduo.",
+      "comando": "Está CORRETO o que se afirma apenas em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I."
+        },
+        {
+          "letra": "B",
+          "texto": "II."
+        },
+        {
+          "letra": "C",
+          "texto": "III."
+        },
+        {
+          "letra": "D",
+          "texto": "I e II."
+        },
+        {
+          "letra": "E",
+          "texto": "II e III. SSA - 2ª FASE 2º DIA 6"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q06",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Toras de madeira são pedaços de madeira bruta com mais de 2,50 metros de comprimento, conforme ilustrado na imagem a seguir. Elas são importantes para os setores de decoração e de fabricação de móveis e casas, pois podem ser utilizadas de diversas formas, graças à sua aparência natural e rústica. Um marceneiro está montando portas de um armário escolar a partir de toras de madeira com secção circular de comprimento igual a 62,8 centímetros. Qual é, aproximadamente, a medida da maior secção quadrada que o marceneiro pode obter dessas toras?",
+      "comando": "Adote π = 3,14 e = 1,4.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 cm"
+        },
+        {
+          "letra": "B",
+          "texto": "13 cm"
+        },
+        {
+          "letra": "C",
+          "texto": "12 cm"
+        },
+        {
+          "letra": "D",
+          "texto": "11 cm"
+        },
+        {
+          "letra": "E",
+          "texto": "10 cm"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q07",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Existem seis linhas de ônibus ligando as cidades de Garanhuns e Caruaru e outras quatro linhas ligando a cidade de Caruaru a Santa Cruz do Capibaribe. Não existem linhas de ônibus ligando Garanhuns a Santa Cruz do Capibaribe. Marina vai viajar de Garanhuns a Santa Cruz do Capibaribe. Quantas são as possibilidades distintas de ela fazer essa viagem de ida e volta, é claro, passando",
+      "comando": "sempre por Garanhuns?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24"
+        },
+        {
+          "letra": "B",
+          "texto": "48"
+        },
+        {
+          "letra": "C",
+          "texto": "240"
+        },
+        {
+          "letra": "D",
+          "texto": "480"
+        },
+        {
+          "letra": "E",
+          "texto": "576 SSA - 2ª FASE 2º DIA 7"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q08",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Veja, a seguir, uma oferta de venda de uma TV LED 46”.",
+      "comando": "Na compra a prazo, o cliente pagará quantos por cento de juros?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%"
+        },
+        {
+          "letra": "B",
+          "texto": "15%"
+        },
+        {
+          "letra": "C",
+          "texto": "20%"
+        },
+        {
+          "letra": "D",
+          "texto": "25%"
+        },
+        {
+          "letra": "E",
+          "texto": "30%"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q10",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Saturno tem uma lua gelada relativamente pequena (com um raio de 504 km), chamada Enceladus, que tem um oceano interno graças ao aquecimento das marés resultante da interação com a lua maior, chamada Dione. Por que cientistas acreditam na existência de oceanos em planetas-anões. David Rothery. G1, 2024. Disponível em: https://g1.globo.com/ciencia/noticia/2024/04/14/por-que-cientistas-acreditam-na-existencia-de-oceanos-em-planetas-anoes.ghtml. Acesso em: 10 jul. 2024. Um cientista, a fim de obter uma estimativa para o volume da Enceladus, considerou seu raio igual a 500 km e .",
+      "comando": "Qual é o volume encontrado por ele em Km3?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,4 x 108"
+        },
+        {
+          "letra": "B",
+          "texto": "5,0 x 108"
+        },
+        {
+          "letra": "C",
+          "texto": "5,4 x 106"
+        },
+        {
+          "letra": "D",
+          "texto": "5,0 x 106"
+        },
+        {
+          "letra": "E",
+          "texto": "5,4 x 10-4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q11",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O professor Simões, de Educação Física, fez uma pesquisa dos “pesos” médios de seus alunos do 2o Ano A – turno da manhã – do Ensino Médio do Colégio Monteiro Lobato no início do ano letivo de 2024. O quadro a seguir apresenta os resultados obtidos pelo professor Simões. “Peso” (kg) 50 52 54 58 60 62 64 No de alunos 6 4 6 7 5 4 8 Em seguida, o professor Simões fez o cálculo do “peso” médio da turma utilizando uma média ponderada e chegou ao resultado 57,45 Kg. Qual é o percentual aproximado de alunos que estão",
+      "comando": "abaixo do “peso” médio da turma?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "58%"
+        },
+        {
+          "letra": "B",
+          "texto": "54%"
+        },
+        {
+          "letra": "C",
+          "texto": "50%"
+        },
+        {
+          "letra": "D",
+          "texto": "44%"
+        },
+        {
+          "letra": "E",
+          "texto": "40% SSA - 2ª FASE 2º DIA 9"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q12",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os polígonos regulares cuja quantidade de lados é um número par têm uma particularidade em relação às suas diagonais. É que algumas diagonais passam pelo “centro” do polígono, e outras não. A propriedade matemática, nesse caso, é a seguinte: “Se um polígono regular tem n lados, sendo n um número par, então o número de digonais que passam pelo seu centro é igual a n/2”.",
+      "comando": "Com base nessa propriedade, quantas diagonais NÃO passam pelo centro do dodecágono regular?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30"
+        },
+        {
+          "letra": "B",
+          "texto": "34"
+        },
+        {
+          "letra": "C",
+          "texto": "36"
+        },
+        {
+          "letra": "D",
+          "texto": "46"
+        },
+        {
+          "letra": "E",
+          "texto": "48"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q13",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na introdução do estudo dos logaritmos, os autores de livros didáticos do Ensino Médio costumam, de início, apresentar a seguinte definição: “Sendo a e b números reais, com b > 0 e 0 < a ≠ 1, o logaritmo de b na base a é definido assim ” E, durante o estudo desse importante conceito matemático, oficializam que, quando a base de um logaritmo for 10, não é necessário escrever a base. Agora, ciente da definição de logaritmo e desse detalhe da base 10, assinale a alternativa que",
+      "comando": "corresponde ao resultado da seguinte potência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16"
+        },
+        {
+          "letra": "B",
+          "texto": "32"
+        },
+        {
+          "letra": "C",
+          "texto": "160"
+        },
+        {
+          "letra": "D",
+          "texto": "256"
+        },
+        {
+          "letra": "E",
+          "texto": "260 SSA - 2ª FASE 2º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q14",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um artista plástico está buscando construir uma nova peça a partir de um cubo de madeira para compor as obras de uma exposição. Na figura representada a seguir, esboço de sua criação, vê-se o tetraedro EFBG como parte do cubo ABCDEFG.",
+      "comando": "Se o cubo tem volume igual 64 dm3, qual é a medida aproximada do volume do tetraedro?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 dm3"
+        },
+        {
+          "letra": "B",
+          "texto": "13 dm3"
+        },
+        {
+          "letra": "C",
+          "texto": "12 dm3"
+        },
+        {
+          "letra": "D",
+          "texto": "11 dm3"
+        },
+        {
+          "letra": "E",
+          "texto": "10 dm3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q15",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Profissionais liberais precisam pagar os seguintes impostos: Imposto de Renda Pessoa Física (IRPF), Imposto Sobre Serviços (ISS) e Contribuição Previdenciária (INSS). As alíquotas incidem sobre os rendimentos mensais do profissional liberal e devem ser recolhidas separadamente. André prestou serviço de jardinagem para uma empresa. Depois dos descontos de 11% de INSS e 5% de ISS, ele recebeu o valor líquido de R$ 504,00. Qual foi o valor bruto do serviço que ele acertou com",
+      "comando": "essa empresa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 600,00"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 650,00"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 680,00"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 700,00"
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 720,00 SSA - 2ª FASE 2º DIA 11"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q16",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O astrônomo Simon Newcomb foi o primeiro a observar que, em grandes conjuntos de números das mais variadas naturezas, o algarismo 1 aparece na primeira posição significativa com maior frequência que o 2, que, por sua vez, é mais frequente que o 3, e assim sucessivamente. Ele notou esse fenômeno ao observar que, nas extensas tábuas de logaritmo utilizadas na época, as páginas correspondentes aos algarismos menores estavam mais gastas que as dos algarismos maiores. Então, ele propôs a seguinte lei para a distribuição de probabilidades dos algarismos: Esse achado, que ficou esquecido no tempo, foi redescoberto anos depois pelo físico Frank Benford, que, além de promover sua divulgação, desenvolveu generalizações e realizou testes do funcionamento da Lei em imensos conjuntos numéricos de diversas origens. Hoje sabemos que ela se aplica a incontáveis tipos de conjuntos de dados, como listas de comprimentos de rios, populações, extensões territoriais, balancetes contábeis, entre muitos outros. Lei de Benford. ANPMat. Disponível em: https://anpmat.org.br/desafio-2. Acesso em: 10 jul. 2024. Adaptado. É CORRETO afirmar que, de acordo com a Lei de Benford, , com",
+      "comando": "é igual a que valor?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": ""
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q17",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A taxa de variação é um conceito matemático que descreve a mudança de uma quantidade em relação a outra quantidade, comumente utilizado em álgebra, e, em especial, no estudo das funções para descrever a velocidade com que uma grandeza muda em relação a outra. É possível calcular a taxa de variação de uma função em um determinado ponto ou em um intervalo de valores. A figura a seguir é a representação gráfica da relação entre duas grandezas y e x.",
+      "comando": "Qual é a taxa de variação da grandeza y relativamente à grandeza x?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25%"
+        },
+        {
+          "letra": "B",
+          "texto": "35%"
+        },
+        {
+          "letra": "C",
+          "texto": "40%"
+        },
+        {
+          "letra": "D",
+          "texto": "50%"
+        },
+        {
+          "letra": "E",
+          "texto": "60% SSA - 2ª FASE 2º DIA 12"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q18",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma bibliotecária acaba de receber livros devolvidos por estudantes e precisa reorganizá-los em uma estante. Foram devolvidos dois livros de crônicas, três livros de poemas e quatro livros de ficção científica. De quantos modos ela pode ordenar esses livros de forma que os de mesma temática fiquem sempre",
+      "comando": "juntos, e, além disso, os de ficção científica, entre si, fiquem sempre na mesma ordem?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24"
+        },
+        {
+          "letra": "B",
+          "texto": "36"
+        },
+        {
+          "letra": "C",
+          "texto": "48"
+        },
+        {
+          "letra": "D",
+          "texto": "60"
+        },
+        {
+          "letra": "E",
+          "texto": "72"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q19",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Para amenizar o racionamento no período do verão, Maria utiliza um tonel de forma cilíndrica para armazenar água. O tonel está com metade da sua capacidade, quando Maria retira 40 litros para o consumo diário, de forma que a altura no nível da água no tonel baixa 20%.",
+      "comando": "Qual é a capacidade, em litros, desse tonel?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "200"
+        },
+        {
+          "letra": "B",
+          "texto": "400"
+        },
+        {
+          "letra": "C",
+          "texto": "500"
+        },
+        {
+          "letra": "D",
+          "texto": "600"
+        },
+        {
+          "letra": "E",
+          "texto": "900"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q20",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O professor de Estatística avisou à turma do 2º Ano C que a avaliação de recuperação do bimestre será composta por quatro questões, todas com o mesmo valor de pontuação, com os conteúdos de medidas de tendência central (MTC) e medidas de dispersão (MD). Ele tem um banco de itens com quatro questões de MTC e seis de MD. Quantas avaliações de recuperação diferentes podem ser montadas pelo professor de Estatística, se",
+      "comando": "em cada avaliação, 50% das questões utilizadas forem de MTC e 50% de MD?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24"
+        },
+        {
+          "letra": "B",
+          "texto": "48"
+        },
+        {
+          "letra": "C",
+          "texto": "60"
+        },
+        {
+          "letra": "D",
+          "texto": "90"
+        },
+        {
+          "letra": "E",
+          "texto": "108"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q21",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em 2021, a estudante de PhD Alexia Lopez estava analisando a luz proveniente de quasares distantes quando fez uma descoberta surpreendente. Ela encontrou um arco de galáxias gigante, quase simétrico, a 9,3 bilhões de anos-luz da Terra, na constelação do Boieiro. Conhecida como o Arco Gigante, a estrutura questiona algumas das nossas concepções básicas do Universo. O Arco Gigante descoberto por Lopez não é a única estrutura em larga escala descoberta pelos astrônomos. Existe também a \"Grande Muralha\" de galáxias (também chamada de Grande Muralha CfA2), descoberta em 1989 por Margaret Geller e John Huchra. A muralha tem cerca de 500 milhões de anos-luz de comprimento, 300 milhões de anos-luz de largura e 15 milhões de anos-luz de profundidade. O que são os arcos de galáxias, estruturas gigantescas que desafiam o que sabemos sobre o Universo. Jasmin Fox-Skelly, BBC. G1, 2023. sabemos-sobre-o-universo.ghtml. Acesso em: 10 jul. 2024. SSA - 2ª FASE 2º DIA 13 Considerando a “Grande Muralha” como um astronômico bloco retangular, qual é o volume desse",
+      "comando": "bloco em anos-luz cúbicos?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,15 x 106"
+        },
+        {
+          "letra": "B",
+          "texto": "1,15 x 108"
+        },
+        {
+          "letra": "C",
+          "texto": "2,25 x 1010"
+        },
+        {
+          "letra": "D",
+          "texto": "2,25 x 1012"
+        },
+        {
+          "letra": "E",
+          "texto": "2,25 x 1024"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/ciencia/noticia/2023/03/18/o-que-sao-os-arcos-de-galaxias-estruturas-gigantescas-que-desafiam-o-que-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q22",
+      "fase": "SSA2",
+      "disciplina": "Matemática",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Trabalho e salário O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou em 8 de março, Dia Internacional da Mulher, o estudo “Estatísticas de Gênero – Indicadores sociais das mulheres no Brasil” do ano de 2024. O levantamento serve como um mapa da desigualdade de gênero no país, passando por temas como mercado de trabalho, educação e representação política. Acesso em 10 mar. 2024. O gráfico a seguir traz dados expressivos do IBGE que ajudam a mostrar a situação atual de disparidade social e econômica entre homens e mulheres.",
+      "comando": "Com base no gráfico e no texto, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Homens pretos e pardos ganham, em média, 1/3 do que os homens brancos ganham."
+        },
+        {
+          "letra": "B",
+          "texto": "O rendimento de uma mulher preta ou parda é cerca de 47% do de um homem branco."
+        },
+        {
+          "letra": "C",
+          "texto": "Com base nos dados gerais, não é significativa a diferença de salário por cor."
+        },
+        {
+          "letra": "D",
+          "texto": "Homens e mulheres brancas, proporcionalmente, recebem salários equivalentes."
+        },
+        {
+          "letra": "E",
+          "texto": "O rendimento médio de pretos e pardos, independentemente do gênero, é equivalente ao rendimento de mulheres brancas. SSA - 2ª FASE 2º DIA 14 Nas questões com respostas numéricas, considere o módulo da aceleração da gravidade como igual a g = 10,0 m/s2, 1 kcal = 4,2 kJ, calor específico da água igual a 1 cal/g°C, calor específico do alumínio igual a 0,91 J/g°C, calor latente de fusão da água LF = 80 cal/g, calor latente de vaporização da água Lv = 540 cal/g, índice de refração do ar nar = 1,0, o número π = 3, e a constante universal dos gases ideais R = 8,3 JK−1mol−1."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://congressoemfoco.uol.com.br/area/pais/veja-a-desigualdade-de-genero-no-brasil-em-sete-infograficos/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q23",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Aristóteles (384 a.C.-322 a.C.) foi o primeiro a estabelecer o conceito de simetria, posteriormente utilizado na Zoologia. As simetrias serviram também para se desenvolverem as relações filogenéticas entre organismos, a partir da compreensão do desenvolvimento embrionário, originando os conceitos sobre organismos protostômios e deuterostômios. Observe o esquema a seguir e assinale a",
+      "comando": "alternativa CORRETA quanto aos filos a que pertencem X e Y.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Equinodermos e cordados"
+        },
+        {
+          "letra": "B",
+          "texto": "Platelmintos e vertebrados"
+        },
+        {
+          "letra": "C",
+          "texto": "Nematódeos e cnidários"
+        },
+        {
+          "letra": "D",
+          "texto": "Urocordados e nematelmintos"
+        },
+        {
+          "letra": "E",
+          "texto": "Cefalocordados e poríferos"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q24",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Quando as pessoas pensam em plantas extraordinárias, dificilmente elas se lembram do musgo. Os musgos se misturam no ambiente verde da vida vegetal e parecem crescer em toda parte, quer você queira ou não. Mas esse grupo de plantas – que, na verdade, compreende de 12 mil a 15 mil espécies – é surpreendente. Sua resiliência quase única permite que eles cresçam em praticamente todos os lugares da Terra. Os musgos ajudam os cientistas a entenderem a evolução da vida e formam um dos grupos vegetais mais antigos ainda vivos. O musgo, as hepáticas e os antóceros fazem parte de um grupo de plantas conhecidas como briófitas. Elas evoluíram há mais de 400 milhões de anos e ainda apresentam muitas características comuns com as primeiras plantas que surgiram na superfície terrestre do planeta, como seu pequeno tamanho e a falta de raízes verdadeiras.",
+      "comando": "Sobre as características do grupo descrito no texto, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Água é extravasada na forma de vapor pelos estômatos presentes nas folhas."
+        },
+        {
+          "letra": "B",
+          "texto": "Transporte de água ao longo do corpo por difusão de célula a célula."
+        },
+        {
+          "letra": "C",
+          "texto": "Presença de tecido especializado na condução da água."
+        },
+        {
+          "letra": "D",
+          "texto": "Sifonogamia, fecundação da oosfera sem presença de água."
+        },
+        {
+          "letra": "E",
+          "texto": "Desenvolvimento de frutos com sementes que se dispersam por hidrocoria. CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS Questões de 23 a 45 SSA - 2ª FASE 2º DIA 15"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.bbc.com/portuguese/articles/cd1x5pyj24qo. Acesso em: 29 jul. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q25",
+      "fase": "SSA2",
+      "disciplina": "Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em 2022, a Índia e os seus vizinhos enfrentaram repetidas ondas de calor que expuseram mais de um bilhão de pessoas a condições perigosamente quentes. A Índia quebrou vários recordes de temperatura. O março mais quente em mais de um século foi registrado em todo o país, e um novo máximo de mais de 49 ºC foi atingido em Deli, em maio. […] Uma investigação recente descobriu que podemos já estar a aproximar-nos dos valores limite para a sobrevivência humana de temperatura e umidade durante curtos períodos em alguns locais do mundo – uma medida conhecida como temperatura de ‘bulbo úmido’ – e que esse limite pode realmente ser muito abaixo do que se pensava anteriormente. A temperatura de bulbo úmido combina a temperatura do ar seco (como você veria em um termômetro) com a umidade – em essência, é uma medida das condições de estresse térmico em humanos. O termo vem de como é medido. Se você deslizar um pano úmido sobre o bulbo de um termômetro, a evaporação da água do pano esfriará o termômetro. Essa temperatura mais baixa é a temperatura de bulbo úmido, que não pode ultrapassar a temperatura seca. Contudo, se a umidade no ar circundante for elevada – o que significa que o ar já está mais saturado com água – ocorrerá menos evaporação, pelo que temperatura de bulbo úmido estará mais próxima da temperatura seca. Acesso em: 18 ago. 2024. Traduzido e adaptado.",
+      "comando": "Assinale a alternativa CORRETA a respeito da termodinâmica dos processos relacionados.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A temperatura de bulbo úmido será sempre maior do que a temperatura do ar seco, devido à contribuição da umidade na elevação da temperatura."
+        },
+        {
+          "letra": "B",
+          "texto": "A umidade e a temperatura do ambiente são os únicos elementos relevantes que podem afetar a temperatura corporal de uma pessoa."
+        },
+        {
+          "letra": "C",
+          "texto": "A temperatura de bulbo úmido pode ser superior à temperatura do ar seco em situações de alta umidade relativa, devido ao aumento da quantidade de vapor d'água no ar."
+        },
+        {
+          "letra": "D",
+          "texto": "A regulação da temperatura do corpo através da transpiração deixa de ser eficiente quanto maior for a umidade do ar."
+        },
+        {
+          "letra": "E",
+          "texto": "O fenômeno de resfriamento observado na medição da temperatura de bulbo úmido está relacionado à convecção forçada por agentes externos."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.theguardian.com/science/2022/jul/31/why-you-need-to-worry-about-the-wet-bulb-temperature."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q26",
+      "fase": "SSA2",
+      "disciplina": "Química",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma estudante de química realizou uma titulação ácido-base para determinar a concentração de ácido acético (CH3COOH) em uma amostra de um vinagre artesanal adquirido em uma feira de seu bairro. No laboratório de sua escola, ela utilizou uma solução padrão de hidróxido de amônio (NH4OH) com concentração de 0,1 mol/L como titulante. Ela pipetou 25,0 mL da amostra do vinagre em um erlenmeyer e adicionou algumas gotas de fenolftaleína como indicador. Após a titulação, ela observou que o ponto de equivalência foi atingido após a adição de 30,0 mL da solução de NH4OH. Dados: H = 1 g/mol; C = 12 g/mol; O = 16 g/mol; N = 14g/mol. Levando em consideração que o teor de ácido acético no vinagre comercial é em torno de 5% e a densidade do vinagre aproximadamente 1g/ml, acerca do experimento realizado, é possível afirmar",
+      "comando": "que a concentração de ácido acético na amostra é de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,12 mol/L, estando fora do parâmetro de concentração do vinagre comercial."
+        },
+        {
+          "letra": "B",
+          "texto": "0,12 mol/L, estando dentro do parâmetro de concentração do vinagre comercial."
+        },
+        {
+          "letra": "C",
+          "texto": "0,24 mol/L, estando fora do parâmetro de concentração do vinagre comercial."
+        },
+        {
+          "letra": "D",
+          "texto": "0,02 mol/L, estando fora do parâmetro de concentração do vinagre comercial."
+        },
+        {
+          "letra": "E",
+          "texto": "0,02 mol/L, estando dentro do parâmetro de concentração do vinagre comercial. SSA - 2ª FASE 2º DIA 16"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q27",
+      "fase": "SSA2",
+      "disciplina": "Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma barra de 500g de rapadura de cana-de-açúcar contém 50kcal por cada 40g (uma fatia). Considere a tabela de atividades diárias a seguir: viver-bem/saude-em-pauta/atividades-x-calorias (valores em kcal). Acesso em: 24 jul. 2024. Uma mulher adulta, pesando 60kg, ao ingerir 4 fatias desta rapadura, terá energia para realizar",
+      "comando": "algumas atividades descritas na tabela. Ela terá energia para 30 minutos de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "hidroginástica, pois, de acordo com a Segunda Lei da Termodinâmica, que trata do princípio da conservação da energia, o calor pode ser convertido em trabalho."
+        },
+        {
+          "letra": "B",
+          "texto": "basquete, pois, de acordo com a Terceira Lei da Termodinâmica, que trata do princípio da conservação da energia, o calor pode ser convertido em trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "basquete, pois, de acordo com a Segunda Lei da Termodinâmica, que trata do princípio da conservação da energia, o calor pode ser convertido em trabalho."
+        },
+        {
+          "letra": "D",
+          "texto": "pular corda, pois, de acordo com a Terceira Lei da Termodinâmica, que trata do princípio da conservação da energia, o calor pode ser convertido em trabalho."
+        },
+        {
+          "letra": "E",
+          "texto": "hidroginástica, pois, de acordo com a Primeira Lei da Termodinâmica, que trata do princípio da conservação da energia, o calor pode ser convertido em trabalho. SSA - 2ª FASE 2º DIA 17"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.centralnacionalunimed.com.br/web/guest/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q28",
+      "fase": "SSA2",
+      "disciplina": "Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O efeito mais imediato de uma explosão nuclear é uma emissão intensa de radiação nuclear, principalmente raios gama e nêutrons. Essa radiação direta é produzida nas próprias reações nucleares da arma e dura menos de um segundo. A radiação direta letal se estende por quase um quilômetro desde uma explosão de 10 quilotons. Porém, como a maioria das armas, a radiação direta é de pouca importância porque outros efeitos letais geralmente abrangem distâncias maiores. Uma exceção importante é a arma de radiação melhorada, ou bomba de nêutrons, que maximiza a radiação direta e minimiza outros efeitos destrutivos. Uma arma nuclear explodindo se vaporiza instantaneamente. O que era material sólido e frio microssegundos antes se torna um gás mais quente do que o núcleo do Sol de 15 milhões de graus. Este gás quente irradia sua energia na forma de raios X, que aquece o ar circundante. Uma bola de fogo de ar superaquecido se forma e cresce rapidamente; 10 segundos após uma explosão de 1 megaton, ela apresenta um quilômetro de diâmetro e brilha visivelmente devido ao seu próprio calor, um brilho que, nos estágios iniciais com 1 megaton, é muitas vezes maior do que o do Sol, mesmo a uma distância de 80 quilômetros. Além da luz, a bola de fogo irradia calor. Acesso em: 30 jul. 2024. Traduzido e Adaptado. O dano causado pela radiação ionizante em tecidos vivos surge porque a radiação interage com o DNA e danifica-o, interferindo no funcionamento normal dos tecidos. Uma dose de raios X com energia de 5,0 J/kg gera danos severos ao DNA, porém os efeitos da radiação podem não ser bem percebidos durante a exposição uma vez que o aquecimento térmico produzido nos tecidos vivos não é expressivo. Considerando que o calor específico do tecido vivo em questão é o mesmo da água, se a energia dos raios X fosse absorvida na forma de calor, qual seria o aumento da temperatura do tecido",
+      "comando": "submetido a essa dose?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,2 mK"
+        },
+        {
+          "letra": "B",
+          "texto": "2,5 mK"
+        },
+        {
+          "letra": "C",
+          "texto": "4,2 mK"
+        },
+        {
+          "letra": "D",
+          "texto": "5,0 mK"
+        },
+        {
+          "letra": "E",
+          "texto": "7,4 mK"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://thereader.mitpress.mit.edu/devastating-effects-of-nuclear-weapons-war."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q29",
+      "fase": "SSA2",
+      "disciplina": "Química",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No mundo o microplástico é encontrado em todos os ambientes: terrestres, de água doce e no oceano. Os microplásticos, que podem ter até cinco milímetros de diâmetro, entram no oceano a partir da decomposição do lixo plástico marinho, do escoamento de encanamentos, do vazamento de instalações de produção e de outras fontes. Quando ingeridos pela vida marinha, como aves, peixes, mamíferos e plantas, os microplásticos têm efeitos tóxicos e mecânicos, levando a problemas como redução da ingestão de alimentos, sufocamento, mudanças comportamentais e alteração genética.",
+      "comando": "Sobre os microplásticos encontrados no Oceano, é possível citar como fontes",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resíduos da construção civil, sacolas plásticas, tampinhas de garrafa."
+        },
+        {
+          "letra": "B",
+          "texto": "isopor, redes de pesca, tintas automotivas."
+        },
+        {
+          "letra": "C",
+          "texto": "garrafas PETs, embalagens de alimento, equipamentos eletrônicos."
+        },
+        {
+          "letra": "D",
+          "texto": "filtros de cigarro, vestuários, cosméticos."
+        },
+        {
+          "letra": "E",
+          "texto": "cotonetes, canudinhos, pellets. SSA - 2ª FASE 2º DIA 18"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q30",
+      "fase": "SSA2",
+      "disciplina": "Química",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em países com inverno rigoroso, nos quais costuma nevar bastante, é comum fazer a limpeza das ruas adicionando altas quantidades de sal de cozinha na neve, fazendo com que ela derreta, liberando o caminho em calçadas e ruas. Qual é o nome da propriedade coligativa associada a esse fenômeno e o que faz a neve, que é",
+      "comando": "basicamente a água em estado sólido, derreter?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Crioscopia, pois a neve tem um abaixamento de seu ponto de ebulição."
+        },
+        {
+          "letra": "B",
+          "texto": "Crioscopia, pois a neve tem um abaixamento de seu ponto de fusão."
+        },
+        {
+          "letra": "C",
+          "texto": "Ebulioscopia, pois a neve tem um abaixamento de seu ponto de ebulição."
+        },
+        {
+          "letra": "D",
+          "texto": "Tonoscopia, pois a neve tem um abaixamento de seu ponto de fusão."
+        },
+        {
+          "letra": "E",
+          "texto": "Tonoscopia, pois a neve tem um abaixamento de seu ponto de ebulição."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Google Imagens"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q31",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia os versos de Luiz Gonzaga, em “O xote das meninas”: Mandacaru quando fulora na seca É o sinal que a chuva chega no sertão Toda menina que enjoa da boneca É sinal que o amor já chegou no coração Sobre o mandacaru típico do Sertão, o fato relatado na música ocorre por ser ele uma espécie",
+      "comando": "classificada como",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "herbácea."
+        },
+        {
+          "letra": "B",
+          "texto": "palmácea."
+        },
+        {
+          "letra": "C",
+          "texto": "cactácea."
+        },
+        {
+          "letra": "D",
+          "texto": "bromeliácea."
+        },
+        {
+          "letra": "E",
+          "texto": "ciperácea."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q32",
+      "fase": "SSA2",
+      "disciplina": "Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O congelamento de 100 litros de água a 0 ºC é realizado através de um refrigerador que tem 25% da eficiência do refrigerador ideal de Carnot. Se a temperatura do ambiente é 29 ºC, qual é o trabalho aproximado necessário por ciclo de operação",
+      "comando": "do refrigerador, em kcal?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "850"
+        },
+        {
+          "letra": "B",
+          "texto": "2100"
+        },
+        {
+          "letra": "C",
+          "texto": "3400"
+        },
+        {
+          "letra": "D",
+          "texto": "4200"
+        },
+        {
+          "letra": "E",
+          "texto": "5700 SSA - 2ª FASE 2º DIA 19"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q33",
+      "fase": "SSA2",
+      "disciplina": "Química",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Ao acender a churrasqueira para uma festa, para o preparo de carnes e legumes em uma parrilha, geralmente colocamos os menores pedaços de carvão próximo ao fogo inicial e, em seguida,",
+      "comando": "colocamos os pedaços maiores. Isso pode ser explicado pela influência da",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "superfície de contato, pois os menores pedaços de carvão vão queimar mais rapidamente, diferente dos maiores, aumentando a chance de a chama vingar."
+        },
+        {
+          "letra": "B",
+          "texto": "concentração de oxigênio, que é maior quando os pedaços menores circundam a chama inicial, pois os grandes pedaços podem funcionar como uma parede, que impede a ação do vento."
+        },
+        {
+          "letra": "C",
+          "texto": "natureza do carvão, pois os menores pedaços têm origem mineral, enquanto os pedaços maiores são de carvão vegetal."
+        },
+        {
+          "letra": "D",
+          "texto": "pressão, pois colocar os pedaços maiores acima dos menores garante uma maior pressão sobre a chama inicial."
+        },
+        {
+          "letra": "E",
+          "texto": "temperatura, pois os pedaços maiores geralmente são mais frios e, por isso, demoram mais a entrar em combustão."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q34",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Um vírus altamente contagioso tem sido o principal responsável pelos casos atuais de infecções respiratórias em crianças. O principal causador de bronquiolite é um vírus respiratório, o Vírus Sincicial Respiratório (VSR). Para evitar o VSR, é importante lembrar as lições que aprendemos com a Covid. Em caso de sintomas de gripe, usar máscara e não mandar os pequenos para escola ou para creche, não circular com bebês em aglomerações e dar para as crianças todas as vacinas disponíveis. A Anvisa aprovou no mês passado uma vacina contra o VSR aplicada em grávidas, que cria anticorpos que protegem os bebês nos primeiros meses de vida. Ela ainda não está disponível no Brasil, mas as vacinas contra gripe e Covid estão e podem proteger crianças a partir dos 6 meses. Ele é um vírus que pode infectar qualquer pessoa em qualquer faixa etária. Mas nas crianças, principalmente com menos de 2 anos de idade, ele costuma causar uma doença chamada bronquiolite. casos-de-infeccoes-respiratorias-em-criancas.ghtml. Acesso em: 22 jun. 2024. Adaptado. A partir das ideias do texto, sobre as viroses provocadas pelo VSR e outros quadros virais, assinale a",
+      "comando": "alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em crianças muito pequenas, o uso de máscaras não é eficaz para evitar o VSR ou a Covid. No entanto, é importante higienizar as mãos."
+        },
+        {
+          "letra": "B",
+          "texto": "A imunização das mulheres grávidas garante a proteção ao bebê, uma vez que cria anticorpos. Assim, crianças com menos de 2 anos estão livres da contaminação por VSR."
+        },
+        {
+          "letra": "C",
+          "texto": "A vacina contra gripe, aplicada em crianças e bebês, também imuniza contra o VSR. Desse modo, crianças vacinadas podem frequentar ambientes escolares ou creches, shoppings e outros espaços, pois a vacina garante imunidade contra qualquer tipo de vírus."
+        },
+        {
+          "letra": "D",
+          "texto": "A transmissão do VSR acontece por meio do contato de pessoa a pessoa, da secreção da fala, tosse ou espirros ou do contato com objetos contaminados."
+        },
+        {
+          "letra": "E",
+          "texto": "O tratamento para VSR é específico, por meio do uso de antiviral e antibióticos, capazes de impedir a ação do patógeno. Importante tratar os sintomas com hidratação e repouso, mantendo o ambiente ventilado e úmido com a ajuda de um umidificador. SSA - 2ª FASE 2º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/jornal-nacional/noticia/2024/05/03/virus-altamente-contagioso-tem-sido-o-principal-responsavel-pelos-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q38",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A capacidade de suporte é um conceito amplamente utilizado entre os biólogos para compreender melhor as interações bióticas com e dentro de um sistema, independentemente do seu nível de organização. Em uma versão aproximada, a taxa de crescimento de populações de organismos α é dada por α = ΔN/Δt = rN − rN2/K. A equação mostra que o crescimento da população em um instante t depende da taxa intrínseca de crescimento r, do número de indivíduos N e do limite superior de crescimento K. A capacidade de suporte tem sido extensivamente aplicada numa ampla escala de estudos e em todas as escalas. O problema de “muitos turistas” pode parecer um problema que um país quer ter, mas, nos últimos anos, a multidão de visitantes piorou tanto que as autoridades italianas tiveram de tomar medidas para evitar danos a estruturas centenárias que não conseguem lidar com o fluxo de turistas. Quer ver a Última Ceia de Da Vinci em Milão? Boa sorte: os ingressos estão esgotados com semanas de antecedência e, para evitar danos irreparáveis à pintura, os visitantes ficam restritos a cerca de 30 por vez, por no máximo 15 minutos. Não só há muitos turistas, como também não há gente suficiente para atendê-los. A Associação Italiana de Agências de Emprego mencionou que neste verão há escassez de pessoal para trabalhar nos setores hoteleiro e de praia, o que deverá registrar um novo recorde de turistas. Há escassez de chefs e garçons em Marche. Na Sardenha, são necessários cerca de 25000 trabalhadores sazonais. ERIC J. Chapman, CARRIE J. Byron. The flexible application of carrying capacity in ecology, Global Ecology and Conservation, Volume 13, 2018. Traduzido. Acesso em: 30 jul. 2024. Utilizando a equação do texto para modelar quantos visitantes uma cidade turística pode suportar, onde α se torna a taxa de visitantes que uma cidade recebe, r torna-se a taxa de crescimento natural devido à divulgação da cidade na internet e mídias sociais e K assume o valor da capacidade de infraestrutura de receber turistas na cidade, podemos afirmar que o maior valor de α ocorre quando o",
+      "comando": "número de turistas N é igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "K"
+        },
+        {
+          "letra": "B",
+          "texto": "K/2"
+        },
+        {
+          "letra": "C",
+          "texto": "K/3"
+        },
+        {
+          "letra": "D",
+          "texto": "K/4"
+        },
+        {
+          "letra": "E",
+          "texto": "K/9 SSA - 2ª FASE 2º DIA 22"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.cnbc.com/2024/06/01/italy-braces-for-record-wave-of-tourists-but-is-having-trouble-handling-them.html."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q39",
+      "fase": "SSA2",
+      "disciplina": "Química",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em uma aula no curso de Farmácia, um estudante se depara com um problema teórico que pode ser resumido na equação genérica 2 A + B → C. Os dados experimentais obtidos por pesquisadores em um laboratório de pesquisa indicam que a velocidade da reação é dada pela expressão: Velocidade = k [A]2 Algumas informações sobre a situação-problema foram apontadas por alguns colegas, e a professora",
+      "comando": "informou que apenas uma delas é adequada. Qual das alternativas aponta a informação CORRETA?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ordem global da reação é 0."
+        },
+        {
+          "letra": "B",
+          "texto": "Ao dobrar a concentração de B, a velocidade aumenta 4 vezes."
+        },
+        {
+          "letra": "C",
+          "texto": "A velocidade da reação não depende da concentração de A."
+        },
+        {
+          "letra": "D",
+          "texto": "A ordem global da reação é 2."
+        },
+        {
+          "letra": "E",
+          "texto": "Ao dobrar a concentração de A, a velocidade aumenta 3 vezes."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2025-D2-Q45",
+      "fase": "SSA2",
+      "disciplina": "Biologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe com atenção os animais citados em uma resposta dada pelo mestre coquista Zé Bagadu a um desafio do mestre Zê Bolô: Em relação aos 10 animais citados, observe a ordem em que aparecem no texto e as afirmativas sobre eles. Assinale a alternativa que faz a CORRETA associação entre animais e suas",
+      "comando": "características.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os insetos 1 e 2 são alimentos do equinodermo 3. Os três pertencem ao mesmo Filo e à mesma classe, por apresentarem a mesma divisão do corpo, o mesmo número de patas, antenas e mandíbulas."
+        },
+        {
+          "letra": "B",
+          "texto": "Os invertebrados (4, 5 e 7) têm exoesqueleto de queratina. Porém, suas asas anteriores sofreram diferentes modificações e são chamadas, respectivamente, de élitros, hemiélitros e tégminas."
+        },
+        {
+          "letra": "C",
+          "texto": "Enquanto os diplópodes (6) herbívoros apresentam apenas um par de pernas por segmento do corpo, os quilópodes (9) carnívoros apresentam dois pares. Ambos são miriápodes, celomados, diblásticos e com simetria lateral."
+        },
+        {
+          "letra": "D",
+          "texto": "O (8) é uma ave, que apresenta como características exclusivas a presença de penas e coração com três câmaras. Diferentemente da maioria dos animais, aves não têm dentes, mas bico de colágeno, adaptado à dieta de cada espécie."
+        },
+        {
+          "letra": "E",
+          "texto": "O primata (10) pertence à classe Mammalia por causa das glândulas mamárias, estruturas derivadas da ectoderme. Mamíferos também têm uma estrutura epidérmica importante para os endotérmicos: os pelos. Acesso em: 25 de jun. de 2024. AMORIM, Maria Alice. Maracatu: baque virado e baque solto. Recife: Folha de Pernambuco, 2011. 200p.: il. SSA - 2ª FASE 2º DIA 27 RASCUNHO SSA - 2ª FASE 2º DIA 28 RASCUNHO SSA - 2ª FASE 2º DIA 29 RASCUNHO SSA - 2ª FASE 2º DIA 30 RASCUNHO SSA - 2ª FASE 2º DIA 31 RASCUNHO SSA - 2ª FASE 2º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://divulgueartepop.blogspot.com/2013/09/coco-de-embolada.html."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA2-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    }
+  ]
+}

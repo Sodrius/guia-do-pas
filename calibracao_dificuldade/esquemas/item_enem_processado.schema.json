@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Métrica clássica de item ENEM processado",
+  "type": "object",
+  "required": ["instituicao", "edicao", "fase", "aplicacao", "area", "item_id", "gabarito", "taxa_acerto", "taxa_omissao", "fonte", "data_acesso", "formula_pontuacao", "confiabilidade"],
+  "properties": {
+    "instituicao": {"const": "Inep"},
+    "edicao": {"type": "string"},
+    "fase": {"const": "ENEM"},
+    "aplicacao": {"type": "string"},
+    "area": {"type": "string"},
+    "item_id": {"type": "string"},
+    "gabarito": {"type": "string"},
+    "taxa_acerto": {"type": "number", "minimum": 0, "maximum": 1},
+    "taxa_omissao": {"type": "number", "minimum": 0, "maximum": 1},
+    "fonte": {"type": "string"},
+    "data_acesso": {"type": "string"},
+    "formula_pontuacao": {"type": "string"},
+    "confiabilidade": {"type": "string"}
+  }
+}

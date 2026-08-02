@@ -1,0 +1,755 @@
+﻿versao,periodo,subprograma,materia,frente,conteudo,obra
+V1,06/04/26 - 13/04/26,PAS 3,Matemática,Geometria Analítica,Estudo do ponto,
+V1,06/04/26 - 13/04/26,PAS 2,Matemática,Trigonometria,Triângulo retângulo e relações trigonométricas,
+V1,06/04/26 - 13/04/26,PAS 1,Matemática,Conjuntos e conjutos numéricos,Conjuntos e conjutos numéricos,
+V1,06/04/26 - 13/04/26,PAS 3,Matemática,Geometria Analítica,Estudo da reta,
+V1,06/04/26 - 13/04/26,PAS 2,Matemática,Trigonometria,Ciclo trigonométrico,
+V1,06/04/26 - 13/04/26,PAS 2,Matemática,Trigonometria,Funções trigonométricas,
+V1,06/04/26 - 13/04/26,PAS 3,Matemática,Números Complexos,Forma algébrica,
+V1,06/04/26 - 13/04/26,PAS 2,Matemática,Geometria espacial,Cilindros,
+V1,06/04/26 - 13/04/26,PAS 1,Matemática,Matemática básica,"Razão, proporção e regra de 3",
+V1,06/04/26 - 13/04/26,PAS 3,Matemática,Números Complexos,Forma trigonométrica,
+V1,06/04/26 - 13/04/26,PAS 2,Matemática,Geometria espacial,Prismas,
+V1,06/04/26 - 13/04/26,PAS 1,Matemática,Matemática básica,Porcentagem,
+V1,06/04/26 - 13/04/26,PAS 3,Física,Eletroestática,Carga elétrica e eletrização,
+V1,06/04/26 - 13/04/26,PAS 1,Matemática,Funções,Função afim,
+V1,06/04/26 - 13/04/26,PAS 3,Física,Eletroestática,Força elétrica e campo elétrico,
+V1,06/04/26 - 13/04/26,PAS 2,Física,Termodinâmica,Temperatura,
+V1,06/04/26 - 13/04/26,PAS 2,Física,Termodinâmica,Calor e troca de calor,
+V1,06/04/26 - 13/04/26,PAS 1,Física,Cinemática,MRU e MRUV,
+V1,06/04/26 - 13/04/26,PAS 3,Física,Eletrodinâmica,"Corrente, Resistência e Potência",
+V1,06/04/26 - 13/04/26,PAS 2,Física,Termodinâmica,Dilatação térmica,
+V1,06/04/26 - 13/04/26,PAS 3,Física,Eletrodinâmica,Associação de resistores,
+V1,06/04/26 - 13/04/26,PAS 1,Física,Cinemática,Cinemática vetorial,
+V1,06/04/26 - 13/04/26,PAS 3,Química,Química Orgânica,Princípios da Química Orgânica,
+V1,06/04/26 - 13/04/26,PAS 2,Física,Ondulatória,Princípios de Ondulatória,
+V1,06/04/26 - 13/04/26,PAS 1,Física,Cinemática,MCU - movimento circular uniforme,
+V1,06/04/26 - 13/04/26,PAS 3,Química,Química Orgânica,Funções orgânicas e nomeclatura,
+V1,06/04/26 - 13/04/26,PAS 2,Química,Química inorgânica,Ácidos e bases,
+V1,06/04/26 - 13/04/26,PAS 1,Física,Cinemática,Queda livre e lançamentos,
+V1,06/04/26 - 13/04/26,PAS 3,Química,Química Orgânica,Propriedades dos compostos orgânicos,
+V1,06/04/26 - 13/04/26,PAS 3,Química,Físico-química,Radioatividade,
+V1,06/04/26 - 13/04/26,PAS 2,Química,Química inorgânica,Sais e óxidos,
+V1,06/04/26 - 13/04/26,PAS 1,Física,Dinâmica,Forças e soma vetorial,
+V1,06/04/26 - 13/04/26,PAS 3,Biologia,Corpo humano,Sistema cardiorespiratório,
+V1,06/04/26 - 13/04/26,PAS 2,Química,Físico-Química,Concentrações e soluções,
+V1,06/04/26 - 13/04/26,PAS 3,Biologia,Corpo humano,Sistema digestório,
+V1,06/04/26 - 13/04/26,PAS 2,Química,Físico-Química,Propriedades coligativas,
+V1,06/04/26 - 13/04/26,PAS 1,Química,Química Geral,Propriedades da matéria,
+V1,06/04/26 - 13/04/26,PAS 3,Biologia,Genética,Material genético,
+V1,06/04/26 - 13/04/26,PAS 2,Biologia,Microbiologia,Vírus e Viroses,
+V1,06/04/26 - 13/04/26,PAS 1,Química,Química Geral,Estados físicos e separação de misturas,
+V1,06/04/26 - 13/04/26,PAS 3,Biologia,Genética,Leis de Mendel,
+V1,06/04/26 - 13/04/26,PAS 2,Biologia,Microbiologia,Bactérias e bacterioses,
+V1,06/04/26 - 13/04/26,PAS 3,Gramática,Morfologia e sintaxe,Período simples,
+V1,06/04/26 - 13/04/26,PAS 1,Química,Química Geral,Tabela periódica,
+V1,06/04/26 - 13/04/26,PAS 3,Gramática,Morfologia e sintaxe,Período composto,
+V1,06/04/26 - 13/04/26,PAS 3,Gramática,Ferramentas gramaticais,Uso da vírgula,
+V1,06/04/26 - 13/04/26,PAS 2,Biologia,Zoologia,Taxonomia e Filogenética,
+V1,06/04/26 - 13/04/26,PAS 1,Química,Química Geral,Estrutura e modelos atômicos,
+V1,06/04/26 - 13/04/26,PAS 3,Gramática,Ferramentas gramaticais,Uso da crase,
+V1,06/04/26 - 13/04/26,PAS 2,Biologia,Zoologia,Poríferos e Cnidários,
+V1,06/04/26 - 13/04/26,PAS 1,Química,Química Geral,Transformações da matéria,
+V1,06/04/26 - 13/04/26,PAS 3,Literatura,,,A lágrima. Augusto dos Anjos
+V1,06/04/26 - 13/04/26,PAS 2,Biologia,Zoologia,"Platelmintos, Nematelmintos e suas Parasitoses",
+V1,06/04/26 - 13/04/26,PAS 1,Biologia,Citologia,Citologia e Transportes,
+V1,06/04/26 - 13/04/26,PAS 3,Literatura,,,Não as matem. Lima Barreto
+V1,06/04/26 - 13/04/26,PAS 2,Gramática,Morfologia e sintaxe,Período simples,
+V1,06/04/26 - 13/04/26,PAS 3,Literatura,,,"O Quinze, Rachel de Queiroz."
+V1,06/04/26 - 13/04/26,PAS 2,Gramática,Morfologia e sintaxe,Período composto,
+V1,06/04/26 - 13/04/26,PAS 1,Biologia,Citologia,Divisão e ciclo celular,
+V1,06/04/26 - 13/04/26,PAS 2,Gramática,Ferramentas gramaticais,Uso da vírgula,
+V1,06/04/26 - 13/04/26,PAS 1,Biologia,Bioquímica,Método científico,
+V1,06/04/26 - 13/04/26,PAS 2,Gramática,Ferramentas gramaticais,Concordância verbal e nominal,
+V1,06/04/26 - 13/04/26,PAS 1,Biologia,Bioquímica,Bioquímica,
+V1,06/04/26 - 13/04/26,PAS 3,Literatura,,,Poemas da Colonização. Oswald de Andrade
+V1,06/04/26 - 13/04/26,PAS 2,Literatura,,,Canto do Piaga Gonçalves Dias
+V1,06/04/26 - 13/04/26,PAS 1,Biologia,Bioquímica,Metabolismo Energético,
+V1,06/04/26 - 13/04/26,PAS 3,Literatura,,,Elegia 1938. Carlos Drumond de Andrade
+V1,06/04/26 - 13/04/26,PAS 2,Literatura,,,A Cartomante. Machado de Assis.
+V1,06/04/26 - 13/04/26,PAS 1,Gramática,Morfologia e sintaxe,Morfologia,
+V1,06/04/26 - 13/04/26,PAS 3,História,História do Brasil,Primeira República,
+V1,06/04/26 - 13/04/26,PAS 2,Literatura,,,A canção do africano Castro Alves
+V1,06/04/26 - 13/04/26,PAS 1,Gramática,Morfologia e sintaxe,Período simples,
+V1,06/04/26 - 13/04/26,PAS 2,História,História do Brasil,Período Joanino e Independência,
+V1,06/04/26 - 13/04/26,PAS 1,Gramática,Morfologia e sintaxe,Período composto,
+V1,06/04/26 - 13/04/26,PAS 3,História,História Geral,Primeira Guerra Mundial,
+V1,06/04/26 - 13/04/26,PAS 2,História,História Geral,Revolução Industrial,
+V1,06/04/26 - 13/04/26,PAS 1,Gramática,Ferramentas gramaticais,Funções da linguagem,
+V1,06/04/26 - 13/04/26,PAS 3,Geografia,Geografia Humana,Integração entre países e Blocos econômicos,
+V1,06/04/26 - 13/04/26,PAS 1,Gramática,Ferramentas gramaticais,Concordância verbal e nominal,
+V1,06/04/26 - 13/04/26,PAS 3,Geografia,Geografia Humana,Geopolítica da América Latina,
+V1,06/04/26 - 13/04/26,PAS 2,História,História Geral,Revolução Francesa e Era Napoleônica,
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,"Estas noites longas que Deus fez num grave dia, Juião Bolseiro"
+V1,06/04/26 - 13/04/26,PAS 3,Geografia,Geografia Humana,Questão ambiental e Saneamento básico,
+V1,06/04/26 - 13/04/26,PAS 2,Geografia,Geografia Humana,Economia brasileira,
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,"Senhora minha, desde que vos vi, Afonso Fernandes"
+V1,06/04/26 - 13/04/26,PAS 3,Filo/socio,,,Necropolítica. Achille Mbembe
+V1,06/04/26 - 13/04/26,PAS 2,Geografia,Geografia Humana,Agricultura e agropecuária,
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,"Dom Fulano, que eu sei que tem fama de covarde Dom Afonso Mendes de Besteiros"
+V1,06/04/26 - 13/04/26,PAS 3,Artes Visuais,,,Morte. Kathe KOLLWITZ.
+V1,06/04/26 - 13/04/26,PAS 2,Geografia,Geografia Humana,Regionalização brasileira,
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,Carta a el-Rei Dom Manoel sobre o achamento do Brasil Pero Vaz de Caminha (trecho)
+V1,06/04/26 - 13/04/26,PAS 3,Artes Visuais,,,Complexo arquitetônico do Palácio Capanema
+V1,06/04/26 - 13/04/26,PAS 2,Filo/socio,,,Resposta à pergunta: O que é o esclarecimento? Immanuel Kant
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,"Sermão do Bom Ladrão (trechos), Padre Antônio Vieira"
+V1,06/04/26 - 13/04/26,PAS 3,Artes Musicais,,,"Sagração da Primavera. Stravinsky, versão Pina Bausch"
+V1,06/04/26 - 13/04/26,PAS 2,Artes Visuais,,,"Execução de punição e açoitamento, Jean-Baptiste Debret"
+V1,06/04/26 - 13/04/26,PAS 1,Literatura,,,"A Epopeia de Gilgamesh, Anônimo"
+V1,06/04/26 - 13/04/26,PAS 3,Artes Musicais,,,Nego Drama. Racionais MC´s
+V1,06/04/26 - 13/04/26,PAS 2,Artes Visuais,,,"Suzana e os Anciãos, Artemisia Gentileschi"
+V1,06/04/26 - 13/04/26,PAS 1,História,História Geral,Pré-história,
+V1,06/04/26 - 13/04/26,PAS 3,Artes Cênicas,,,Vestido de noiva. Nelson Rodrigues
+V1,06/04/26 - 13/04/26,PAS 2,Artes Musicais,,,"Ária Habanera da Ópera Carmen, Janette Dornellas"
+V1,06/04/26 - 13/04/26,PAS 1,História,História Geral,Antiguidade Oriental,
+V1,06/04/26 - 13/04/26,PAS 3,Obras Textuais e Audiovisuais,,,Racismo Ambiental: Entenda essa luta. Canal Preto
+V1,06/04/26 - 13/04/26,PAS 2,Artes Musicais,,,"Matança, Xangai, Geraldo Azevedo"
+V1,06/04/26 - 13/04/26,PAS 1,História,História Geral,Grécia antiga,
+V1,06/04/26 - 13/04/26,PAS 3,Obras Textuais e Audiovisuais,,,"Anemia falciforme foi inviabilizada pelo racismo, mostram entidades. Agencia Brasil"
+V1,06/04/26 - 13/04/26,PAS 2,Artes Cênicas,,,"Um inimigo do povo, Henrik Ibsen"
+V1,06/04/26 - 13/04/26,PAS 1,História,História Geral,Roma antiga,
+V1,06/04/26 - 13/04/26,PAS 3,Redação,,Dissertação Argumentativa,
+V1,06/04/26 - 13/04/26,PAS 2,Obras Textuais e Audiovisuais,,,"Como se calcula a taxa de eficácia de uma vacina, e por que não devemos compará-las, 2021. Folha de S. Paulo"
+V1,06/04/26 - 13/04/26,PAS 1,Geografia,Geografia Física,Climatologia,
+V1,06/04/26 - 13/04/26,PAS 2,Obras Textuais e Audiovisuais,,,"O cerrado está morrendo, Revista Darcy (p. 18 a 21 e 36 a 45)"
+V1,06/04/26 - 13/04/26,PAS 1,Geografia,Geografia Humana,Cartografia e escalas cartográficas,
+V1,06/04/26 - 13/04/26,PAS 2,Obras Textuais e Audiovisuais,,,Quilombos do século XXI. Rádio e TV Justiça.
+V1,06/04/26 - 13/04/26,PAS 1,Filo/socio,,,"Apologia de Sócrates, Platão"
+V1,06/04/26 - 13/04/26,PAS 2,Redação,,Dissertação Argumentativa,
+V1,06/04/26 - 13/04/26,PAS 1,Artes Visuais,,,Coliseu ou Anfiteatro Flaviano
+V1,06/04/26 - 13/04/26,PAS 1,Artes Visuais,,,Manto tupinambá
+V1,06/04/26 - 13/04/26,PAS 1,Artes Musicais,,,"O Rubor Sanguinis, Hildegard Von Bingen"
+V1,06/04/26 - 13/04/26,PAS 1,Artes Musicais,,,"Concerto Grosso op. 06 HWV 324 G minor – II Allegro, Arcangelo Corelli"
+V1,06/04/26 - 13/04/26,PAS 1,Artes Cênicas,,,"Medeia, Eurípedes"
+V1,06/04/26 - 13/04/26,PAS 1,Obras Textuais e Audiovisuais,,,"Guerras do Brasil – Episódio 1: as guerras de conquista, Luiz Bolognesi"
+V1,06/04/26 - 13/04/26,PAS 1,Obras Textuais e Audiovisuais,,,O Cerrado está morrendo. Revista Darcy nº 21.&#13;
+V1,06/04/26 - 13/04/26,PAS 1,Obras Textuais e Audiovisuais,,,"Nego Bispo, roteiro de Victor Dias"
+V1,06/04/26 - 13/04/26,PAS 1,Obras Textuais e Audiovisuais,,,Biólogo e quadrinista transformam artigo científico sobre o ciclo de vida dos insetos em história em quadrinhos
+V1,06/04/26 - 13/04/26,PAS 1,Obras Textuais e Audiovisuais,,,Monitoramento oficial da vegetação brasileira por imagens de satélite
+V1,06/04/26 - 13/04/26,PAS 1,Redação,,Dissertação Argumentativa,
+V2,25/05/26 - 01/06/26,PAS 3,Matemática,Geometria Analítica,Estudo do ponto,
+V2,25/05/26 - 01/06/26,PAS 2,Matemática,Análise combinatória e probabilidade,Introdução à Análise Combinatória - PFC,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Geometria Plana,Introdução à geometria plana,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Geometria Plana,Triângulos,
+V2,25/05/26 - 01/06/26,PAS 3,Matemática,Geometria Analítica,Estudo da reta,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Geometria Plana,Semelhança de triângulos e Teorema de Tales,
+V2,25/05/26 - 01/06/26,PAS 2,Matemática,Estatística,Medidas de tendência central,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Funções,Função afim,
+V2,25/05/26 - 01/06/26,PAS 3,Matemática,"Matrizes, determinantes e sistemas lineares",Sistemas lineares,
+V2,25/05/26 - 01/06/26,PAS 2,Matemática,Estatística,Representação gráfica,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Funções,Função quadrática,
+V2,25/05/26 - 01/06/26,PAS 3,Matemática,Números Complexos,Forma algébrica,
+V2,25/05/26 - 01/06/26,PAS 2,Matemática,Geometria espacial,Cilindros,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Matemática financeira,Introdução à matemática financeira,
+V2,25/05/26 - 01/06/26,PAS 3,Matemática,Números Complexos,Forma trigonométrica,
+V2,25/05/26 - 01/06/26,PAS 2,Matemática,Geometria espacial,Cones,
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Matemática financeira,"Porcentagens, aumentos e descontos",
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletrodinâmica,"Corrente, Resistência e Potência",
+V2,25/05/26 - 01/06/26,PAS 1,Matemática,Matemática financeira,Aplicações com juros,
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletrodinâmica,Associação de resistores,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Termodinâmica,Calor e troca de calor,
+V2,25/05/26 - 01/06/26,PAS 1,Física,Cinemática,Queda livre e lançamentos,
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletrodinâmica,Medidores elétricos,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Termodinâmica,Leis da termodinâmica,
+V2,25/05/26 - 01/06/26,PAS 1,Física,Dinâmica,Forças e soma vetorial,
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletrodinâmica,Capacitores e associação de capacitores&#13;,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Termodinâmica,Máquinas térmicas,
+V2,25/05/26 - 01/06/26,PAS 1,Física,Dinâmica,Leis de newton,
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletroestática,Força elétrica e campo elétrico,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Termodinâmica,Transformações gasosas,
+V2,25/05/26 - 01/06/26,PAS 1,Física,Dinâmica,Polias,
+V2,25/05/26 - 01/06/26,PAS 3,Física,Eletroestática,Trabalho e potencial,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Ondulatória,Princípios da ondulatória,
+V2,25/05/26 - 01/06/26,PAS 1,Física,Dinâmica,Trabalho e energia,
+V2,25/05/26 - 01/06/26,PAS 3,Química,Química Orgânica,Funções orgânicas e nomeclatura,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Ondulatória,Fenômenos ondulatórios,
+V2,25/05/26 - 01/06/26,PAS 1,Química,Química geral,Estrutura e modelos atômicos,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Ondulatória,Acústica,
+V2,25/05/26 - 01/06/26,PAS 1,Química,Química geral,Propriedades da matéria,
+V2,25/05/26 - 01/06/26,PAS 3,Química,Química Orgânica,Propriedades dos compostos orgânicos,
+V2,25/05/26 - 01/06/26,PAS 1,Química,Química geral,Tabela periódica,
+V2,25/05/26 - 01/06/26,PAS 3,Química,Química Orgânica,Polímeros,
+V2,25/05/26 - 01/06/26,PAS 2,Física,Ondulatória,Movimento harmônico simples,
+V2,25/05/26 - 01/06/26,PAS 1,Química,Química geral,Ligações químicas,
+V2,25/05/26 - 01/06/26,PAS 3,Química,Química Orgânica,Isomeria,
+V2,25/05/26 - 01/06/26,PAS 2,Química,Química geral,Termoquímica,
+V2,25/05/26 - 01/06/26,PAS 1,Biologia,Citologia,Citologia e Transportes,
+V2,25/05/26 - 01/06/26,PAS 3,Química,Físico-química,Radioatividade,
+V2,25/05/26 - 01/06/26,PAS 2,Química,Química geral,Estudo dos Gases,
+V2,25/05/26 - 01/06/26,PAS 2,Química,Físico-Química,Concentrações e soluções,
+V2,25/05/26 - 01/06/26,PAS 1,Biologia,Citologia,Divisão e ciclo celular,
+V2,25/05/26 - 01/06/26,PAS 3,Biologia,Corpo humano,Sistema reprodutor,
+V2,25/05/26 - 01/06/26,PAS 2,Química,Físico-Química,Propriedades coligativas,
+V2,25/05/26 - 01/06/26,PAS 1,Biologia,Evolução,Evidências e processos evolutivos,
+V2,25/05/26 - 01/06/26,PAS 3,Biologia,Genética,Leis de Mendel,
+V2,25/05/26 - 01/06/26,PAS 2,Biologia,Microbiologia,Vírus e Viroses,
+V2,25/05/26 - 01/06/26,PAS 1,Biologia,Evolução,Origem da Vida,
+V2,25/05/26 - 01/06/26,PAS 3,Biologia,Genética,Extensões à análise mendeliana,
+V2,25/05/26 - 01/06/26,PAS 2,Biologia,Microbiologia,Bactérias e bacterioses,
+V2,25/05/26 - 01/06/26,PAS 3,Biologia,Citologia e transportes,Citologia e transportes,
+V2,25/05/26 - 01/06/26,PAS 2,Biologia,Microbiologia,"Protozoários, protozooses e algas",
+V2,25/05/26 - 01/06/26,PAS 1,Gramática,Ferramentas gramaticais,Funções da linguagem,
+V2,25/05/26 - 01/06/26,PAS 3,Biologia,Citologia e transportes,Divisão e ciclo celular,
+V2,25/05/26 - 01/06/26,PAS 2,Biologia,Microbiologia,Fungos e micoses,
+V2,25/05/26 - 01/06/26,PAS 1,Gramática,Ferramentas gramaticais,Uso da crase,
+V2,25/05/26 - 01/06/26,PAS 3,Gramática,Morfologia e sintaxe,Período simples,
+V2,25/05/26 - 01/06/26,PAS 2,Biologia,Botânica,"Briófitas, pteridófitas e gimnospermas",
+V2,25/05/26 - 01/06/26,PAS 1,Literatura,,,Maria Peres se confessou dia desses. Fernão Velho.
+V2,25/05/26 - 01/06/26,PAS 3,Gramática,Morfologia e sintaxe,Período composto,
+V2,25/05/26 - 01/06/26,PAS 2,Gramática,Morfologia e sintaxe,Tempos e modos verbais,
+V2,25/05/26 - 01/06/26,PAS 1,Literatura,,,"O poeta na sua última hora de vida, Gregório de Matos"
+V2,25/05/26 - 01/06/26,PAS 3,Gramática,Ferramentas gramaticais,Uso da vírgula,
+V2,25/05/26 - 01/06/26,PAS 2,Gramática,Ferramentas gramaticais,Colocação pronominal,
+V2,25/05/26 - 01/06/26,PAS 1,Literatura,,,"Aos vícios, Gregório de Matos"
+V2,25/05/26 - 01/06/26,PAS 3,Gramática,Ferramentas gramaticais,Formação de palavras,
+V2,25/05/26 - 01/06/26,PAS 2,Gramática,Ferramentas gramaticais,Uso da crase,
+V2,25/05/26 - 01/06/26,PAS 1,Literatura,,,"Aos caramurus da Bahia, Gregório de Matos"
+V2,25/05/26 - 01/06/26,PAS 3,Literatura,,,"Evocação do Recife: memória, escravidão e história. Manuel Bandeira."
+V2,25/05/26 - 01/06/26,PAS 2,Gramática,Ferramentas gramaticais,Vozes do discurso,
+V2,25/05/26 - 01/06/26,PAS 2,Literatura,,,Memórias póstumas de Brás Cubas. Machado de Assis
+V2,25/05/26 - 01/06/26,PAS 1,História,História Geral,Alta Idade Média,
+V2,25/05/26 - 01/06/26,PAS 3,Literatura,,,"Desenredo, Guimarães Rosa"
+V2,25/05/26 - 01/06/26,PAS 2,Literatura,,,Sonhos. Manuel du Bocage
+V2,25/05/26 - 01/06/26,PAS 1,História,História Geral,Baixa Idade Média,
+V2,25/05/26 - 01/06/26,PAS 3,Literatura,,,Tecendo a manhã. João Cabral de Melo Neto.
+V2,25/05/26 - 01/06/26,PAS 2,Literatura,,,O Caso da Vara. Machado de Assis
+V2,25/05/26 - 01/06/26,PAS 1,História,História Geral,Renascimento na história,
+V2,25/05/26 - 01/06/26,PAS 3,Literatura,,,A próxima aldeia. Franz Kafka
+V2,25/05/26 - 01/06/26,PAS 2,Literatura,,,A Quadrilha de Jacob Patacho. Herculano de Souza
+V2,25/05/26 - 01/06/26,PAS 1,História,História do Brasil,Início da colonização,
+V2,25/05/26 - 01/06/26,PAS 3,Literatura,,,Um médico rural. Franz Kafka.
+V2,25/05/26 - 01/06/26,PAS 2,História,História do Brasil,Período Regencial e Revoltas Regenciais,
+V2,25/05/26 - 01/06/26,PAS 1,História,História do Brasil,O ciclo do açúcar,
+V2,25/05/26 - 01/06/26,PAS 3,História,História do Brasil,Era Vargas,
+V2,25/05/26 - 01/06/26,PAS 2,História,História do Brasil,Primeiro Reinado,
+V2,25/05/26 - 01/06/26,PAS 1,Geografia,Geografia Física,"Geologia, relevo e solos",
+V2,25/05/26 - 01/06/26,PAS 3,História,História Geral,Período entreguerras,
+V2,25/05/26 - 01/06/26,PAS 2,História,História Geral,A Independência dos Estados Unidos,
+V2,25/05/26 - 01/06/26,PAS 3,História,História Geral,Surgimento dos nazi-fascismos,
+V2,25/05/26 - 01/06/26,PAS 2,Geografia,Geografia Física,Climatologia,
+V2,25/05/26 - 01/06/26,PAS 1,Geografia,Geografia Humana,Fontes de energia,
+V2,25/05/26 - 01/06/26,PAS 3,Geografia,Geografia Humana,Geopolítica da Europa e da ásia,
+V2,25/05/26 - 01/06/26,PAS 2,Geografia,Geografia Física,Hidrografia,
+V2,25/05/26 - 01/06/26,PAS 1,Geografia,Geografia Humana,Industrialização,
+V2,25/05/26 - 01/06/26,PAS 2,Geografia,Geografia Humana,Urbanização,
+V2,25/05/26 - 01/06/26,PAS 1,Geografia,Geografia Humana,Urbanização,
+V2,25/05/26 - 01/06/26,PAS 3,Geografia,Geografia Humana,Oriente Médio,
+V2,25/05/26 - 01/06/26,PAS 2,Geografia,Geografia Humana,Industrialização,
+V2,25/05/26 - 01/06/26,PAS 1,Filo/socio,,,Incisos I a XII do Artigo 5º da Constituição da República Federativa do Brasil
+V2,25/05/26 - 01/06/26,PAS 3,Filo/socio,,,Sociedade do Cansaço. Byung Chul-Han
+V2,25/05/26 - 01/06/26,PAS 2,Filo/socio,,,A Indústria Cultural. Adorno e Horkheimer
+V2,25/05/26 - 01/06/26,PAS 3,Artes Visuais,,,Ciclos econômicos. Cândido Portinari
+V2,25/05/26 - 01/06/26,PAS 1,Artes Visuais,,,Lacoonte e seus filhos
+V2,25/05/26 - 01/06/26,PAS 3,Artes Visuais,,,Sikka Magnum. Daniel Canogar.
+V2,25/05/26 - 01/06/26,PAS 2,Artes visuais,,,Torre Eiffel. Georges Seurat.
+V2,25/05/26 - 01/06/26,PAS 3,Artes Musicais,,,Caravanas. Chico Buarque
+V2,25/05/26 - 01/06/26,PAS 1,Artes Visuais,,,Universidade de Sankore
+V2,25/05/26 - 01/06/26,PAS 3,,,,Perfume dela. Martinha do coco
+V2,25/05/26 - 01/06/26,PAS 2,Artes Musicais,,,Concerto n° 1 em Dó maior para Violonecelo. Franz Haydn
+V2,25/05/26 - 01/06/26,PAS 1,Artes musicais,,,"Ópera Dido e Eneias - When I am laid in earth - Dido's lamente, Henry Purcell"
+V2,25/05/26 - 01/06/26,PAS 3,Artes Cênicas,,,Vestido de noiva. Nelson Rodrigues
+V2,25/05/26 - 01/06/26,PAS 2,Artes Cênicas,,,O Burguês Fidalgo. Jean-Baptiste Poquelin
+V2,25/05/26 - 01/06/26,PAS 1,Artes musicais,,,"Tiro ao Álvaro (versão dos Demônios da Garoa), Adoniran Barbosa"
+V2,25/05/26 - 01/06/26,PAS 3,Obras Textuais e Audiovisuais,,,A Mágica do GPS. Professor Albert e a Ciência da Natureza
+V2,25/05/26 - 01/06/26,PAS 2,Obras Textuais e Audiovisuais,,,Raízes do conhecimento. Maria Guimarães (Revista FAPESP)
+V2,25/05/26 - 01/06/26,PAS 1,Artes musicais,,,"Canto dos Escravos - Canto I, Clementina de Jesus"
+V2,25/05/26 - 01/06/26,PAS 3,Obras Textuais e Audiovisuais,,,Como a descoberta da radiação mudou o futuro da humanidade. Thomas Moynihan. BBC Brasil.
+V2,25/05/26 - 01/06/26,PAS 2,Obras Textuais e Audiovisuais,,,"Entenda de vez como funciona o motor do carro! Canal Manual do Mundo. Apresentação: Iberê Thenório, 2015"
+V2,25/05/26 - 01/06/26,PAS 1,Artes Cênicas,,,A Pena e a Lei. Ariano Suassuna.
+V2,25/05/26 - 01/06/26,PAS 3,Obras Textuais e Audiovisuais,,,"A (verdadeira) origem dos números complexos. Canal Tem ciência. Roteiro, apresentação e edição: Daniel Nunes, 2023"
+V2,25/05/26 - 01/06/26,PAS 2,Obras Textuais e Audiovisuais,,,Artes & Matemática - Música nas esferas. Episódio 7. Canal somatematicaa. Apresentação: Luiz Barco.
+V2,25/05/26 - 01/06/26,PAS 1,Obras Textuais e Audiovisuais,,,"Linguagem humana existe há pelo menos 135 mil anos, Léo Ramos Chaves"
+V2,25/05/26 - 01/06/26,PAS 3,Redação,,Dissertação Argumentativa,
+V2,25/05/26 - 01/06/26,PAS 2,Obras Textuais e Audiovisuais,,,Vinte ideias para girar o mundo. Ailton Krenak.
+V2,25/05/26 - 01/06/26,PAS 1,Obras Textuais e Audiovisuais,,,"A categoria político-cultural de amefricanidade, Lélia Gonzalez"
+V2,25/05/26 - 01/06/26,PAS 2,Redação,,Carta,
+V2,25/05/26 - 01/06/26,PAS 1,Obras Textuais e Audiovisuais,,,Falas da Terra
+V2,25/05/26 - 01/06/26,PAS 1,Obras Textuais e Audiovisuais,,,"A Divina Comédia, Dante Alighieri (HQ)"
+V2,25/05/26 - 01/06/26,PAS 1,Obras Textuais e Audiovisuais,,,"Chuvas, erosão e represas moldaram o rio São Francisco nos últimos 90 mil anos"
+V2,25/05/26 - 01/06/26,PAS 1,Redação,,Dissertação Argumentativa,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Geometria Analítica,Estudo da circunferência,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Permutação e arranjo,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Sequências numéricas,Progressão aritmética,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Geometria Analítica,Estudo da reta,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Combinação,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Sequências numéricas,Progressão geométrica,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Números Complexos,Forma algébrica,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Geometria espacial,Esferas,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Sequências numéricas,Sequência de Fibonacci,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Geometria espacial,Cones,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Geometria Plana,Polígonos,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Números Complexos,Forma trigonométrica,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Geometria espacial,Poliedros e planificação de sólidos,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Geometria Plana,Triângulos,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Polinômios,Operações com polinômios,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Funções,Função afim,
+V3,24/08/26 - 31/08/26,PAS 3,Matemática,Polinômios,Raízes de um polinômio,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Trigonometria,Triângulo retângulo e relaçoes trigonométricas,
+V3,24/08/26 - 31/08/26,PAS 1,Matemática,Funções,Função quadrática,
+V3,24/08/26 - 31/08/26,PAS 3,Física,Eletrodinâmica,Geradores e receptores elétricos,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Trigonometria,Ciclo trigonométrico,
+V3,24/08/26 - 31/08/26,PAS 1,Física,Cinemática,MCU - movimento circular uniforme,
+V3,24/08/26 - 31/08/26,PAS 2,Matemática,Trigonometria,Funções trigonométricas,
+V3,24/08/26 - 31/08/26,PAS 3,Física,Eletrodinâmica,Medidores elétricos,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Óptica geométrica,"Princípios da óptica, reflexão e espelhos planos",
+V3,24/08/26 - 31/08/26,PAS 1,Física,Dinâmica,Trabalho e energia,
+V3,24/08/26 - 31/08/26,PAS 3,Física,Eletroestática,Carga elétrica e eletrização,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Óptica geométrica,Espelhos esféricos,
+V3,24/08/26 - 31/08/26,PAS 1,Física,Dinâmica,Mecânica impulsiva e colisões,
+V3,24/08/26 - 31/08/26,PAS 3,Física,Eletroestática,Trabalho e potencial,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Óptica geométrica,Refração e índice de refração,
+V3,24/08/26 - 31/08/26,PAS 1,Física,Estática,Centro de massa e torque,
+V3,24/08/26 - 31/08/26,PAS 3,Física,Eletroestática,Equilíbrio eletrostático,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Ondulatória,Movimento harmônico simples,
+V3,24/08/26 - 31/08/26,PAS 1,Física,Estática,Hidrostática,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Química Orgânica,Funções orgânicas e nomeclatura,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Química Orgânica,Polímeros,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Ondulatória,Acústica,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Química Orgânica,Isomeria,
+V3,24/08/26 - 31/08/26,PAS 2,Física,Ondulatória,Tubos sonoros e cordas vibrantes,
+V3,24/08/26 - 31/08/26,PAS 1,Química,Química geral,Estados físicos e separações de misturas,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Química Orgânica,Reações orgânicas,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Físico-química,Titulação,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Físico-Química,Cinética química,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Química inorgânica,Ácidos e bases,
+V3,24/08/26 - 31/08/26,PAS 1,Química,Química geral,Ligações químicas,
+V3,24/08/26 - 31/08/26,PAS 3,Química,Físico-Química,Eletroquímica,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Corpo humano,Pele e anexos,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Química inorgânica,Sais e óxidos,
+V3,24/08/26 - 31/08/26,PAS 1,Química,Química geral,Leis ponderais e Estequiometria,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Corpo humano,Sistema osteomuscular,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Química inorgânica,Oxirredução,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Ecologia,Introdução à ecologia,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Genética,Material genético,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Química inorgânica,Reações inorgânicas,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Ecologia,Relações ecológicas,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Genética,Extensões à análise mendeliana,
+V3,24/08/26 - 31/08/26,PAS 2,Química,Química geral,Termoquímica,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Genética,Herança sexual,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Botânica,Angiospermas,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Ecologia,Sucessão ecológica,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Genética,Mutações gênicas e cromossômicas,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Ecologia,Cadeia alimentar e fluxo energético,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Genética,Interação gênica e herança quantitativa,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Botânica,Histologia vegetal,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Evolução,Teorias Evolutivas,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Evolução,Evidências e processos evolutivos,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Microbiologia,Vírus e Viroses,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Evolução,Origem da Vida,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Microbiologia,Bactérias e bacterioses,
+V3,24/08/26 - 31/08/26,PAS 1,Biologia,Bioquímica,Metabolismo Energético,
+V3,24/08/26 - 31/08/26,PAS 3,Biologia,Evolução,Teorias evolutivas,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Zoologia,Poríferos e cnidários,
+V3,24/08/26 - 31/08/26,PAS 3,Gramática,Morfologia e sintaxe,Tempos e modos verbais,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Zoologia,"Platelmintos, Nematelmintos e suas Parasitoses",
+V3,24/08/26 - 31/08/26,PAS 1,Gramática,Morfologia e sintaxe,Período composto,
+V3,24/08/26 - 31/08/26,PAS 3,Gramática,Morfologia e sintaxe,Período composto,
+V3,24/08/26 - 31/08/26,PAS 1,Gramática,Ferramentas gramaticais,Vozes verbais,
+V3,24/08/26 - 31/08/26,PAS 3,Gramática,Ferramentas gramaticais,Colocação pronominal,
+V3,24/08/26 - 31/08/26,PAS 2,Biologia,Zoologia,Moluscos e anelídeos,
+V3,24/08/26 - 31/08/26,PAS 1,Literatura,,,"O poeta muda o soneto pela terceira vez, Gregório de Matos"
+V3,24/08/26 - 31/08/26,PAS 3,Gramática,Ferramentas gramaticais,Concordância verbal e nominal,
+V3,24/08/26 - 31/08/26,PAS 2,Gramática,Morfologia e sintaxe,Classes gramaticais,
+V3,24/08/26 - 31/08/26,PAS 1,Literatura,,,"Soneto VII, Cláudio Manuel da Costa"
+V3,24/08/26 - 31/08/26,PAS 3,Literatura,,,Instruções para chorar. Júlio Cortazar
+V3,24/08/26 - 31/08/26,PAS 2,Gramática,Ferramentas gramaticais,Variação linguística,
+V3,24/08/26 - 31/08/26,PAS 1,Literatura,,,"Leia a posteridade, ó pátrio Rio, Cláudio Manoel da Costa"
+V3,24/08/26 - 31/08/26,PAS 3,Literatura,,,Qual o segredo da linguagem humana? Eduardo Sklarz
+V3,24/08/26 - 31/08/26,PAS 2,Gramática,Ferramentas gramaticais,Funções da linguagem,
+V3,24/08/26 - 31/08/26,PAS 1,Literatura,,,"Bendito seja o dia, o mês, o ano, Francesco Petrarca"
+V3,24/08/26 - 31/08/26,PAS 3,Literatura,,,Reinvenção. Cecília Meireles
+V3,24/08/26 - 31/08/26,PAS 2,Literatura,,,A Cartomante. Machado de Assis.
+V3,24/08/26 - 31/08/26,PAS 1,História,História Geral,Formação dos Estados Nacionais,
+V3,24/08/26 - 31/08/26,PAS 3,Literatura,,,Casamento. Adélia Prado
+V3,24/08/26 - 31/08/26,PAS 2,Literatura,,,Profissão de Fé. Olavo Bilac.
+V3,24/08/26 - 31/08/26,PAS 1,História,História Geral,Absolutismo e mercantilismo,
+V3,24/08/26 - 31/08/26,PAS 3,História,História do Brasil,Período Democrático (1945-1964),
+V3,24/08/26 - 31/08/26,PAS 2,Literatura,,,Mal Secreto. Raimundo Correia.
+V3,24/08/26 - 31/08/26,PAS 1,História,História do Brasil,O Ciclo do Ouro e os Bandeirantes,
+V3,24/08/26 - 31/08/26,PAS 3,História,História do Brasil,A Ditadura Militar,
+V3,24/08/26 - 31/08/26,PAS 2,História,História Geral,Transformações na Europa no século XIX,
+V3,24/08/26 - 31/08/26,PAS 1,Geografia,Geografia Física,Hidrografia,
+V3,24/08/26 - 31/08/26,PAS 3,História,História Geral,Segunda Guerra Mundial,
+V3,24/08/26 - 31/08/26,PAS 2,História,História do Brasil,Segundo Reinado,
+V3,24/08/26 - 31/08/26,PAS 1,Geografia,Geografia Física,Climatologia,
+V3,24/08/26 - 31/08/26,PAS 3,Geografia,Geografia Humana,Guerra Fria,
+V3,24/08/26 - 31/08/26,PAS 2,História,História do Brasil,Período Regencial e Revoltas Regenciais,
+V3,24/08/26 - 31/08/26,PAS 1,Geografia,Geografia Humana,Demografia,
+V3,24/08/26 - 31/08/26,PAS 3,Geografia,Geografia Humana,Nova ordem mundial e Globalização,
+V3,24/08/26 - 31/08/26,PAS 2,Geografia,Geografia Física,"Geologia, relevo e solos",
+V3,24/08/26 - 31/08/26,PAS 1,Geografia,Geografia Humana,Questão ambiental e saneamento básico,
+V3,24/08/26 - 31/08/26,PAS 3,Geografia,Geografia Humana,Migração,
+V3,24/08/26 - 31/08/26,PAS 2,Geografia,Geografia Humana,Agricultura e agropecuária,
+V3,24/08/26 - 31/08/26,PAS 1,Filo/socio,,,Incisos I a XII do Artigo 5º da Constituição da República Federativa do Brasil
+V3,24/08/26 - 31/08/26,PAS 3,Filo/socio,,,"Epistemicídio. Carneiro, A. S."
+V3,24/08/26 - 31/08/26,PAS 2,Geografia,Geografia Humana,Demografia,
+V3,24/08/26 - 31/08/26,PAS 1,Filo/socio,,,"Apologia de Sócrates, Platão"
+V3,24/08/26 - 31/08/26,PAS 3,Artes Visuais,,,"Transfiguração. Oliver Sagazan, 2011."
+V3,24/08/26 - 31/08/26,PAS 2,Geografia,Geografia Humana,Economia Brasileira,
+V3,24/08/26 - 31/08/26,PAS 1,Artes visuais,,,"Juízo Final, afresco na cúpula da Catedral de Santa Maria de Fiori"
+V3,24/08/26 - 31/08/26,PAS 3,Artes Visuais,,,Vacine COVID-19. Eduardo Kobra.
+V3,24/08/26 - 31/08/26,PAS 2,Filo/socio,,,Resposta à pergunta: O que é o esclarecimento? Immanuel Kant
+V3,24/08/26 - 31/08/26,PAS 1,Artes visuais,,,Igreja de São Jorge
+V3,24/08/26 - 31/08/26,PAS 3,Artes Musicais,,,Ilumina o Mundo. Detonautas.
+V3,24/08/26 - 31/08/26,PAS 2,Filo/socio,,,A Indústria Cultural. Adorno e Horkheimer
+V3,24/08/26 - 31/08/26,PAS 1,Artes visuais,,,Toca da Entrada do Baixão da Vaca
+V3,24/08/26 - 31/08/26,PAS 3,Artes Musicais,,,Meu Guri. Elza Soares.
+V3,24/08/26 - 31/08/26,PAS 2,Artes visuais,,,A Balsa da Medusa. Théodore Géricault.
+V3,24/08/26 - 31/08/26,PAS 1,Artes musicais,,,Palmares 1999. Natiruts.
+V3,24/08/26 - 31/08/26,PAS 3,Artes Cênicas,,,Eles não usam Black-Tie. Gianfrancesco Guarnieri.
+V3,24/08/26 - 31/08/26,PAS 2,Artes musicais,,,Súplica Cearense. O Rappa.
+V3,24/08/26 - 31/08/26,PAS 1,Artes musicais,,,"Quatro Contas, Dona Onete"
+V3,24/08/26 - 31/08/26,PAS 3,Obras Textuais e Audiovisuais,,,"Cupuaçu só surgiu com a domesticação de fruto por indígenas. Camilla Almeida. Jornal da USP, 2023."
+V3,24/08/26 - 31/08/26,PAS 2,Artes Cênicas,,,O Burguês Fidalgo. Jean-Baptiste Poquelin
+V3,24/08/26 - 31/08/26,PAS 1,Artes musicais,,,"Libras, Banda Surdodum"
+V3,24/08/26 - 31/08/26,PAS 3,Obras Textuais e Audiovisuais,,,"Galvani e Volta, um embate elétrico. Leandro Lobo. Ciência Hoje, 2023."
+V3,24/08/26 - 31/08/26,PAS 2,Artes Cênicas,,,Um inimigo do povo. Henrik Ibsen
+V3,24/08/26 - 31/08/26,PAS 1,Artes Cênicas,,,"Medeia, Eurípides"
+V3,24/08/26 - 31/08/26,PAS 3,Obras Textuais e Audiovisuais,,,"Uma abordagem de Circuitos Elétricos utilizando Sistemas Lineares. Giovane Oliveira e Sander Joner, 2017."
+V3,24/08/26 - 31/08/26,PAS 2,Obras Textuais e Audiovisuais,,,"A fome que nos atravessa. Revista Darcy, nº 29."
+V3,24/08/26 - 31/08/26,PAS 1,Artes Cênicas,,,A Pena e a Lei. Ariano Suassuna.
+V3,24/08/26 - 31/08/26,PAS 3,Redação,,Dissertação Argumentativa,
+V3,24/08/26 - 31/08/26,PAS 2,Obras Textuais e Audiovisuais,,,Lei Maria da Penha.
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,"Clima de Risco, Eduardo Rajabally, TV Cultura"
+V3,24/08/26 - 31/08/26,PAS 2,Obras Textuais e Audiovisuais,,,A cidade é uma só? Adirley Queirós.
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,Atividade antioxidante de frutas do cerrado
+V3,24/08/26 - 31/08/26,PAS 2,Obras Textuais e Audiovisuais,,,Como se espalham as notícias falsas? Noah Tavlin.
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,OWERA. Xondaro Ka'aguy Reguá.
+V3,24/08/26 - 31/08/26,PAS 2,Obras Textuais e Audiovisuais,,,Resenha energética brasileira. Ministério de Minas e Energia.
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,"O que tem debaixo da Terra, Erica Miranda Suckow (HQ)&#13;"
+V3,24/08/26 - 31/08/26,PAS 2,Redação,,Dissertação Argumentativa,
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,"Abuela Grillo, Denis Chacon"
+V3,24/08/26 - 31/08/26,PAS 1,Obras Textuais e Audiovisuais,,,"Nobel Prize Chemistry 2025 / Metal-Organic Frameworks / Explained in Animation, Comic PathsalaGrillo, Denis Chacon"
+V3,24/08/26 - 31/08/26,PAS 1,Redação,,Dissertação Argumentativa,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,Geometria Analítica,"Estudo das cônicas (Elipse, hipérbole e parábola)",
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Geometria espacial,Poliedros e planificação de sólidos,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Exponencial e logaritmo,Potenciação,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Exponencial e logaritmo,Função exponencial,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,Geometria Analítica,Estudo da circunferência,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Geometria espacial,Cones,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Exponencial e logaritmo,Logaritmo,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,Polinômios,Raízes de um polinômio,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Geometria espacial,Tronco de cone,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Exponencial e logaritmo,Função logarítmica,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,Polinômios,Operações com polinômios,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Permutação e arranjo,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Geometria plana,Polígonos,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Geometria plana,Circunferência,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,"Matrizes, determinantes e sistemas lineares",Matrizes e determinantes,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Combinação,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Geometria plana,Quadriláteros,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Sequências numéricas,Progressão aritmética,
+V4,28/09/26 - 05/10/26,PAS 3,Matemática,"Matrizes, determinantes e sistemas lineares",Sistemas lineares,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Probabilidade,
+V4,28/09/26 - 05/10/26,PAS 1,Matemática,Sequências numéricas,Progressão geométrica,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletromagnetismo,Ímãs e Campos Magnéticos,
+V4,28/09/26 - 05/10/26,PAS 2,Matemática,Estatística,Medidas de dispersão,
+V4,28/09/26 - 05/10/26,PAS 1,Física,Estática,Centro de massa e torque,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletromagnetismo,Fontes de campo magnético,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Óptica geométrica,Refração e índice de refração,
+V4,28/09/26 - 05/10/26,PAS 1,Física,Gravitação,Leis de Kepler,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletromagnetismo,Força magnética,
+V4,28/09/26 - 05/10/26,PAS 1,Física,Gravitação,Gravitação,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletromagnetismo,Indução eletromagnética,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Óptica geométrica,Espelhos esféricos,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Física moderna,A relatividade,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Óptica geométrica,Lentes esféricas,
+V4,28/09/26 - 05/10/26,PAS 1,Física,Dinâmica,Mecânica impulsiva e colisões,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Física moderna,Corpo negro,
+V4,28/09/26 - 05/10/26,PAS 1,Física,Dinâmica,Polias,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Óptica geométrica,Óptica da visão,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletrodinâmica,Capacitores e associação de capacitores,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Ondulatória,Acústica,
+V4,28/09/26 - 05/10/26,PAS 1,Química,Química geral,Ligações químicas,
+V4,28/09/26 - 05/10/26,PAS 3,Física,Eletrodinâmica,Geradores e receptores elétricos,
+V4,28/09/26 - 05/10/26,PAS 2,Física,Ondulatória,Tubos sonoros e cordas vibrantes,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Química Orgânica,Polímeros,
+V4,28/09/26 - 05/10/26,PAS 2,Química,Química inorgânica,Sais e óxidos,
+V4,28/09/26 - 05/10/26,PAS 1,Química,Química geral,Leis ponderais e Estequiometria,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Química Orgânica,Isomeria,
+V4,28/09/26 - 05/10/26,PAS 2,Química,Química inorgânica,Reações inorgânicas,
+V4,28/09/26 - 05/10/26,PAS 1,Química,Química geral,Polaridade,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Físico-Química,Eletroquímica,
+V4,28/09/26 - 05/10/26,PAS 2,Química,Físico-química,Titulação,
+V4,28/09/26 - 05/10/26,PAS 1,Química,Química geral,Interações intermoleculares,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Físico-Química,Equilíbrio químico e deslocamento,
+V4,28/09/26 - 05/10/26,PAS 2,Química,Química geral,Estudo dos gases,
+V4,28/09/26 - 05/10/26,PAS 1,Química,Química geral,Geometria molecular,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Físico-Química,Cinética química,
+V4,28/09/26 - 05/10/26,PAS 2,Química,Química geral,Termoquímica,
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Ecologia,Ciclos biogeoquímicos,
+V4,28/09/26 - 05/10/26,PAS 3,Química,Físico-Química,Equilíbrio iônico,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Botânica,"Briófitas, Pteridófitas e Gimnospermas",
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Ecologia,Desequilíbrios ambientais,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Corpo humano,Sistema imune,
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Ecologia,Biomas,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Corpo humano,Sistema neuroendócrino,
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Ecologia,Relações ecológicas,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Corpo humano,Sistema excretor,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Botânica,Angiospermas,
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Citologia e transportes,Citologia e transportes,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Corpo humano,Sistema cardiorrespiratório,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Botânica,Fisiologia - hormônios vegetais e tropismos,
+V4,28/09/26 - 05/10/26,PAS 1,Biologia,Corpo humano,Sexualidade,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Genética,Genética de populações,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Zoologia,Moluscos e Anelídeos,
+V4,28/09/26 - 05/10/26,PAS 1,Gramática,Morfologia e sintaxe,Período simples,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Genética,Biotecnologia,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Zoologia,Artrópodes e Equinodermos,
+V4,28/09/26 - 05/10/26,PAS 1,Gramática,Ferramentas gramaticais,Vozes verbais,
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Evolução,Origem da vida,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Zoologia,Cordados - peixes e anfíbios,
+V4,28/09/26 - 05/10/26,PAS 1,Literatura,,,"Soneto XVIII, William Shakespeare"
+V4,28/09/26 - 05/10/26,PAS 3,Biologia,Evolução,Evidências e processos evolutivos,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Zoologia,Cordados - répteis e aves,
+V4,28/09/26 - 05/10/26,PAS 1,Literatura,,,"Canção Peregrina, Graça Graúna"
+V4,28/09/26 - 05/10/26,PAS 3,Gramática,Morfologia e sintaxe,Morfologia,
+V4,28/09/26 - 05/10/26,PAS 2,Biologia,Zoologia,Cordados - mamíferos,
+V4,28/09/26 - 05/10/26,PAS 1,Literatura,,,"Ogum à Beira-Mar, Jeferson Tenório"
+V4,28/09/26 - 05/10/26,PAS 3,Gramática,Morfologia e sintaxe,Período composto,
+V4,28/09/26 - 05/10/26,PAS 2,Gramática,Morfologia e sintaxe,Tempos e modos verbais,
+V4,28/09/26 - 05/10/26,PAS 1,Literatura,,,"Ao desconcerto do mundo, Luís de Camões"
+V4,28/09/26 - 05/10/26,PAS 3,Gramática,Ferramentas gramaticais,Uso da crase,
+V4,28/09/26 - 05/10/26,PAS 2,Gramática,Ferramentas gramaticais,Colocação pronominal,
+V4,28/09/26 - 05/10/26,PAS 1,História,História do Brasil,Crise no sistema colonial,
+V4,28/09/26 - 05/10/26,PAS 3,Gramática,Ferramentas gramaticais,Variação linguística,
+V4,28/09/26 - 05/10/26,PAS 2,Gramática,Ferramentas gramaticais,Uso da crase,
+V4,28/09/26 - 05/10/26,PAS 1,História,História do Brasil,Os povos originários,
+V4,28/09/26 - 05/10/26,PAS 3,Literatura,,,A gente combinamos de não morrer. Conceição Evaristo
+V4,28/09/26 - 05/10/26,PAS 2,Gramática,Ferramentas gramaticais,Vozes do discurso,
+V4,28/09/26 - 05/10/26,PAS 1,História,História Geral,"Colonização hispânica, francesa, inglesa e holandesa",
+V4,28/09/26 - 05/10/26,PAS 3,Literatura,,,Laços de família. Clarice Lispector
+V4,28/09/26 - 05/10/26,PAS 2,Literatura,,,Ismália. Alphonsus de Guimaraens
+V4,28/09/26 - 05/10/26,PAS 1,História,História Geral,Grandes navegações e povos pré-colombianos,
+V4,28/09/26 - 05/10/26,PAS 3,Literatura,,,Ensinamento. Adélia Prado
+V4,28/09/26 - 05/10/26,PAS 2,Literatura,,,O Assinalado. Cruz e Sousa.
+V4,28/09/26 - 05/10/26,PAS 1,Geografia,Geografia Humana,Agricultura e agropecuária,
+V4,28/09/26 - 05/10/26,PAS 3,Literatura,,,Recomeço (s.m.). Aka poeta
+V4,28/09/26 - 05/10/26,PAS 2,Literatura,,,Lembrança de Morrer. Álvares de Azevedo.
+V4,28/09/26 - 05/10/26,PAS 1,Geografia,Geografia Humana,Industrialização,
+V4,28/09/26 - 05/10/26,PAS 3,História,História do Brasil,Nova República,
+V4,28/09/26 - 05/10/26,PAS 2,História,História Geral,Independências nas Américas,
+V4,28/09/26 - 05/10/26,PAS 1,Geografia,Geografia Humana,Urbanização,
+V4,28/09/26 - 05/10/26,PAS 3,História,História Geral,Revolução russa,
+V4,28/09/26 - 05/10/26,PAS 2,História,História do Brasil,Primeiro Reinado,
+V4,28/09/26 - 05/10/26,PAS 1,Geografia,Geografia Humana,Globalização,
+V4,28/09/26 - 05/10/26,PAS 3,História,História Geral,Segunda Guerra Mundial,
+V4,28/09/26 - 05/10/26,PAS 2,História,História do Brasil,Segundo Reinado,
+V4,28/09/26 - 05/10/26,PAS 1,Filo/socio,,,Incisos I a XII do Artigo 5º da Constituição da República Federativa do Brasil
+V4,28/09/26 - 05/10/26,PAS 3,Geografia,Geografia Humana,Atualidades,
+V4,28/09/26 - 05/10/26,PAS 2,Geografia,Geografia Física,Domínios morfoclimáticos brasileiros,
+V4,28/09/26 - 05/10/26,PAS 1,Filo/socio,,,"Apologia de Sócrates, Platão"
+V4,28/09/26 - 05/10/26,PAS 2,Geografia,Geografia Humana,Agricultura e agropecuária,
+V4,28/09/26 - 05/10/26,PAS 1,Artes visuais,,,Universidade de Sankore
+V4,28/09/26 - 05/10/26,PAS 3,Geografia,Geografia Humana,Geopolítica da África,
+V4,28/09/26 - 05/10/26,PAS 2,Geografia,Geografia Humana,Demografia,
+V4,28/09/26 - 05/10/26,PAS 1,Artes visuais,,,"Forró Pé de Serra, J. Borges"
+V4,28/09/26 - 05/10/26,PAS 3,Filo/socio,,,Necropolítica. Achille Mbembe
+V4,28/09/26 - 05/10/26,PAS 2,Geografia,Geografia Humana,Fontes de energia,
+V4,28/09/26 - 05/10/26,PAS 1,Artes musicais,,,"Saga da Amazônia (versão Socorro Lira), Vital Farias"
+V4,28/09/26 - 05/10/26,PAS 3,Filo/socio,,,"Epistemicídio. Carneiro, A. S."
+V4,28/09/26 - 05/10/26,PAS 2,Filo/socio,,,Resposta à pergunta: O que é o esclarecimento? Immanuel Kant
+V4,28/09/26 - 05/10/26,PAS 1,Artes musicais,,,"Sinfonia 2 – Brasília – 3 mov. – Restos de um reinado negro, César Guerra Peixe"
+V4,28/09/26 - 05/10/26,PAS 3,Filo/socio,,,Sociedade do Cansaço. Byung Chul-Han
+V4,28/09/26 - 05/10/26,PAS 2,Filo/socio,,,A Indústria Cultural. Adorno e Horkheimer
+V4,28/09/26 - 05/10/26,PAS 1,Artes musicais,,,"Obrigado Darcy (O Brasil que vai além), Emicida"
+V4,28/09/26 - 05/10/26,PAS 3,Artes Visuais,,,Sikka Magnum. Daniel Canogar.
+V4,28/09/26 - 05/10/26,PAS 2,Artes visuais,,,Torre Eiffel. Georges Seurat.
+V4,28/09/26 - 05/10/26,PAS 1,Artes cênicas,,,"Medeia, Eurípedes"
+V4,28/09/26 - 05/10/26,PAS 3,Artes Visuais,,,Genial Andar de Bike. Eduardo Kobra.
+V4,28/09/26 - 05/10/26,PAS 2,Artes visuais,,,Estação Capela da Santa Ceia. Aleijadinho
+V4,28/09/26 - 05/10/26,PAS 1,Artes cênicas,,,A Pena e a Lei. Ariano Suassuna.
+V4,28/09/26 - 05/10/26,PAS 3,Artes Musicais,,,Caravanas. Chico Buarque.
+V4,28/09/26 - 05/10/26,PAS 2,Artes Musicais,,,Frevo Mulher. Zé Ramalho.
+V4,28/09/26 - 05/10/26,PAS 1,Obras Textuais e Audiovisuais,,,"GPS, como funciona, JAES Company Português"
+V4,28/09/26 - 05/10/26,PAS 3,Artes Musicais,,,Girl from Rio. Anitta
+V4,28/09/26 - 05/10/26,PAS 2,Artes Musicais,,,A Queda. Gloria Groove.
+V4,28/09/26 - 05/10/26,PAS 1,Obras Textuais e Audiovisuais,,,"Terraplanismo, Pós-Verdade e as promessas não cumpridas da modernidade. Mariana Alvim."
+V4,28/09/26 - 05/10/26,PAS 3,Artes Cênicas,,,"Eles não usam Black-Tie. Guarnieri, Giafranchesco"
+V4,28/09/26 - 05/10/26,PAS 2,Artes Cênicas,,,O Burguês Fidalgo. Jean-Baptiste Poquelin
+V4,28/09/26 - 05/10/26,PAS 1,Obras Textuais e Audiovisuais,,,"Discurso no Concílio de Clermont, Papa Urbano II"
+V4,28/09/26 - 05/10/26,PAS 3,Artes Cênicas,,,Vestido de noiva. Nelson Rodrigues
+V4,28/09/26 - 05/10/26,PAS 2,Artes Cênicas,,,Um inimigo do povo. Henrik Ibsen
+V4,28/09/26 - 05/10/26,PAS 1,Obras Textuais e Audiovisuais,,,"As redes sociais são uma armadilha, Zygmunt Bauman&#13;"
+V4,28/09/26 - 05/10/26,PAS 3,Obras Textuais e Audiovisuais,,,UNICEF: algumas histórias nunca foram feitas para crianças. Canal ONU Brasil.
+V4,28/09/26 - 05/10/26,PAS 2,Obras textuais e audiovisuais,,,A geometria e sua relação com a estrutura dos vírus. Gabriel Cafeu Brandão.
+V4,28/09/26 - 05/10/26,PAS 1,Obras Textuais e Audiovisuais,,,"A física da corrida, Átila Lamarino"
+V4,28/09/26 - 05/10/26,PAS 3,Obras Textuais e Audiovisuais,,,"Elétricos movidos a etanol. Zaparolli, Domingos."
+V4,28/09/26 - 05/10/26,PAS 2,Obras textuais e audiovisuais,,,"Oceano turbuento. Revista Darcy, n° 22."
+V4,28/09/26 - 05/10/26,PAS 1,Redação,,Dissertação Argumentativa,
+V4,28/09/26 - 05/10/26,PAS 3,Obras Textuais e Audiovisuais,,,"Mulamba. Canal Mulamba Oficial. Roteiro e direção:Virgínia Ferrante, 2017."
+V4,28/09/26 - 05/10/26,PAS 2,Obras textuais e audiovisuais,,,Amazônia sem garimpo. Canal Ciência e Poesia.
+V4,28/09/26 - 05/10/26,PAS 3,Obras Textuais e Audiovisuais,,,"Eclipse de Sobral: O dia em que o Brasil ajudou a confirmar a teoria da relatividade de Einstein. COSTA, Camila. BBC News Brasil, 2019."
+V4,28/09/26 - 05/10/26,PAS 2,Obras textuais e audiovisuais,,,"Eu só peço a Deus. Inquérito, 2015."
+V4,28/09/26 - 05/10/26,PAS 3,Redação,,Dissertação Argumentativa,
+V4,28/09/26 - 05/10/26,PAS 2,Redação,,Dissertação Argumentativa,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Geometria Analítica,"Estudo das cônicas (Elipse, hipérbole e parábola)",
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Probabilidade,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Sequências numéricas,Progressão aritmética,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Geometria Analítica,Estudo da reta,
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Combinação,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Sequências numéricas,Progressão Geométrica,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,"Matrizes, determiantes e sistemas lineares",Matrizes e determinantes,
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Análise Combinatória e Probabilidade,Permutação e arranjo,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Geometria plana,Triângulos,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Números Complexos,Forma algébrica,
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Geometria espacial,Esferas,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Geometria plana,Circunferência,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Números Complexos,Forma trigonométrica,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Exponencial e logaritmo,Função exponencial,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Polinômios,Operações com polinômios,
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Geometria espacial,Troncos de cones,
+V5,02/11/26 - 16/11/26,PAS 1,Matemática,Exponencial e logaritmo,Função logarítmica,
+V5,02/11/26 - 16/11/26,PAS 3,Matemática,Polinômios,Raízes de um polinômio,
+V5,02/11/26 - 16/11/26,PAS 2,Matemática,Estatística,Medidas de dispersão,
+V5,02/11/26 - 16/11/26,PAS 1,Física,Cinemática,MRU e MRUV,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletrodinâmica,Geradores e receptores elétricos,
+V5,02/11/26 - 16/11/26,PAS 2,Física,Óptica geométrica,Refração e índice de refração,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletrodinâmica,"Corrente, resistência e potência",
+V5,02/11/26 - 16/11/26,PAS 2,Física,Óptica geométrica,Lentes esféricas,
+V5,02/11/26 - 16/11/26,PAS 1,Física,Gravitação,Leis de Kepler,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletrostática,Equilíbrio eletrostático,
+V5,02/11/26 - 16/11/26,PAS 2,Física,Óptica geométrica,Óptica da visão,
+V5,02/11/26 - 16/11/26,PAS 1,Física,Gravitação,Gravitação,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletrostática,Trabalho e potencial,
+V5,02/11/26 - 16/11/26,PAS 2,Física,Ondulatória,Fenômenos ondulatórios,
+V5,02/11/26 - 16/11/26,PAS 1,Física,Dinâmica,Leis de newton,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletromagnetismo,Fontes de campo magnético,
+V5,02/11/26 - 16/11/26,PAS 1,Física,Dinâmica,Trabalho e energia,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Eletromagnetismo,Indução eletromagnética,
+V5,02/11/26 - 16/11/26,PAS 2,Física,Termodinâmica,Máquinas térmicas,
+V5,02/11/26 - 16/11/26,PAS 1,Química,Química geral,Tabela periódica,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Física moderna,Dualidade onda-partícula,
+V5,02/11/26 - 16/11/26,PAS 2,Física,Termodinâmica,Leis da termodinâmica,
+V5,02/11/26 - 16/11/26,PAS 1,Química,Química geral,Leis ponderais e Estequiometria,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Física moderna,Efeito fotoelétrico,
+V5,02/11/26 - 16/11/26,PAS 2,Química,Físico-química,Concentrações e soluções,
+V5,02/11/26 - 16/11/26,PAS 1,Química,Química geral,Interações intermoleculares,
+V5,02/11/26 - 16/11/26,PAS 3,Física,Física moderna,Lei de Wien,
+V5,02/11/26 - 16/11/26,PAS 2,Química,Química inorgânica,Ácidos e bases,
+V5,02/11/26 - 16/11/26,PAS 1,Química,Química geral,Polaridade,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Química Orgânica,Reações orgânicas,
+V5,02/11/26 - 16/11/26,PAS 2,Química,Química inorgânica,Oxirredução,
+V5,02/11/26 - 16/11/26,PAS 1,Química,Química geral,Geometria molecular,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Química Orgânica,Propriedades dos compostos orgânicos,
+V5,02/11/26 - 16/11/26,PAS 2,Química,Química geral,Estudo dos gases,
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Ecologia,Ciclos biogeoquímicos,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Físico-Química,Equilíbrio químico e deslocamento,
+V5,02/11/26 - 16/11/26,PAS 2,Química,Química geral,Termoquímica,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Físico-Química,Cinética química,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Microbiologia,Vírus e Viroses,
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Ecologia,Biomas brasileiros,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Físico-Química,Eletroquímica,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Microbiologia,Bactérias e bacterioses,
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Ecologia,Desequilíbrios ambientais,
+V5,02/11/26 - 16/11/26,PAS 3,Química,Físico-Química,Radioatividade,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Botânica,"Briófitas, pteridófitas e gimnospermas",
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Citologia,Citologia e transportes,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Corpo humano,Sistema neuroendócrino,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Botânica,Angiospermas,
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Bioquímica,Metabolismo energético,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Corpo humano,Sistema Cardiorrespiratório,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Botânica,Fisiologia - hormônios vegetais e tropismos,
+V5,02/11/26 - 16/11/26,PAS 1,Biologia,Evolução,Origem da vida,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Genética,Mutações gênicas e cromossômicas,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Zoologia,Cordados - peixes e anfíbios,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Genética,Genética de populações,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Zoologia,Cordados - répteis e aves,
+V5,02/11/26 - 16/11/26,PAS 1,Gramática,Morfologia e sintaxe,Período simples,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Genética,Biotecnologia,
+V5,02/11/26 - 16/11/26,PAS 2,Biologia,Zoologia,Cordados - mamíferos,
+V5,02/11/26 - 16/11/26,PAS 1,Gramática,Morfologia e sintaxe,Período composto,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Citologia,Citologia e Transportes,
+V5,02/11/26 - 16/11/26,PAS 2,Gramática,Morfologia e sintaxe,Tempos e modos verbais,
+V5,02/11/26 - 16/11/26,PAS 1,Gramática,Ferramentas gramaticais,Variação linguística,
+V5,02/11/26 - 16/11/26,PAS 3,Biologia,Citologia,Divisão e ciclo celular,
+V5,02/11/26 - 16/11/26,PAS 2,Gramática,Ferramentas gramaticais,Funções da linguagem,
+V5,02/11/26 - 16/11/26,PAS 1,Literatura,,,"Mudam-se os tempos, mudam-se as vontades, Luís de Camões"
+V5,02/11/26 - 16/11/26,PAS 3,Gramática,Morfologia e sintaxe,Período simples,
+V5,02/11/26 - 16/11/26,PAS 2,Gramática,Ferramentas gramaticais,Uso da crase,
+V5,02/11/26 - 16/11/26,PAS 1,Literatura,,,"Bendito seja o dia, o mês, o ano, Francesco Petrarca&#13;"
+V5,02/11/26 - 16/11/26,PAS 3,Gramática,Morfologia e sintaxe,Período composto,
+V5,02/11/26 - 16/11/26,PAS 2,Gramática,Ferramentas gramaticais,Figuras de linguagem,
+V5,02/11/26 - 16/11/26,PAS 1,Literatura,,,Carta a el-Rei Dom Manoel sobre o achamento do Brasil Pero Vaz de Caminha (trecho)
+V5,02/11/26 - 16/11/26,PAS 3,Gramática,Ferramentas gramaticais,Concordância verbal e nominal,
+V5,02/11/26 - 16/11/26,PAS 2,Literatura,,,A escrava. Maria Firmina dos Reis.
+V5,02/11/26 - 16/11/26,PAS 1,Literatura,,,"O poeta na sua última hora de vida, Gregório de Matos"
+V5,02/11/26 - 16/11/26,PAS 3,Gramática,Ferramentas gramaticais,Colocação pronominal,
+V5,02/11/26 - 16/11/26,PAS 1,História,História Geral,Alta Idade Média,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,Rodofernália. Nicolas Behr.
+V5,02/11/26 - 16/11/26,PAS 2,Literatura,,,Remorso Póstumo. Charles Baudelaire.
+V5,02/11/26 - 16/11/26,PAS 1,História,História Geral,Baixa Idade Média,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,Não vou mais lavar os pratos. Cristiane Sobral.
+V5,02/11/26 - 16/11/26,PAS 2,Literatura,,,Canto do Piaga. Gonçalves Dias.
+V5,02/11/26 - 16/11/26,PAS 1,História,História Geral,Pré-história,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,Quintal. Meimei Bastos
+V5,02/11/26 - 16/11/26,PAS 2,Literatura,,,A quadrilha de Jacob Patacho. Inglês de Souza.
+V5,02/11/26 - 16/11/26,PAS 1,História,História Geral,Grécia Antiga,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,"O Quinze, Rachel de Queiroz."
+V5,02/11/26 - 16/11/26,PAS 2,História,História Geral,Revolução Industrial,
+V5,02/11/26 - 16/11/26,PAS 1,História,História do Brasil,Início da colonização,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,Tecendo a manhã. João Cabral de Melo Neto.
+V5,02/11/26 - 16/11/26,PAS 2,História,História Geral,Revolução Francesa e Era Napoleônica,
+V5,02/11/26 - 16/11/26,PAS 1,História,História do Brasil,O ciclo do açúcar,
+V5,02/11/26 - 16/11/26,PAS 3,Literatura,,,"Desenredo, Guimarães Rosa"
+V5,02/11/26 - 16/11/26,PAS 2,História,História do Brasil,Segundo Reinado,
+V5,02/11/26 - 16/11/26,PAS 1,Geografia,Geografia Física,"Geologia, relevo e solos",
+V5,02/11/26 - 16/11/26,PAS 3,História,História do Brasil,Ditadura Militar,
+V5,02/11/26 - 16/11/26,PAS 2,História,História do Brasil,Período Regencial e Revoltas Regenciais,
+V5,02/11/26 - 16/11/26,PAS 1,Geografia,Geografia Humana,Agricultura e agropecuária,
+V5,02/11/26 - 16/11/26,PAS 3,História,História Geral,Segunda Guerra Mundial,
+V5,02/11/26 - 16/11/26,PAS 2,Geografia,Geografia Física,Domínios morfoclimáticos brasileiros,
+V5,02/11/26 - 16/11/26,PAS 1,Geografia,Geografia Humana,Cartografia e escalas cartográficas,
+V5,02/11/26 - 16/11/26,PAS 3,Geografia,Geografia Humana,Geopolítica da América Latina,
+V5,02/11/26 - 16/11/26,PAS 2,Geografia,Geografia Física,Climatologia,
+V5,02/11/26 - 16/11/26,PAS 1,Geografia,Geografia Humana,Questão ambiental e Saneamento básico,
+V5,02/11/26 - 16/11/26,PAS 3,Geografia,Geografia Humana,Geopolítica da Europa e Ásia,
+V5,02/11/26 - 16/11/26,PAS 2,Geografia,Geografia Humana,Fontes de energia,
+V5,02/11/26 - 16/11/26,PAS 1,Filo/socio,,,Incisos I a XII do Artigo 5º da Constituição da República Federativa do Brasil&#13;
+V5,02/11/26 - 16/11/26,PAS 3,Geografia,Geografia Humana,Oriente Médio,
+V5,02/11/26 - 16/11/26,PAS 2,Geografia,Geografia Humana,Industrialização,
+V5,02/11/26 - 16/11/26,PAS 1,Filo/socio,,,"Apologia de Sócrates, Platão"
+V5,02/11/26 - 16/11/26,PAS 3,Geografia,Geografia Humana,Integração entre países e Blocos econômicos,
+V5,02/11/26 - 16/11/26,PAS 2,Filo/socio,,,Resposta à pergunta: O que é o esclarecimento? Immanuel Kant
+V5,02/11/26 - 16/11/26,PAS 1,Artes Visuais,,,"Ourives trabalhando, Tumba 181"
+V5,02/11/26 - 16/11/26,PAS 3,Filo/socio,,,Necropolítica. Achille Mbembe
+V5,02/11/26 - 16/11/26,PAS 2,Filo/socio,,,A Indústria Cultural. Adorno e Horkheimer
+V5,02/11/26 - 16/11/26,PAS 1,Artes Visuais,,,"Mosaico de Teodora, Basílica de San Vitale"
+V5,02/11/26 - 16/11/26,PAS 3,Filo/socio,,,"Epistemicídio. Carneiro, A. S."
+V5,02/11/26 - 16/11/26,PAS 2,Artes Visuais,,,Suzana e os Anciãos. Artemisia Gentileschi.
+V5,02/11/26 - 16/11/26,PAS 1,Artes Visuais,,,Igreja de São Jorge
+V5,02/11/26 - 16/11/26,PAS 3,Filo/socio,,,Sociedade do Cansaço. Byung Chul-Han
+V5,02/11/26 - 16/11/26,PAS 2,Artes Visuais,,,A Balsa da Medusa. Théodore Géricault.
+V5,02/11/26 - 16/11/26,PAS 1,Artes Musicais,,,"Sinfonia das Florestas, Ricardo Tacuchian"
+V5,02/11/26 - 16/11/26,PAS 3,Artes Visuais,,,Morte. Kathe Kollwitz.
+V5,02/11/26 - 16/11/26,PAS 2,Artes Musicais,,,Concerto n° 1 em Dó maior para Violonecelo. Franz Haydn
+V5,02/11/26 - 16/11/26,PAS 1,Artes Musicais,,,"Ondas do mar de Vigo, Martin Codax"
+V5,02/11/26 - 16/11/26,PAS 3,Artes Visuais,,,Complexo arquitetônico do Palácio Capanema
+V5,02/11/26 - 16/11/26,PAS 2,Artes Musicais,,,"Matança, Xangai, Geraldo Azevedo"
+V5,02/11/26 - 16/11/26,PAS 1,Artes Musicais,,,"Tiro ao Álvaro (versão dos Demônios da Garoa), Adoniran Barbosa"
+V5,02/11/26 - 16/11/26,PAS 3,Artes Visuais,,,Ciclos Econômicos. Cândido Portinari
+V5,02/11/26 - 16/11/26,PAS 2,Artes Cênicas,,,O Burguês Fidalgo. Jean-Baptiste Poquelin
+V5,02/11/26 - 16/11/26,PAS 1,Artes Cênicas,,,"Medeia, Eurípides"
+V5,02/11/26 - 16/11/26,PAS 3,Artes Musicais,,,"Sagração da Primavera. Stravinsky, versão Pina Bausch"
+V5,02/11/26 - 16/11/26,PAS 2,Artes Cênicas,,,Um inimigo do povo. Henrik Ibsen
+V5,02/11/26 - 16/11/26,PAS 1,Artes Cênicas,,,A Pena e a Lei. Ariano Suassuna.
+V5,02/11/26 - 16/11/26,PAS 3,Artes Musicais,,,Ilumina o Mundo. Detonautas
+V5,02/11/26 - 16/11/26,PAS 2,Obras textuais e audiovisuais,,,Como colonizadores infectaram milhares de índios no Brasil. BBC.
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,"Terraplanismo, Pós-Verdade e as promessas não cumpridas da modernidade. Mariana Alvim."
+V5,02/11/26 - 16/11/26,PAS 3,Artes Cênicas,,,Vestido de noiva. Nelson Rodrigues
+V5,02/11/26 - 16/11/26,PAS 2,Obras textuais e audiovisuais,,,Biossegurança no trabalho em frigoríficos. Gabriela Chaves Marra et al.
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,Falas da Terra. Globo.
+V5,02/11/26 - 16/11/26,PAS 3,Artes Cênicas,,,"Eles não usam Black-Tie. Guarnieri, Giafranchesco"
+V5,02/11/26 - 16/11/26,PAS 2,Obras textuais e audiovisuais,,,"Histórias da fome no Brasil. ONU Brasil, 2019."
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,O Cerrado está morrendo. Revista Darcy nº 21.&#13;
+V5,02/11/26 - 16/11/26,PAS 3,Obras Textuais e Audiovisuais,,,"Como funciona o algoritmo matemático do Google. Daniel Nunes, 2022."
+V5,02/11/26 - 16/11/26,PAS 2,Obras textuais e audiovisuais,,,A Terra é redonda. Marco Moriconi.
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,"Garimpo de ouro na Amazônia: a origem da crise sanitária Yanomami, Paulo Cesar Basta&#13;"
+V5,02/11/26 - 16/11/26,PAS 3,Obras Textuais e Audiovisuais,,,"Barra 68: sem perder a ternura. Carvalho, Vladimir"
+V5,02/11/26 - 16/11/26,PAS 2,Redação,,Dissertação Argumentativa,
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,"Ideias para adiar o fim do mundo, Ailton Krenak&#13;"
+V5,02/11/26 - 16/11/26,PAS 3,Obras Textuais e Audiovisuais,,,A importância da biotecnologia para o desenvolvimento da Amazônia. Milton Steagall.
+V5,02/11/26 - 16/11/26,PAS 1,Obras Textuais e Audiovisuais,,,"América Latina, Fábio Brazz"
+V5,02/11/26 - 16/11/26,PAS 3,Obras Textuais e Audiovisuais,,,O Despertar dos robôs. Leonardo Echeverria. Revista Darcy.
+V5,02/11/26 - 16/11/26,PAS 1,Redação,,Dissertação Argumentativa,
+V5,02/11/26 - 16/11/26,PAS 3,Redação,,Dissertação Argumentativa,

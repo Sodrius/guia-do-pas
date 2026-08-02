@@ -1,0 +1,2193 @@
+{
+  "grupo": "SSA2-2026",
+  "regra_split": "ano inteiro; nenhuma questão deste grupo aparece em outro split",
+  "hashes_fontes": {
+    "SSA2_2026_Prova_Dia1.pdf": "67c80beb9a2ab378764f1debfd8a5f60a2c3228cbca2ac903333f05b683990b0",
+    "SSA2_2026_Prova_Dia2.pdf": "73499bbf068e08538d410921cbe3404bd353153eee79400bb787b1b7a85437f8"
+  },
+  "status": "extração automática; conferir itens visuais e paginação",
+  "itens": [
+    {
+      "item_id": "SSA2-2026-D1-Q01",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o título do Texto 1 e observe a fotografia que o segue. Considerando que se trata de um texto do",
+      "comando": "campo jornalístico, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a fotografia cumpre o seu papel específico, que é o de traduzir, em imagem e com exatidão, o título da reportagem."
+        },
+        {
+          "letra": "B",
+          "texto": "a manchete e a imagem se juntam em prol de um único objetivo: obter a adesão do leitor a favor de uma manifestação popular."
+        },
+        {
+          "letra": "C",
+          "texto": "o título denuncia a prevalência da injustiça e da desigualdade racial; já a fotografia mostra que a população negra resiste."
+        },
+        {
+          "letra": "D",
+          "texto": "o texto e a imagem empregam a mesma linguagem para denunciar o problema da desigualdade social na população negra."
+        },
+        {
+          "letra": "E",
+          "texto": "o principal objetivo do título e da imagem é enaltecer heróis e heroínas da resistência negra, a fim de construir uma nova história."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q02",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Ao abordar o tema, a autora do Texto 1 faz uso de alguns recursos linguísticos que promovem certos",
+      "comando": "efeitos de sentido. Acerca desses recursos, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O emprego da primeira pessoa, como em “Hoje, 20 de novembro, dia em que escrevo este breve artigo”, resulta em certo distanciamento entre a locutora e seus leitores."
+        },
+        {
+          "letra": "B",
+          "texto": "O processo de repetição em “a intenção é denunciar que a desigualdade e a miséria têm cor, que a violência tem cor e que a exclusão social também tem cor” compromete a estrutura e o ritmo desse trecho."
+        },
+        {
+          "letra": "C",
+          "texto": "A sequência dos adjetivos em “Grupos invisibilizados, ignorados, sub-representados ou negligenciados na sociedade” imprime grande força neste trecho e, discursivamente, torna tais grupos “visíveis”."
+        },
+        {
+          "letra": "D",
+          "texto": "Em “um fenômeno insidioso e prejudicial persiste, muitas vezes ignorado ou negligenciado”, cada termo dos pares “insidioso e prejudicial” e “ignorado ou negligenciado” partilha entre si sentidos frontalmente opostos."
+        },
+        {
+          "letra": "E",
+          "texto": "Processos de reiteração como em “A cor negra. A cor preta.” têm repercussão no nível estilístico, mas não contribuem, efetivamente, com os efeitos de sentido do texto."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q03",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O primeiro parágrafo do Texto 1 é todo elaborado a partir de informações que a autora indica não",
+      "comando": "pretender explicar. Contudo, de suas palavras, qual informação podemos inferir?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ela é contra o racismo, mas desconhece as causas desse fenômeno no Brasil."
+        },
+        {
+          "letra": "B",
+          "texto": "Ela reconhece a exclusão das pessoas negras, mas essa não é a sua luta."
+        },
+        {
+          "letra": "C",
+          "texto": "Por ser uma mulher negra, ela se sente profundamente afetada pelo racismo."
+        },
+        {
+          "letra": "D",
+          "texto": "No Brasil, a violência assume formas distintas, conforme a cor da pele."
+        },
+        {
+          "letra": "E",
+          "texto": "Pessoas brancas e negras estão igualmente expostas à violência cotidiana. Texto 2 Mesquinho e humilde livro é este que vos apresento, leitor. Sei que passará entre o indiferentismo glacial de uns e o riso mofador de outros. E ainda assim o dou a lume. Não é a vaidade de adquirir nome que me cega, nem o amor-próprio de autor. Sei que pouco vale este romance, porque escrito por uma mulher, e mulher brasileira, de educação acanhada e sem o trato e a conversação dos homens ilustrados [...]. Então por que o publicas? perguntará o leitor. SSA UPE – 2ª FASE 1º DIA 4 Como uma tentativa, e mais ainda, por este amor materno, que não tem limites, que tudo desculpa – os defeitos, os achaques, as deformidades do filho – e gosta de enfeitá-lo e aparecer com ele em toda a parte, mostrá-lo a todos os conhecidos e vê-lo mimado e acariciado. O nosso romance, gerou-o a imaginação, e não o soube colorir, nem aformosentar. Pobre avezinha silvestre, anda terra a terra, e nem olha para as planuras onde gira a águia. [...] Deixai, pois, que a minha ÚRSULA, tímida e acanhada, sem dotes da natureza, nem enfeites e louçanias da arte, caminhe entre vós. Não a desprezeis, antes amparai-a nos seus incertos e titubeantes passos para assim dar alento à autora de seus dias, que talvez que com essa proteção cultive mais o seu engenho, e venha a produzir coisa melhor, ou quando menos, sirva esse bom acolhimento de incentivo para outras, que com imaginação mais brilhante, com educação mais acurada, com instrução mais vasta e liberal, tenham mais timidez do que nós. REIS, Maria Firmina dos. Úrsula. São Paulo: Penguin Classics Companhia das Letras, 2018. p. 47-48. (Texto introdutório ao romance)"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q04",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No Texto 2, a escritora maranhense Maria Firmina dos Reis apresenta ao público leitor o seu primeiro romance, Úrsula, lançado em 1859, um grande feito para uma mulher negra, em pleno",
+      "comando": "séc. XIX. Assinale a alternativa em que as palavras da escritora explicitam uma realidade social de então.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mesquinho e humilde livro é este que vos apresento, leitor."
+        },
+        {
+          "letra": "B",
+          "texto": "Sei que passará entre o indiferentismo glacial de uns e o riso mofador de outros."
+        },
+        {
+          "letra": "C",
+          "texto": "Não é a vaidade de adquirir nome que me cega, nem o amor-próprio de autor."
+        },
+        {
+          "letra": "D",
+          "texto": "Sei que pouco vale este romance, porque escrito por uma mulher."
+        },
+        {
+          "letra": "E",
+          "texto": "O nosso romance, gerou-o a imaginação, e não o soube colorir."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q05",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os Textos 1 e 2 incluem falas de mulheres que viveram no Brasil em épocas separadas por mais de cento e cinquenta anos. Analisando as falas das escritoras Carolina de Jesus (no Texto 1) e Maria Firmina (Texto 2), podem ser percebidas diferenças de posicionamento ou visões de mundo entre elas. A",
+      "comando": "respeito dessas diferenças, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Maria Firmina submete-se sem luta aos impedimentos impostos às suas pretensões de grande escritora."
+        },
+        {
+          "letra": "B",
+          "texto": "Carolina de Jesus apresenta firmeza e altivez no seu “recado” a uma sociedade em que já não cabe a submissão."
+        },
+        {
+          "letra": "C",
+          "texto": "A postura forte de Carolina de Jesus tem causa na certeza de que a sua luta contra o racismo estrutural já foi vencida."
+        },
+        {
+          "letra": "D",
+          "texto": "Conforme a visão de mundo de Maria Firmina, a mulher escritora não deve disputar o mercado com o homem escritor."
+        },
+        {
+          "letra": "E",
+          "texto": "O discurso incisivo de Carolina de Jesus é parte da receita de sucesso de seus livros, e ela explora isso."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q06",
+      "fase": "SSA2",
+      "disciplina": "Educação Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a notícia a seguir. O jovem, de 23 anos, quebrou as duas pernas e deslocou o pé direito enquanto fazia agachamento com 140 quilos em um equipamento chamado Smith. O acidente aconteceu em Campo Largo, na Região Metropolitana de Curitiba (RMC), e foi filmado. [...] O Smith, que foi utilizado por Luis, tem uma barra guiada por trilhos e permite exercícios verticais. O equipamento é comum em treinos de força e garante estabilidade durante agachamentos, por exemplo. [...] \"Eu estava com 70 kg de cada lado, tentando controlar a descida e abaixando o máximo que conseguia. Na última repetição, senti que não iria conseguir mais e tentei travar a barra, mas ela não travou. Não sei qual o motivo de não ter conseguido, talvez pelo cansaço\", relatou o jovem. Acesso em: 17 jul. 2025. Adaptado. SSA UPE – 2ª FASE 1º DIA 5 O conteúdo do texto chama atenção para importância do respeito aos limites do seu corpo durante a prática de exercícios, bem como traz novamente à cena a contribuição de entendimento de conceitos",
+      "comando": "envolvidos no treinamento de força. Com relação ao assunto, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Para que se tenha ganho de massa magra, o único elemento(variável) do treino que trará resposta efetiva é a carga. Por isso, sempre é necessário aumentar o peso."
+        },
+        {
+          "letra": "B",
+          "texto": "O conceito de qualidade de vida envolve aspectos da vida biológica, psíquica, social. Logo, não deve ser dada importância ao treino de força, pois ele não tem nenhuma influência no bem-estar psíquico."
+        },
+        {
+          "letra": "C",
+          "texto": "Pode-se afirmar que a busca por um corpo forte, com padrões que estabelecem o que é belo, não influencia na escolha dos exercícios físicos realizados pelos jovens na sociedade atual."
+        },
+        {
+          "letra": "D",
+          "texto": "Tem sido cada vez mais marcante a publicação de vídeos de realização de exercícios físicos que são reproduzidos por outras pessoas. Isso pode ser nocivo só porque desvaloriza o profissional da Educação Física."
+        },
+        {
+          "letra": "E",
+          "texto": "A prática do treinamento de força, entre outros tipos, deve ter em seu planejamento respeitado o princípio da individualidade biológica, considerar a quantidade de repetições, o número de séries e não apenas a carga. Texto 3 Voltei-me para ela; Capitu tinha os olhos no chão. Ergueu-os logo, devagar, e ficamos a olhar um para o outro... Confissão de crianças, tu valias bem duas ou três páginas, mas quero ser poupado. Em verdade, não falamos nada; o muro falou por nós. Não nos movemos, as mãos é que se estenderam pouco a pouco, todas quatro, pegando-se, apertando-se, fundindo-se. Não marquei a hora exata daquele gesto. Devia tê-la marcado; sinto a falta de uma nota escrita naquela mesma noite, e que eu poria aqui com os erros de ortografia que trouxesse, mas não traria nenhum, tal era a diferença entre o estudante e o adolescente. Conhecia as regras do escrever, sem suspeitar as do amar; tinha orgias de latim e era virgem de mulheres. Não soltamos as mãos, nem elas se deixaram cair de cansadas ou de esquecidas. Os olhos fitavam-se e desfitavam-se, e depois de vagarem ao perto, tornavam a meter-se uns pelos outros... MACHADO DE ASSIS, Joaquim Maria. Dom Casmurro. Capítulo XIV (fragmento)."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/pr/parana/noticia/2025/07/10/jovem-quebra-pernas-desloca-pe-durante-agachamento-grande-curitiba.ghtml."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q07",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Nesse trecho de Dom Casmurro, destaca-se, na narrativa de Machado de Assis,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a voz do futuro escritor que relata, em primeira pessoa, as memórias de suas experiências amorosas na adolescência, quando estudante."
+        },
+        {
+          "letra": "B",
+          "texto": "o foco centrado no ambiente da cena, em que se sobressai a personificação de elementos como o muro e as mãos dos personagens."
+        },
+        {
+          "letra": "C",
+          "texto": "um tempo narrativo apressado, como exige a tensão da cena com personagens temerosos de serem flagrados pelos adultos."
+        },
+        {
+          "letra": "D",
+          "texto": "o diálogo entre os personagens, marcado pelo modelo do discurso indireto livre que põe em relevo tão somente uma “fala pensada”."
+        },
+        {
+          "letra": "E",
+          "texto": "a intercalação de reflexões sobre a atmosfera que envolve os jovens e sobre o registro escrito dessas memórias."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q08",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No Texto 3, o narrador se gaba de dominar “as regras do escrever” evidenciando, com isso, um dos",
+      "comando": "traços marcantes do estilo da prosa literária de Machado de Assis, isto é, a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ironia, quando se diz uma coisa para dizer outra."
+        },
+        {
+          "letra": "B",
+          "texto": "crítica social, na qual certos valores são censurados."
+        },
+        {
+          "letra": "C",
+          "texto": "metalinguagem, em que o tema é o exercício da linguagem."
+        },
+        {
+          "letra": "D",
+          "texto": "intertextualidade, em que se cita ou comenta outro texto."
+        },
+        {
+          "letra": "E",
+          "texto": "abordagem psicológica, ou seja, o foco está nas emoções. SSA UPE – 2ª FASE 1º DIA 6"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q09",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O trecho “tinha orgias de latim e era virgem de mulheres” está reescrito sem alteração nos sentidos",
+      "comando": "originais em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“tinha orgias de latim, pois era virgem de mulheres”."
+        },
+        {
+          "letra": "B",
+          "texto": "“tinha tantas orgias de latim que era virgem de mulheres”."
+        },
+        {
+          "letra": "C",
+          "texto": "“como tinha orgias de latim, era virgem de mulheres”."
+        },
+        {
+          "letra": "D",
+          "texto": "“tinha orgias de latim, logo era virgem de mulheres”."
+        },
+        {
+          "letra": "E",
+          "texto": "“tinha orgias de latim, mas era virgem de mulheres”."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q10",
+      "fase": "SSA2",
+      "disciplina": "Educação Física",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe as imagens a seguir. Imagem 1 Imagem 2 As imagens 1 e 2 trazem práticas de esportes individuais ao longo do percurso histórico do ser humano. Assinale a alternativa que apresenta CORRETAMENTE informações com relação a esse processo",
+      "comando": "histórico.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O atletismo, esporte que surgiu no final do século XX, apresenta uma variedade de provas, tais como: corrida, corrida com barreiras, salto com vara, arremessos de peso."
+        },
+        {
+          "letra": "B",
+          "texto": "Os esportes individuais foram elaborados a partir de demandas de clubes esportivos para criação de novas possibilidades de competição e são vinculados à sociedade contemporânea."
+        },
+        {
+          "letra": "C",
+          "texto": "Nos jogos da Antiguidade, a corrida já estava presente. Identifica-se uma vinculação entre a prática do atletismo e os movimentos naturais do homem. Dessa forma, abordar o atletismo é contar um pouco da história do homem."
+        },
+        {
+          "letra": "D",
+          "texto": "Desde sua origem, o atletismo, como um dos esportes individuais, tem a participação feminina em todas as modalidades, demarcando as possibilidades de exercitação do corpo feminino."
+        },
+        {
+          "letra": "E",
+          "texto": "A corrida de revezamento traz em sua história o uso de um implemento bastão, simultaneamente por todos os atletas da mesma equipe. Caso o bastão caia, todos param a corrida até o mesmo voltar às mãos do corredor. Acesso em: 17 jul. 2025. fisica/atletismo.htm. Acesso em: 17 jul. 2025. SSA UPE – 2ª FASE 1º DIA 7 Texto 4 Ser jovem hoje em dia é ou não melhor que antigamente? Marly Camargo É sempre curioso observar a evolução dos tempos, especialmente quando se pensa nas mudanças de comportamento que acompanham o passar dos anos. Há quem diga que antigamente é que era bom, que os jovens de hoje não têm a mesma essência dos de outrora. Na minha juventude, por exemplo, o senso de aventura parecia nunca se esgotar! A rua era nosso palco e cada esquina, uma nova descoberta. As conversas aconteciam ao vivo, sem o filtro de uma tela luminosa a interpor-se entre os interlocutores. [...] Atualmente, vejo que os jovens parecem ter mais familiaridade com os memes do que com as metáforas, e é mais fácil encontrá-los discutindo sobre séries de TV do que sobre Machado de Assis, mesmo que este ainda caia no vestibular. Por outro lado, é inegável que a juventude atual tem certo charme, bastante peculiar. Antes, bastava ter letra bonita e um caderno de autógrafos para ser considerado popular, ao passo que hoje em dia, o sucesso é avaliado pela quantidade de seguidores e likes que se tem no Instagram. Não que a tecnologia não seja importante, mas, quando não tínhamos smartphones que nos guiassem pelo labirinto da cidade ou nos conectassem instantaneamente com o mundo todo, as amizades eram reais — sem avatares e likes virtuais. Jovens de hoje, com seus fones de ouvido permanentemente encaixados, mergulhados em um oceano de playlists infinitas, têm olhos fixos nas telas. Mas, será que essa comunicação instantânea é verdadeira? Seja como for, a Língua Portuguesa continua sendo a ponte entre as gerações, embora, às vezes, pareça que jovens e mais velhos falem dialetos diferentes. O importante é que todos se entendam, nessa jornada de peripécias linguísticas. Acesso em: 23 maio 2025. Adaptado. Texto 5 Tópicos como o amor, loucura e sátira política e personagens inesquecíveis povoam as páginas deste livro, coletânea que evidencia diferentes facetas literárias de Machado de Assis: romancista, poeta, cronista e crítico. O leitor encontra desde poemas, contos e trechos de romances consagrados, como Memórias Póstumas de Brás Cubas, até crônicas, críticas e o discurso da sessão inaugural da Academia Brasileira de Letras. Inclui também textos sobre Machado de Assis, de autoria de Euclides da Cunha e Mário de Alencar, entre outros. SSA UPE – 2ª FASE 1º DIA 8"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://escolaeducacao.com.br/historia-do-atletismo/.",
+        "https://brasilescola.uol.com.br/educacao-",
+        "https://www.omunicipio.jor.br/wordpress/2024/03/25/ser-jovem-hoje-em-dia-e-ou-nao-melhor-que-antigamente/.",
+        "https://eduerj.com/produto/machado-para-jovens-leitores/. Acesso em: 23 maio 2025. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q11",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Releia: “Atualmente, vejo que os jovens parecem ter mais familiaridade com os memes do que com as metáforas, e é mais fácil encontrá-los discutindo sobre séries de TV do que sobre Machado de Assis,",
+      "comando": "mesmo que este ainda caia no vestibular”. Nesse trecho, o discurso da autora",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compara memes e metáforas, de modo a valorizar os primeiros."
+        },
+        {
+          "letra": "B",
+          "texto": "menciona séries de TV e Machado de Assis, depreciando as séries."
+        },
+        {
+          "letra": "C",
+          "texto": "aplaude jovens que leem Machado de Assis com vistas ao vestibular."
+        },
+        {
+          "letra": "D",
+          "texto": "hipervaloriza os jovens que lidam com novidades como os memes."
+        },
+        {
+          "letra": "E",
+          "texto": "mostra entusiasmo com os jovens que apreciam Machado de Assis."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q12",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 5 apresenta ao leitor uma obra de Machado de Assis voltada ao público jovem. Ao",
+      "comando": "estabelecer as estratégias que devem atrair o leitor, o publicitário priorizou",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "informações comerciais: preço, aquisição, fidelização."
+        },
+        {
+          "letra": "B",
+          "texto": "curiosidade: o discurso da sessão inaugural da ABL."
+        },
+        {
+          "letra": "C",
+          "texto": "o prestígio de Machado: texto de Euclides da Cunha."
+        },
+        {
+          "letra": "D",
+          "texto": "informações editoriais: ISBN, nº de páginas, formatos."
+        },
+        {
+          "letra": "E",
+          "texto": "capa, título e temas: amor, loucura e sátira política. Imagem para a questão a seguir."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://telesintese.com.br/marco-legal-para-jogos-eletronicos-avanca-ao-plenario/. Acesso em: 15 jul. 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q13",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A presença dos jogos eletrônicos na sociedade contemporânea vem se tornando cada vez mais forte. As novas gerações, praticamente, sofrem um processo de alfabetização digital mesmo antes de ingressar nas escolas. Esses jogos estão sendo produzidos de forma cada vez mais atrativa para os diversos públicos. Diante da constatação dessa realidade, analise as afirmativas que seguem e assinale a",
+      "comando": "alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Just Dance é um jogo eletrônico estático que envolve uma série de movimentos rítmicos no qual o jogador só indica movimentos a serem realizados por seu avatar."
+        },
+        {
+          "letra": "B",
+          "texto": "Na caça ao pokémon, os jogadores, simultaneamente, usam o mundo real, pois saem às ruas para caçar, e virtual, porque encontram e capturam na virtualidade os pokémons."
+        },
+        {
+          "letra": "C",
+          "texto": "Nos jogos eletrônicos, o mundo virtual não interage com o real, por isso os movimentos corporais do avatar são necessariamente realizados também pelo jogador."
+        },
+        {
+          "letra": "D",
+          "texto": "Os smartphones têm se configurado como uma majoritária opção para realização dos jogos eletrônicos, uma vez que é permitido seu uso indiscriminado no estado de Pernambuco."
+        },
+        {
+          "letra": "E",
+          "texto": "Os jogos eletrônicos realizados com o uso de consoles domésticos têm sua prática ampliada, quando comparada com os jogos presentes em smartphones, por exemplo, em virtude do custo para sua obtenção. SSA UPE – 2ª FASE 1º DIA 9 Texto 6 “Vou contar-te o meu cativeiro. “Meteram-me a mim e a mais trezentos companheiros de infortúnio e de cativeiro no estreito e infecto porão de um navio. Trinta dias de cruéis tormentos, e de falta absoluta de tudo quanto é mais necessário à vida passamos nessa sepultura até que abordamos às praias brasileiras. Para caber a mercadoria humana no porão, fomos amarrados em pé, e para que não houvesse receio de revolta, acorrentados como os animais ferozes das nossas matas, que se levam para recreio dos potentados da Europa. [...] “Pouco depois casou-se a senhora Luiza B., e ainda a mesma sorte: seu marido era um homem mau, e eu suportava em silêncio o peso do seu rigor. “E ela chorava, porque doía-lhe na alma a dureza do seu esposo para com os míseros escravos, mas ela os via expirar debaixo dos açoutes os mais cruéis [...]. REIS, Maria Firmina dos. Úrsula. São Paulo: Penguin Classics Companhia das Letras, 2018. p. 121-122. (Excerto) Texto 7 O navio negreiro 'Stamos em pleno mar Era um sonho dantesco... O tombadilho, Que das luzernas avermelha o brilho, Em sangue a se banhar. Tinir de ferros... estalar do açoite... Legiões de homens negros como a noite, Horrendos a dançar... Negras mulheres, suspendendo às tetas Magras crianças, cujas bocas pretas Rega o sangue das mães: Outras, moças... mas nuas, espantadas, No turbilhão de espectros arrastadas, Em ânsia e mágoa vãs. [...] Quem são estes desgraçados Que não encontram em vós Mais que o rir calmo da turba Que excita a fúria do algoz? [...] São mulheres desgraçadas Como Agar* o foi também, Que sedentas, alquebradas, De longe... bem longe vêm... Trazendo com tíbios passos Filhos e algemas nos braços, N'alma – lágrimas e fel. Como Agar sofrendo tanto Que nem o leite do pranto Têm que dar para Ismael**... CASTRO ALVES, Antonio de. O navio negreiro. Luís Eduardo Magalhães-BA: EX!, 2016. Excerto. * Agar – Personagem bíblica, serva egípcia de Sara, esposa de Abraão, segundo os cap. 16 e 21 do Gênesis. * * Ismael – Filho de Agar e Abraão, segundo o livro do Gênesis. SSA UPE – 2ª FASE 1º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q14",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Relacionando a prosa romântica de Maria Firmina dos Reis (1859) aos versos da poesia condoreira de Castro Alves (1869), podemos apontar um traço em comum: a literatura como voz que se levantou a favor dos escravizados. Acerca das especificidades temáticas e estilísticas do romance de Maria Firmina",
+      "comando": "e do poema de Castro Alves, assinale a afirmativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ao colocar a narradora escravizada (a preta Suzana) amparando a mulher do senhor cruel que brutalizava os escravizados, Maria Firmina pretendeu realçar o papel da mulher branca para cativar o público feminino burguês."
+        },
+        {
+          "letra": "B",
+          "texto": "A preocupação da escritora em detalhar as condições dos escravizados no navio negreiro é notadamente inspirada no estilo grandiloquente do poema de Castro Alves."
+        },
+        {
+          "letra": "C",
+          "texto": "Maria Firmina e Castro Alves viveram no mesmo contexto histórico e, por assim dizer, “beberam da mesma fonte”; entretanto, suas diferentes histórias de vida determinaram suas distintas produções literárias."
+        },
+        {
+          "letra": "D",
+          "texto": "Em O navio negreiro, nota-se que o estilo panfletário de Castro Alves, que atraiu o público e lhe trouxe fama, o afastou de pautas também importantes, como a questão feminina."
+        },
+        {
+          "letra": "E",
+          "texto": "Tanto na poesia de Castro Alves como no romance de Maria Firmina, se destacam o sentimentalismo mórbido, o tom melancólico e a linguagem subjetiva e rica em imagens."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q15",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Nesse trecho do poema, Castro Alves coloca sob foco mulheres sofridas e seus filhos. As escravizadas africanas são comparadas a Agar, expulsa com Ismael nos braços, após sua senhora, Sara, superar a infertilidade. Ao dialogar com o texto bíblico, num processo intertextual, o poeta obtém",
+      "comando": "como efeito mais importante",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o reconhecimento da força da mulher que é mãe."
+        },
+        {
+          "letra": "B",
+          "texto": "o enaltecimento da mulher africana escravizada."
+        },
+        {
+          "letra": "C",
+          "texto": "a identificação do público feminino com o poema."
+        },
+        {
+          "letra": "D",
+          "texto": "o aumento da força de sua denúncia junto ao povo."
+        },
+        {
+          "letra": "E",
+          "texto": "a vitória feminina sobre o sistema vigente: o patriarcado. Texto 8 Inas Abu Maamar, 36, segura o corpo de sua sobrinha, Saly, de 5 anos, em Khan Yunis, na Faixa de Gaza — Foto: Mohammed Salem/Reuters palestina-com-menina-morta-nos-bracos-ganha-world-press- photo-de-2024.ghtml. Acesso em: 27 jun. 2025. Aproximando essa foto recente (Texto 8) dos versos de Castro Alves (Texto 7), evidencia-se uma relação"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/mundo/noticia/2024/04/18/imagem-de-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q16",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "temática entre a imagem e",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a presença infantil nas guerras."
+        },
+        {
+          "letra": "B",
+          "texto": "os conflitos universais."
+        },
+        {
+          "letra": "C",
+          "texto": "a religiosidade humana."
+        },
+        {
+          "letra": "D",
+          "texto": "a condição das mulheres."
+        },
+        {
+          "letra": "E",
+          "texto": "o poder de quem faz as guerras."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q16-V2",
+      "fase": "SSA2",
+      "disciplina": "Português",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "SSA UPE – 2ª FASE 1º DIA 11 1 As questões de 18 a 23 avaliam o conhecimento de língua estrangeira (Inglês ou Espanhol) de acordo com a sua opção de idioma indicado no ato da inscrição. Questões de 18 a 23 (Opção Inglês) Text 1 (for questions 18, 19, 20 and 21) Walkability in Nairobi and Seattle Photo by Getty images. Credits: Emad aljumah When I talk about the places I’ve lived, many people ask me about cultural shocks. Even now, living in the United States. While coming from Chile to this country doesn’t bring major shocks beyond some differences in how people interact, arriving here from Kenya did bring up a few things that caught my attention and prompted some reflection. One of those things was the change in the number of people walking on the streets. Normalmente uma fase de agitação psicológica e de crescimento acelerado, a adolescência tem na prática do yoga uma ajuda de incalculável valor, não somente no que se refere à “construção” do físico, mas principalmente como fator de equilíbrio e maturidade emocional. Quando os governos tiverem descoberto o benefício do yoga à juventude, a política educacional oficializará sua prática na escola e nas atividades extraescolares. HERMÓGENES, José. Autoperfeição com hatha yoga. 65. ed. Rio de Janeiro: Bestseller, 2020. Assinale a alternativa que se refere CORRETAMENTE aos benefícios da prática do yoga em destaque",
+      "comando": "no trecho.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Acalma os ímpetos, canaliza as energias para o lado positivo do ser, desenvolve o autoconhecimento, promove equilíbrio glandular, fortalece os músculos e contribui para construção da consciência corporal."
+        },
+        {
+          "letra": "B",
+          "texto": "Essa prática corporal tem como foco a obtenção de equilíbrio do corpo físico sendo, portanto, necessária também uma alimentação balanceada e a alternância entre um dia de prática e dois de repouso."
+        },
+        {
+          "letra": "C",
+          "texto": "Considerando-se as diferenças biológicas entre o corpo do homem e da mulher, as posturas invertidas, que são excelentes para produzirem descompressão da coluna, são indicadas apenas para os homens."
+        },
+        {
+          "letra": "D",
+          "texto": "O relaxamento, entendido como estado oposto à tensão, é alcançado por quem pratica yoga apenas na dimensão corporal, por isso é muito indicado para adolescentes, sobretudo, em período de exames escolares porque passam muito tempo sentados."
+        },
+        {
+          "letra": "E",
+          "texto": "A prática do yoga por adolescentes, no mundo contemporâneo, atende a uma demanda do culto ao corpo, que cada vez mais se encontra estagnado devido ao uso da tecnologia, o que tem marcado uma geração como ansiosa."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q18",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "O objetivo da autora do Text 1 é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detalhar dados coletados sobre as cidades que apresentam alto índice de mobilidade e sustentabilidade, com base na infraestrutura favorável a deslocamentos, sem levar em conta as condições climáticas ou o relevo local."
+        },
+        {
+          "letra": "B",
+          "texto": "contribuir com um estudo sobre cidades consideradas “próprias para caminhar” e as que são “dependentes de carro”, desenvolvido por pesquisadores nos continentes africano, americano e europeu, em face da sustentabilidade social e da urgência climática."
+        },
+        {
+          "letra": "C",
+          "texto": "traçar um comparativo entre duas cidades, de diferentes continentes, trazendo informações sobre as formas de locomoção das pessoas para suas atividades diárias, com reflexões acerca de cidades consideradas “caminháveis” e “não caminháveis”."
+        },
+        {
+          "letra": "D",
+          "texto": "corroborar dados divulgados em pesquisas realizadas sobre cidades consideradas “caminháveis” em todo o mundo, com base na Walk Score Association e no fórum coletivo “Ciudades que caminan”, cujos resultados são de fundamental importância para o futuro da humanidade."
+        },
+        {
+          "letra": "E",
+          "texto": "entender o comportamento das pessoas residentes em Seatle, cidade em que ela reside, em vista das excelentes condições de mobilidade urbana dessa metrópole norte-americana, por suas condições climáticas e proximidade à natureza."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q19",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Com base no conceito de “cidades caminháveis” apresentado no Text 1, é CORRETO afirmar que a",
+      "comando": "autora",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entende por que as cidades africanas são mais apropriadas à locomoção humana: nelas caminhar é a melhor opção para seus habitantes que, geralmente, não usam outros meios de transporte para suas atividades diárias."
+        },
+        {
+          "letra": "B",
+          "texto": "explica que as condições de transporte em Nairobi e Seatle são distintas, mas compreensíveis a partir dos padrões culturais das respectivas populações, sendo, ambas, modelos de mobilidade para o mundo."
+        },
+        {
+          "letra": "C",
+          "texto": "crê que o grande número de pessoas circulando em Nairobi e em muitas cidades africanas ocorre pela falta de acesso ao transporte coletivo seguro, enquanto em Seatle há transporte público de qualidade."
+        },
+        {
+          "letra": "D",
+          "texto": "comprova sua tese de que as condições culturais de cada lugar têm grande influência nas formas de deslocamento, sendo as metrópoles comprovadamente inadequadas para a circulação de pedestres."
+        },
+        {
+          "letra": "E",
+          "texto": "põe em dúvida o conceito, uma vez que conhece Nairobi e a considera uma cidade “não caminhável”, porém com grande número de pedestres circulando, enquanto em Seatle, supostamente “muito caminhável”, as pessoas preferem dirigir."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q20",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Considerando as informações do Text 1, assinale a alternativa cujas afirmações estão CORRETAS.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em Nairóbi, não há apenas algumas áreas com muitas pessoas caminhando, praticamente toda a cidade tem um fluxo constante de pessoas a pé."
+        },
+        {
+          "letra": "B",
+          "texto": "No Quênia, o Distrito Central de Negócios de Nairobi é o único lugar do país tido como um \"paraíso para pedestres\", segundo dados da Walk Score Association."
+        },
+        {
+          "letra": "C",
+          "texto": "Em Seattle, o centro não obteve boa pontuação para caminhar em razão das colinas; contudo, em outras áreas, a pontuação sobe, e o fluxo de pedestres aumenta."
+        },
+        {
+          "letra": "D",
+          "texto": "Em Istambul, são comuns multidões de pessoas nas áreas mais antigas, o que não chega a ser incômodo para os visitantes, pois trata-se de uma metrópole da Europa."
+        },
+        {
+          "letra": "E",
+          "texto": "Nos Estados Unidos, a população costuma usar ônibus para ir ao trabalho, porém dá preferência ao metrô e ao carro para ir às compras e às atividades de lazer. SSA UPE – 2ª FASE 1º DIA 14"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q21",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Observe a análise linguística acerca dos elementos destacados e assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "However, part of how development has been envisioned in many African cities is to increase use of transport over walking. (12th paragraph), é uma conjunção e está sendo usada para introduzir orações de resultado ou conclusão."
+        },
+        {
+          "letra": "B",
+          "texto": "In other words, walking is seen as a recreational activity, not a means of transportation. (3rd paragraph) foi usado para reformular algo que já foi dito, tornando-o mais fácil de entender ou para expressar a mesma ideia."
+        },
+        {
+          "letra": "C",
+          "texto": "So, what actually makes a city truly walkable? (11th paragraph), trata-se de um advérbio usado para apresentar uma ideia oposta a algo que acabou de ser dito."
+        },
+        {
+          "letra": "D",
+          "texto": "Yet, far more people walk in Nairobi every day. (10th paragraph) foi usado para introduzir as circunstâncias em que um evento ou situação poderia acontecer, ou seja, uma possibilidade."
+        },
+        {
+          "letra": "E",
+          "texto": "But seeing the number of people walking in Nairobi, a city that I wouldn’t consider particularly walkable [...] (7th paragraph) foi usado para introduzir uma informação ou opinião que complementa e/ou apoia a oração anterior. A informação a seguir é importante para a compreensão das tiras cômicas que servirão de base para as questões 22 e 23. Frazz is a comic strip by Jef Mallett. In the comic, Edwin \"Frazz\" Frazier works as a school janitor at Bryson Elementary School. He mentors the students of the school, particularly Caulfield, a genius who hates school because it fails to challenge him. Text 2 (for question 22) By Jef Mallett. Disponível em: https://m-bike.org/2009/07/04/nothing-says-independence-like-a-bicycle/. Acesso em: 10 jun. 2025."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q22",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "No Text 2, a fala de Frazz, no último quadrinho, evidencia sua",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de diversão (ou hobby) para curtir o feriado do 4 of July th , bastante aguardado pelos norte-americanos."
+        },
+        {
+          "letra": "B",
+          "texto": "aprovação à prática de um dos esportes mais populares entre os adolescentes norte-americanos – o basquete."
+        },
+        {
+          "letra": "C",
+          "texto": "obsessão pelo trabalho voluntário e pela prática esportiva, dos quais não abre mão nem mesmo nos feriados."
+        },
+        {
+          "letra": "D",
+          "texto": "compreensão do significado de independência, em resposta às expectativas para o feriado do 4th of July."
+        },
+        {
+          "letra": "E",
+          "texto": "paixão por esportes e obediência ao treinador, que o adverte sobre o consumo no Dia da Independência dos EUA. dúvida SSA UPE – 2ª FASE 1º DIA 15 Text 3 (for question 23) By Jef Mallett. Disponível em: https://www.thewashingmachinepost.net/jef_mallett/jef.html. Acesso em: 10 jun. 2025."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q23",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "No Text 3, as falas de Caulfield e Frazz, personagens da tira cômica, levam à compreensão de que,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "enquanto Caulfield questiona a existência de um feriado dentro das férias de verão, Frazz quer apenas aproveitar o dia com sua bike, pedalando, já que este é, supostamente, seu hobby."
+        },
+        {
+          "letra": "B",
+          "texto": "por não apreciar muito os dias quentes de verão, Caulfield reivindica a oferta de atividades não solares à sua escola e faz duras críticas à criação de mais feriados nessa estação."
+        },
+        {
+          "letra": "C",
+          "texto": "a fim de aproveitar melhor um feriado prolongado, Frazz e Caulfield discutem se vão pegar a estrada ou fazer compras, mas a última opção parece não ser a escolha do gentil zelador, Frazz."
+        },
+        {
+          "letra": "D",
+          "texto": "enquanto Frazz quer participar de uma prova de ciclismo no feriado, Caulfield critica a distância a ser percorrida e a opção do amigo pelas atividades ao ar livre, posto que seu hobby é leitura."
+        },
+        {
+          "letra": "E",
+          "texto": "por se tratar de um dia muito quente, Caulfield não concorda que Frazz queira aproveitar todo o feriado pedalando, já que prefere ir às lojas para comprar livros e coisas do gênero. Questões de 18 a 23 (Opção Espanhol) Texto para las cuestiones 18 y 19 La crónica, del escritor uruguayo Eduardo Galeano, cuenta la historia real de una madre, Rosa, que, separada de su hija Tamara por la dictatura argentina, vuelve a encontrarla cuando la niña tenía diez años. Tamara vuela dos veces Rosa fue torturada, bajo control de un médico que mandaba parar, y violada, y fusilada con balas de fogueo. Pasó ocho años presa, sin proceso ni explicaciones, hasta que el año pasado la expulsaron de la Argentina. Ahora, en el aeropuerto de Lima, espera. Por encima de los Andes, su hija Tamara viene volando hacia ella. Tamara viaja acompañada por dos de las abuelas que la encontraron. Devora todo lo que le sirven en el avión, sin dejar una miga de pan ni un grano de azúcar. En Lima, Rosa y Tamara se descubren. Se miran al espejo, juntas, y son idénticas: los mismos ojos, la misma boca, los mismos lunares en los mismos lugares. Cuando llega la noche, Rosa baña a su hija. Al acostarla, le siente un olor lechoso, dulzón; y vuelve a bañarla. Y otra vez. Y por más jabón que le mete, no hay manera de quitarle ese olor. Es un olor raro... Y de pronto, Rosa recuerda. Éste es el olor de los bebitos cuando acaban de mamar: Tamara tiene diez años y esta noche huele a recién nacida. GALEANO, E. Memorias del fuego III: el siglo del viento. Madrid: Siglo veintiuno de España editores, 1986. SSA UPE – 2ª FASE 1º DIA 16"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q18-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Fijándose el en último párrafo del texto, precisamente en la frase “huele a recién nacida”, elija la",
+      "comando": "respuesta CORRECTA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Indica que, en aquella noche, Rosa observaba a su hija como una niña muy joven."
+        },
+        {
+          "letra": "B",
+          "texto": "Es una metáfora que indica un modo amable de Rosa mirar a su hija Tamara a partir de aquel momento."
+        },
+        {
+          "letra": "C",
+          "texto": "Representa un pensamiento de Rosa sobre cómo podría, a partir de aquella noche, tratar a su hija."
+        },
+        {
+          "letra": "D",
+          "texto": "Indica que, a partir de aquella noche, Rosa y Tamara iniciarían la experiencia de una relación entre madre e hija."
+        },
+        {
+          "letra": "E",
+          "texto": "Es una construcción metafórica y sirve para indicar que Tamara tenía un olor dulzón porque devoró todo que se le sirvió en el avión."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q19-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Elija la respuesta CORRECTA sobre el sentido que se puede extraer del título de la crónica.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "En la crónica, puede indicar la doble experiencia que Tamara tuvo: primero por alejarse de su madre y segundo por volver a encontrarla."
+        },
+        {
+          "letra": "B",
+          "texto": "En el texto, indica que Tamara pasó por muchos caminos hasta encontrar de nuevo a su madre Rosa."
+        },
+        {
+          "letra": "C",
+          "texto": "En lenguaje literario, indica que Tamara voló desde muy lejos para encontrar a su madre Rosa."
+        },
+        {
+          "letra": "D",
+          "texto": "Es una forma de anticipar que Rosa y Tamara iban a encontrarse en un aeropuerto."
+        },
+        {
+          "letra": "E",
+          "texto": "Muestra cómo, en el texto, Tamara ganó una segunda oportunidad de estar con su madre Rosa. Texto para las cuestiones 20 y 21 La noticia que sigue relata la historia de Tamara Ana María Arze y fue escrita por la Asociación Abuelas de Plaza de Mayo, una organización que inició sus trabajos en la década de 1970 y que sigue hasta hoy encontrando hijos de personas desaparecidas durante la dictadura militar argentina. Abuelas de Plaza de Mayo localizan otra niña desaparecida Al ser localizada por nuestra Asociación el 12 de junio del corriente año, terminó la “desaparición” a que fue condenada la pequeña Tamara Ana María Arze cuando aún no tenía dos años. El 13 de julio de 1976 las fuerzas de seguridad secuestraron a la pareja con quien la niña estaba viviendo desde diciembre de 1976 cuando su madre Rosa Mary Riveros fue detenida por la policía. Luego de años de indagaciones logramos localizarla, prepararla psicológicamente, tramitar su documentación y finalmente llevarla a encontrarse con la señora Riveros. Esta reside en Suiza, pero el encuentro se produjo en Lima – Perú – donde la niña viajó desde Buenos Aires acompañada por la presidenta de las Abuelas, señora María Isabel Ch. de Mariani y por la vicepresidenta señora Estela Barnes de Carlotto. Tamara Ana María Arze, que cumple nueve años el 22 de julio, es la undécima criatura desaparecida que ha sido localizada y ha tomado contacto con su legítima familia. Buenos Aires, 19 de julio de 1983. Disponible en: https://www.comisionporlamemoria.org/argentina-1983/12-de-junio/. Acceso en: 06/05/2025. Con adaptaciones."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q20-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Tras la lectura de la noticia sobre la localización de Tamara en 1983, elija la respuesta CORRECTA",
+      "comando": "con respecto al uso de comillas en la palabra “desaparición”, presente en el primer párrafo del texto.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Indica que la Asociación Abuelas de Plaza de Mayo está de acuerdo con el término y por eso lo enfatiza."
+        },
+        {
+          "letra": "B",
+          "texto": "Evidencia que para la Asociación este vocablo forma parte de un campo lexical distinto o raro."
+        },
+        {
+          "letra": "C",
+          "texto": "Adquiere un tono crítico, ya que para la Asociación no se trató de una desaparición natural, sino forzada."
+        },
+        {
+          "letra": "D",
+          "texto": "Es un recurso estilístico que objetiva ofrecer un tono más grave a lo reportado."
+        },
+        {
+          "letra": "E",
+          "texto": "Indica una imprecisión sobre el término empleado y por eso el uso no está adecuado. SSA UPE – 2ª FASE 1º DIA 17"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q21-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Elija la opción que guarda CORRECTAMENTE el sentido de “luego de”, presente en el inicio del",
+      "comando": "tercer párrafo.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Antes de"
+        },
+        {
+          "letra": "B",
+          "texto": "Tras"
+        },
+        {
+          "letra": "C",
+          "texto": "En lugar de"
+        },
+        {
+          "letra": "D",
+          "texto": "Durante"
+        },
+        {
+          "letra": "E",
+          "texto": "Mientras que Infografía para las cuestiones 22 y 23 Disponible en: https://bastian.olea.biz/dondeestancl/. Acceso en: 10 jun. 2025. Glosario: R.M: Región Metropolitana de Santiago, capital de Chile."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q22-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Sobre los prisioneros políticos en la dictadura militar chilena, elija la respuesta CORRECTA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Estudiantes no eran perseguidos por la dictadura."
+        },
+        {
+          "letra": "B",
+          "texto": "Un número inexpresivo de no militantes fueron apresados por la dictadura."
+        },
+        {
+          "letra": "C",
+          "texto": "Solamente mayores y militantes fueron apresados por la dictadura."
+        },
+        {
+          "letra": "D",
+          "texto": "Casi mitad de la población de la RM de Santiago fue apresada."
+        },
+        {
+          "letra": "E",
+          "texto": "La mayoría de los encerrados no quedó en un único sitio."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q23-V2",
+      "fase": "SSA2",
+      "disciplina": "Língua Estrangeira",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Elija la respuesta CORRECTA sobre qué interpretación se puede inferir a partir del hecho de que,",
+      "comando": "entre cinco personas encerradas por la dictadura chilena (en el periodo 1978-1990), solo una era mujer.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "La población femenina chilena no fue víctima de la dictadura, como apunta la estimativa."
+        },
+        {
+          "letra": "B",
+          "texto": "El número de mujeres encerradas puede variar si se investiga años fuera del periodo delimitado."
+        },
+        {
+          "letra": "C",
+          "texto": "El año 1990 marca el inicio de un periodo menos peligroso para la mujer chilena."
+        },
+        {
+          "letra": "D",
+          "texto": "Solamente madres fueron encerradas por la dictadura militar chilena, además de sus hijos."
+        },
+        {
+          "letra": "E",
+          "texto": "Entre las mujeres encerradas por la dictadura militar chilena, también estaban personas menores de edad. SSA UPE – 2ª FASE 1º DIA 18"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q24",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise a imagem a seguir. Porcentagem da população em cada país do bloco em risco de pobreza exclusao-social-na-ue/. Acesso em: 25 jul. 2025. Ela apresenta uma realidade socioeconômica de alguns países. Acerca do tema em questão e da",
+      "comando": "leitura da imagem, assinale a alternativa que registra CORRETAMENTE essa temática.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na União Europeia, diversos países têm mais de 20% da população em risco de pobreza, incluindo a Alemanha, apesar de ter fortes programas e leis de assistência social."
+        },
+        {
+          "letra": "B",
+          "texto": "A Espanha e a República Tcheca têm porcentagens similares de população em risco de pobreza, se igualando aos países do Sul com altas taxas de desemprego."
+        },
+        {
+          "letra": "C",
+          "texto": "A pobreza se agrava em taxas similares em países como Grécia e Polônia, devido à falta de investimento em moradia popular, da mesma forma como ocorre na América Latina."
+        },
+        {
+          "letra": "D",
+          "texto": "A recente chegada de refugiados na União Europeia aumentou a taxa da população desse bloco em risco de pobreza, que passou mais da metade à faixa acima de 25%."
+        },
+        {
+          "letra": "E",
+          "texto": "Países como Portugal e Bélgica enfrentam as mesmas taxas de risco de pobreza para sua população, principalmente por não participarem da Zona do Euro, como ocorre com a Suíça."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.poder360.com.br/economia/uma-em-cada-5-pessoas-vivem-em-risco-de-pobreza-ou-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q25",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. As mulheres são objetos da satisfação [...], reprodutoras de herdeiros, de força de trabalho e de novas reprodutoras. Diferentemente dos homens como categoria social, a sujeição das mulheres, também enquanto grupo, envolve prestação de serviços [...]. Esta soma de dominação com exploração é aqui entendida como opressão. Ou melhor, como não se trata de fenômeno quantitativo, mas qualitativo, ser explorada e dominada significa uma realidade nova. SAFFIOTI, H. I. B. Ontogênese e filogênese do gênero. Séries Estudos e ensaios – Ciências Sociais/FLACSO/ Faculdade Latino-Americana de Ciências Sociais. Junho de 2009, p. 105. CIÊNCIAS HUMANAS E SOCIAIS APLICADAS Questões de 24 a 45 SSA UPE – 2ª FASE 1º DIA 19 A estrutura social apresentada no texto se constitui por significados elaborados sobre as mulheres,",
+      "comando": "caracterizada pela(o)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sororidade identitária."
+        },
+        {
+          "letra": "B",
+          "texto": "dominação patriarcal."
+        },
+        {
+          "letra": "C",
+          "texto": "sistema heterodirecional."
+        },
+        {
+          "letra": "D",
+          "texto": "fraternidade parental."
+        },
+        {
+          "letra": "E",
+          "texto": "igualdade de gênero."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q26",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o trecho e observe as imagens a seguir. A forma urbana de Manchester se alterou tão rápido, no período de trinta anos, que a cidade se transformou completamente. Uma revolução urbana em tão grande escala não havia acontecido até então na história da humanidade. KNOX, P. Atlas das cidades, Senac, 2016, p.72 Assinale a alternativa que apresenta CORRETAMENTE o fator que impulsionou a transformação da",
+      "comando": "cidade de Manchester, Inglaterra.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A dinâmica portuária"
+        },
+        {
+          "letra": "B",
+          "texto": "A informatização"
+        },
+        {
+          "letra": "C",
+          "texto": "A centralidade comercial"
+        },
+        {
+          "letra": "D",
+          "texto": "Os eventos esportivos"
+        },
+        {
+          "letra": "E",
+          "texto": "A industrialização"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q27",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Esses grupos de trabalho foram essenciais na mobilização dos africanos para a revolta em 1835 e em outras ocasiões. Enquanto esperavam por serviço nas esquinas onde se reuniam, os africanos iam formulando e aperfeiçoando suas ideias de liberdade e de ataque à escravidão na Bahia. REIS, João José. A Revolta dos Malês em 1835. Salvador: Secretaria Municipal da Educação, [2015]. Expansão urbana de Manchester, Inglaterra. (Knox, P. Atlas das cidades, Senac, 2016, p.72) Localização de Manchester, na Inglaterra Manchester,+Reino+Unido/. Acesso em: 5 ago. 2025. SSA UPE – 2ª FASE 1º DIA 20",
+      "comando": "Qual foi a principal característica do movimento citado no contexto do Brasil Império?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Submissão de cativos às ordens religiosas."
+        },
+        {
+          "letra": "B",
+          "texto": "Apoio de elites locais à expansão da servidão."
+        },
+        {
+          "letra": "C",
+          "texto": "Alinhamento entre senhores e libertos."
+        },
+        {
+          "letra": "D",
+          "texto": "Organização coletiva em espaços urbanos."
+        },
+        {
+          "letra": "E",
+          "texto": "Exclusão de trabalhadores do comércio."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "http://educacao3.salvador.ba.gov.br/adm/wp-content/uploads/2015/05/a-revolta-dos-males.pdf. Acesso em: 26 maio 2025.",
+        "https://www.google.com.br/maps/place/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q28",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem e leia o texto a seguir. Os produtos atuais têm uma vida útil curta, a possibilidade de repará-los é baixa ou pouco rentável para quem executa esse tipo de serviço, o que aumenta, ainda mais, os resíduos sem controle. Também as tendências da moda incentivam a eliminação de artigos de consumo, como resultado desse modelo. [...] Esta nova tendência é um componente importante da “nova revolução industrial” e pode ser vista como uma resposta ao desperdício de grandes somas de dinheiro ao impactar negativamente o meio ambiente. [...] Esta revolução significa que os sistemas de produção devem mudar, alcançar maior eficiência e progredir na aprendizagem, porque alguns podem fazer algumas coisas melhor do que outros, compartilhar e colaborar com os demais [...]. DIAS, Reinaldo. Indústria e cultura do desperdício. Conforme o tema apresentado, os membros sociais podem contribuir com a preservação do meio",
+      "comando": "ambiente se",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentarem o consumo de produtos, valorizando a indústria circular e de reúso."
+        },
+        {
+          "letra": "B",
+          "texto": "desativarem os postos de emprego para diminuir a produção e o consumo."
+        },
+        {
+          "letra": "C",
+          "texto": "estimularem comportamentos de consumo consciente e valorização da natureza."
+        },
+        {
+          "letra": "D",
+          "texto": "incentivarem as políticas neoliberais de exploração dos recursos não renováveis."
+        },
+        {
+          "letra": "E",
+          "texto": "deixarem de consumir os excedentes de produção de indústrias capitalistas."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.ecodebate.com.br/2016/02/12/industria-e-a-cultura-do-desperdicio-artigo-de-reinaldo-dias/ Acesso em: 30 maio 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q29",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Os meios de comunicação proporcionam muitas informações e notícias sobre o que ocorre no mundo, mas nem sempre permitem ao ouvinte ou ao espectador ligar sua vida quotidiana com esses acontecimentos maiores. Não ligam a informação que proporcionam sobre as questões públicas com os problemas experimentados pelo indivíduo. Não aumentam a percepção racional das tensões, nem as do indivíduo, nem as da sociedade que se refletem no indivíduo. Pelo contrário, distraem e obscurecem sua oportunidade de compreender-se ou compreender seu mundo, atraindo sua atenção para loucuras artificiais que se resolvem dentro da moldura do programa, usualmente pela ação violenta ou por aquilo que chamam de humor. FORACCHI, M. M.; MARTINS, J. S. Sociologia e sociedade. Rio de Janeiro: LTC, 2008. p. 270. Segundo a abordagem apresentada, a conexão entre os membros de um grupo e os significados reais",
+      "comando": "da vida social é enfraquecida pelos(as)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mecanismos de poder."
+        },
+        {
+          "letra": "B",
+          "texto": "conhecimentos produzidos."
+        },
+        {
+          "letra": "C",
+          "texto": "inovações tecnológicas."
+        },
+        {
+          "letra": "D",
+          "texto": "aparelhos estatais socialistas."
+        },
+        {
+          "letra": "E",
+          "texto": "atrações de entretenimento. SSA UPE – 2ª FASE 1º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q30",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o mapa a seguir. FUNDAÇÃO GETULIO VARGAS. A escravidão vermelha. Atlas Histórico do Brasil. Rio de Janeiro: FGV CPDOC, [s.d.]. A partir da análise da imagem, assinale a alternativa que expressa corretamente uma característica do",
+      "comando": "processo retratado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A captura em território continental motivou diversos confrontos."
+        },
+        {
+          "letra": "B",
+          "texto": "As transferências ocorreram exclusivamente por rotas oceânicas."
+        },
+        {
+          "letra": "C",
+          "texto": "As populações nativas foram integralmente protegidas pela Coroa."
+        },
+        {
+          "letra": "D",
+          "texto": "A resistência litorânea foi liderada por pessoas escravizadas da África"
+        },
+        {
+          "letra": "E",
+          "texto": "As missões religiosas pacificaram todos os focos de conflito regional."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://atlas.fgv.br/marcos/trabalho-e-escravidao/mapas/escravidao-vermelha. Acesso em: 26 maio 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q31",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. A história em torno da Confederação do Equador, dos seus personagens, especialmente Frei Caneca, contribuiu para a formação de uma identidade que foi reforçada a partir de diferentes iniciativas durante o Século XX e em tempos recentes. MOURA, Carlos André Silva de. A Confederação do Equador e a formação de uma identidade para Pernambuco. Revista Algomais, Recife, 10 ago. 2022. Disponível em: https://algomais.com/a-confederacao-do-equador-e-a-formacao-de-uma-identidade-para-pernambuco/. Acesso em: 26 maio 2025. Adaptado. SSA UPE – 2ª FASE 1º DIA 22 A partir da leitura do excerto, identifique uma consequência desse movimento para a construção da",
+      "comando": "memória coletiva local.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Neutralização dos símbolos políticos do passado."
+        },
+        {
+          "letra": "B",
+          "texto": "Ocultamento da participação popular nos conflitos."
+        },
+        {
+          "letra": "C",
+          "texto": "Rejeição dos ideais republicanos no espaço público."
+        },
+        {
+          "letra": "D",
+          "texto": "Supressão das narrativas regionais nos debates públicos."
+        },
+        {
+          "letra": "E",
+          "texto": "Valorização de figuras históricas associadas à resistência."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q32",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise as informações a seguir. Patrice Lumumba em visita à ONU, 1960. A foto é do ex-primeiro-ministro congolês, vítima de um dos assassinatos mais emblemáticos do Século XX. Nesse evento houve influência de grandes potências, que temiam o avanço de sua ascensão política. Assinale a alternativa que trata CORRETAMENTE de causas e circunstâncias que contribuíram com",
+      "comando": "seu assassinato.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A luta anti-imperialista contra o controle belga no país e o temor dos EUA de ele se tornar o “Fidel Castro” africano."
+        },
+        {
+          "letra": "B",
+          "texto": "Conflito tribal entre as etnias hutus e tutsis apoiadas, respectivamente, pela União Soviética e Estados Unidos."
+        },
+        {
+          "letra": "C",
+          "texto": "Combate direto contra tropas franco-belgas, em busca de maior soberania após a conquista da independência."
+        },
+        {
+          "letra": "D",
+          "texto": "Emboscada planejada pela CIA para que as tropas sul-africanas implantassem a política do Apartheid no país."
+        },
+        {
+          "letra": "E",
+          "texto": "Guerra Civil implantada pela França e pela Bélgica para estabelecer no poder grupos políticos alinhados à Europa."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://news.un.org/en/ spotlight/patrice-lumumba-brian-urquhart. Acesso em: 30 jun. 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q33",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. As relações sociais vigentes na sociedade estabelecida foram construídas por todos os homens e mulheres, mas estas relações não foram decididas autonomamente por todos os indivíduos, e sim, por uma minoria, isto é, pela classe dominante e, dessa maneira, essas relações buscam satisfazer o interesse da classe que as impôs. Desse modo, a sociedade industrial avançada é uma forma específica de organização social, cujo objetivo é manter inalteradas as relações sociais que contribuem para perpetuar o estado de coisas vigentes. Este consiste em manter a classe dominante na sua posição privilegiada à custa da exploração da classe dominada. LIMA, R. I. da S. Introdução ao estudo da sociedade industrial avançada em Herbert Marcuse. Diaphonía, v. 4, n. 1, 2018, p. 73.",
+      "comando": "A principal consequência social dos aspectos discutidos no texto é a(o)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "preconceito."
+        },
+        {
+          "letra": "B",
+          "texto": "desigualdade."
+        },
+        {
+          "letra": "C",
+          "texto": "relativismo."
+        },
+        {
+          "letra": "D",
+          "texto": "governança."
+        },
+        {
+          "letra": "E",
+          "texto": "justiça política. SSA UPE – 2ª FASE 1º DIA 23"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q34",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a charge a seguir. “Um homenzinho com um grande apetite sentado para jantar”. \"Prints, Drawings and Watercolors from the Anne S.K. Brown Military Collection, Napoleonic Satires from the Anne S. K. Brown Military Collection. Brown Digital Repository. Brown University Library. Considerando a imagem, identifique uma característica do legado do governo retratado que ainda",
+      "comando": "repercute na atualidade.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Desenvolvimento de tecnologias digitais aplicadas à administração pública."
+        },
+        {
+          "letra": "B",
+          "texto": "Promoção da igualdade de gênero nas instituições militares europeias."
+        },
+        {
+          "letra": "C",
+          "texto": "Implementação de políticas de descolonização na África e Ásia."
+        },
+        {
+          "letra": "D",
+          "texto": "Criação de alianças internacionais voltadas para a preservação ambiental."
+        },
+        {
+          "letra": "E",
+          "texto": "Estabelecimento de códigos legais que influenciaram sistemas jurídicos."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://repository.library.brown.edu/studio/item/bdr:232375/ Acesso em: 26 maio 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q35",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a notícia a seguir. rivalidade-eua-x-china/. Acesso em: 10 jun. 2025. SSA UPE – 2ª FASE 1º DIA 24",
+      "comando": "Acerca da temática apresentada na notícia, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Coreia do Norte é um território estratégico para o comércio mundial e se estabelece como base chinesa para enfrentar o comércio estadunidense."
+        },
+        {
+          "letra": "B",
+          "texto": "A divisão das Coreias em duas é anterior à Segunda Guerra Mundial e na atualidade tem intensificado o ataque bélico na fronteira entre os dois países."
+        },
+        {
+          "letra": "C",
+          "texto": "O aumento dos testes militares da Coreia do Norte tem fortalecido a cooperação de defesa entre os Estados Unidos e a Coreia do Sul."
+        },
+        {
+          "letra": "D",
+          "texto": "O líder sul-coreano realiza constantemente testes de mísseis balísticos intercontinentais com capacidade nuclear ameaçando a Coreia do Norte."
+        },
+        {
+          "letra": "E",
+          "texto": "A rivalidade histórica entre as Coreias se perpetua em função de conflitos culturais em um território peninsular compartilhado e pela manutenção da Guerra Fria."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://primeirojornal.com.br/2023/08/relacao-entre-as-coreias-alcanca-um-dos-piores-niveis-em-decadas-e-alimenta-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q36",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a charge a seguir. O processo de interrogar e analisar de maneira crítica a lógica social, cultural e política dessa forma de organização",
+      "comando": "apresentada na imagem chama-se",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "implementação."
+        },
+        {
+          "letra": "B",
+          "texto": "particularismo."
+        },
+        {
+          "letra": "C",
+          "texto": "esteriotipização."
+        },
+        {
+          "letra": "D",
+          "texto": "desnaturalização."
+        },
+        {
+          "letra": "E",
+          "texto": "exotização."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://pt.quizur.com/trivia/desigualdade-social-1ny7Z. Acesso em: 20 maio 2025"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q37",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o trecho a seguir. Qualquer um dos sistemas cronológicos que se adote, ele está sempre relacionado ao aspecto calamitoso da guerra, contribuindo para enfatizá-lo ao notar sua duração. Porque a guerra era uma catástrofe, tanto pelos danos materiais, quanto pelos danos morais e espirituais que provocava entre a Cristandade. Danos materiais. As maiores vítimas eram a França e seus aliados.[...] Danos morais e espirituais. Era a cristandade toda a sofrer. MELLO, José Roberto de Almeida. A Guerra dos Cem Anos e os projetos de Cruzada de Filipe de Mézières no Sonho do Velho Peregrino. São Paulo: Departamento de História, FFLCH/USP, 1984, p. 126.",
+      "comando": "Qual alternativa identifica os impactos do fenômeno retratado no texto sobre as populações civis?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Relata que cercos ocorriam longe de centros habitados."
+        },
+        {
+          "letra": "B",
+          "texto": "Indica que os danos materiais eram mais relevantes que os simbólicos."
+        },
+        {
+          "letra": "C",
+          "texto": "Afirma que campanhas antigas ocorreram sem prejuízo duradouro."
+        },
+        {
+          "letra": "D",
+          "texto": "Mostra que violências coletivas ultrapassam combates entre exércitos."
+        },
+        {
+          "letra": "E",
+          "texto": "Declara que campanhas de cunho religioso tinham danos controlados. SSA UPE – 2ª FASE 1º DIA 25"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q38",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. A imagem apresenta uma cena comum no período da Revolução Industrial. As ciências sociais surgiram nesse contexto e",
+      "comando": "tiveram como objetivo estudar o(a)s",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desenvolvimento do comunismo."
+        },
+        {
+          "letra": "B",
+          "texto": "aumento do trabalho manual."
+        },
+        {
+          "letra": "C",
+          "texto": "distribuição igualitárias das riquezas."
+        },
+        {
+          "letra": "D",
+          "texto": "harmonia social e as relações sociais."
+        },
+        {
+          "letra": "E",
+          "texto": "advento da classe trabalhadora. industrial-do-s%C3%A9culo-xviii-e-seus-universo-zedequias/. Acesso em: 1º jun. 2025."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.linkedin.com/pulse/revolu%C3%A7%C3%A3o-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q39",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os Estados Unidos são um dos países mais populosos do mundo e têm uma concentração populacional em 3 megalópoles. Sobre esse tema, observe a imagem a seguir.",
+      "comando": "Qual alternativa faz referência CORRETA à região destacada em amarelo no mapa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É chamada San-San por englobar San Francisco e San Diego e se destaca por ser um núcleo de tecnologia."
+        },
+        {
+          "letra": "B",
+          "texto": "Corresponde à Região Metropolitana de Houston e Texas e registra maior crescimento populacional do país."
+        },
+        {
+          "letra": "C",
+          "texto": "É conhecida por Chi-Pitts, uma conurbação entre Chicago e Pittsburgh, centro financeiro dos EUA."
+        },
+        {
+          "letra": "D",
+          "texto": "É referente à megalópole Miami-Orlando e registra a maior concentração de imigrantes hispânicos."
+        },
+        {
+          "letra": "E",
+          "texto": "É denominada Bos-Wash, megalópole estadunidense que se estende de Boston a Washington e é a mais densamente povoada. SSA UPE – 2ª FASE 1º DIA 26"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://objectivelists.com/. Acesso em: 13 jun. 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q40",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. GRANGER. Germany: Krupp Steelworks. Pixels, [s.d.]. Ela retrata uma instalação industrial europeia do século XIX. Qual é a principal característica",
+      "comando": "socioeconômica representada na cena?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Especialização do trabalho e ampliação da escala produtiva."
+        },
+        {
+          "letra": "B",
+          "texto": "Adoção de técnicas industriais com baixo uso mecânico."
+        },
+        {
+          "letra": "C",
+          "texto": "Extração intensiva de recursos minerais para a indústria pesada."
+        },
+        {
+          "letra": "D",
+          "texto": "Emprego predominante de mão de obra mecanizada."
+        },
+        {
+          "letra": "E",
+          "texto": "Preocupação com o impacto ambiental das atividades econômicas."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://pixels.com/featured/germany-krupp-steelworks-granger.html. Acesso em: 26 maio 2025."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q41",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a tirinha a seguir. No Brasil, é possível compreender o significado do termo destacado na tirinha por meio da ideia de que o poder é",
+      "comando": "exercido por uma",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "política representativa."
+        },
+        {
+          "letra": "B",
+          "texto": "igualdade sociocultural."
+        },
+        {
+          "letra": "C",
+          "texto": "atividade de controle."
+        },
+        {
+          "letra": "D",
+          "texto": "ditadura inconfundível."
+        },
+        {
+          "letra": "E",
+          "texto": "nobreza elitizada. SSA UPE – 2ª FASE 1º DIA 27"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://blogs.correio.braziliense.com.br/aricunha/que-coisinha-mal-ajambrada/. Acesso em: 22 jun. 2025"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q42",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o trecho de a música a seguir. A cidade se encontra prostituída Por aqueles que a usaram em busca de uma saída Ilusora de pessoas de outros lugares A cidade e sua fama vai além dos mares E no meio da esperteza internacional A cidade até que não está tão mal E a situação sempre mais ou menos Sempre uns com mais e outros com menos A cidade não para A cidade só cresce O de cima sobe E o de baixo desce (A cidade. Chico Science e Nação Zumbi)",
+      "comando": "Assinale a alternativa que explica CORRETAMENTE o trecho apresentado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O processo de reprodução espacial envolve uma sociedade hierarquizada, dividida em classes, produzindo forma socializada para consumidores privados."
+        },
+        {
+          "letra": "B",
+          "texto": "A habitação se apresenta como uma das necessidades básicas e fundamentais dos cidadãos, e o local de morada é uma escolha."
+        },
+        {
+          "letra": "C",
+          "texto": "Os movimentos sociais surgem da consciência das condições de vida das diversas classes que habitam a cidade de forma harmônica."
+        },
+        {
+          "letra": "D",
+          "texto": "A cidade é uma realização humana que vai se constituindo ao longo dos processos históricos e ganha materialidade em função deles."
+        },
+        {
+          "letra": "E",
+          "texto": "O desenvolvimento da indústria, as grandes descobertas científicas e o consequente avanço tecnológico criam especialização espacial nas cidades."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q43",
+      "fase": "SSA2",
+      "disciplina": "Geografia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise o gráfico a seguir. Acesso em: 16 jun. 2025. SSA UPE – 2ª FASE 1º DIA 28",
+      "comando": "Sobre a relação comercial entre os países envolvidos, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Desde 2020, os EUA têm déficit na sua balança comercial, o que justifica a necessidade de aumentar as tarifas sobre os produtos importados."
+        },
+        {
+          "letra": "B",
+          "texto": "O saldo para os EUA aumentou na maior parte do período, proporcionando um efeito nas exportações brasileiras, que superaram as estadunidenses."
+        },
+        {
+          "letra": "C",
+          "texto": "Os EUA vêm apresentando, ao longo do período, um superávit no seu comércio com o Brasil, principalmente entre os três primeiros anos."
+        },
+        {
+          "letra": "D",
+          "texto": "Entre 2022 e 2024, as exportações brasileiras superaram as importações dos produtos dos EUA, proporcionando mais empregos em diversos setores."
+        },
+        {
+          "letra": "E",
+          "texto": "Os maiores superávits brasileiros estão nos anos de 2021 e 2022, quando foi alcançada a maior comercialização de soja, ferro, aço e aeronaves."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://veja.abril.com.br/economia/os-desafios-e-oportunidades-para-o-brasil-na-guerra-tarifaria-de-trump/."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q44",
+      "fase": "SSA2",
+      "disciplina": "Sociologia",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a charge a seguir. A interação estabelecida pelos personagens demonstra um tipo de visão sobre o “outro” que contribui para distorcer as ideias sobre as diferenças culturais. Que tipo de concepção deve ser adotada para contrapor o comportamento",
+      "comando": "apresentado?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Etnocentrismo."
+        },
+        {
+          "letra": "B",
+          "texto": "Relativismo."
+        },
+        {
+          "letra": "C",
+          "texto": "Assimilação."
+        },
+        {
+          "letra": "D",
+          "texto": "Associativismo."
+        },
+        {
+          "letra": "E",
+          "texto": "Organicismo. Acesso em: 21 maio 2025."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.facebook.com/quadrinhosdehistoria/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA2-2026-D1-Q45",
+      "fase": "SSA2",
+      "disciplina": "História",
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o poema a seguir. Senhor Deus dos desgraçados! Dizei-me vós, Senhor Deus! Se é loucura... se é verdade Tanto horror perante os céus... ALVES, Castro. O navio negreiro. São Paulo: Edições Câmara, 2016. Com base nos versos, identifique um aspecto do legado da resistência negra que ainda repercute no",
+      "comando": "presente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Neutralidade do Estado em ações contra desigualdades."
+        },
+        {
+          "letra": "B",
+          "texto": "Supressão de símbolos culturais ligados à ancestralidade."
+        },
+        {
+          "letra": "C",
+          "texto": "Redução das expressões artísticas afro-brasileiras no ensino."
+        },
+        {
+          "letra": "D",
+          "texto": "Restrições à memória coletiva dos movimentos libertários."
+        },
+        {
+          "letra": "E",
+          "texto": "Defesa da dignidade humana em discursos contra o preconceito. SSA UPE – 2ª FASE 1º DIA 29 RASCUNHO SSA UPE – 2ª FASE 1º DIA 30 RASCUNHO SSA UPE – 2ª FASE 1º DIA 31 RASCUNHO SSA UPE – 2ª FASE 1º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2026,
+      "prova_id": "SSA2-2026",
+      "corpus_split": "oficial_validacao",
+      "status_extracao": "automatica_pendente_revisao"
+    }
+  ]
+}

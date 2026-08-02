@@ -1,0 +1,48 @@
+[
+  {
+    "rota": "Dia 1 — Inglês",
+    "itens_logicos": 45,
+    "validos": 44,
+    "nao_classificaveis": 1,
+    "nota_media": 4.75,
+    "nota_mediana": 4.0,
+    "acerto_medio_previsto": 0.543182,
+    "distribuicao": {
+      "dificil": 5,
+      "facil": 10,
+      "media": 24,
+      "muito dificil": 3,
+      "muito facil": 2
+    }
+  },
+  {
+    "rota": "Dia 1 — Espanhol",
+    "itens_logicos": 45,
+    "validos": 44,
+    "nao_classificaveis": 1,
+    "nota_media": 4.704545,
+    "nota_mediana": 4.0,
+    "acerto_medio_previsto": 0.547273,
+    "distribuicao": {
+      "dificil": 5,
+      "facil": 10,
+      "media": 24,
+      "muito dificil": 3,
+      "muito facil": 2
+    }
+  },
+  {
+    "rota": "Dia 2",
+    "itens_logicos": 45,
+    "validos": 40,
+    "nao_classificaveis": 5,
+    "nota_media": 4.95,
+    "nota_mediana": 5.0,
+    "acerto_medio_previsto": 0.52725,
+    "distribuicao": {
+      "dificil": 6,
+      "facil": 4,
+      "media": 30
+    }
+  }
+]

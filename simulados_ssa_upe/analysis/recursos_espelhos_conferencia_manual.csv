@@ -1,0 +1,83 @@
+simulado,numero_global,figuras,textos,nota
+SIM1,6,0,2,dois poemas em quadro - texto
+SIM1,8,1,1,so o Texto 6 (poema de Adelia Prado); os ids 4 e 5 vieram das alternativas da Q7
+SIM1,35,1,0,so a imagem de satelite; o topo do recorte e' sobra da Q34
+SIM1,38,1,0,um mapa unico (legenda faz parte)
+SIM1,40,0,1,falso positivo sobre bloco de alternativas
+SIM1,46,1,1,so o grafico de desemprego
+SIM1,52,1,0,dois solidos R e S numa mesma figura
+SIM1,55,4,0,Figura 1 a Figura 4 da sequencia
+SIM1,59,1,2,"""Leia os textos"": noticia do fractal + texto explicativo do Triangulo de Sierpinski"
+SIM1,63,0,0,tabela de frequencia - nao e' imagem
+SIM1,66,1,2,"""Leia os textos"": verbete sobre pixel + tirinha; o enunciado cobra ""a tirinha e o texto"""
+SIM1,68,1,0,uma tirinha (quadrinhos) unica
+SIM1,69,5,0,cinco fotos - uma em cada alternativa
+SIM2,9,0,2,"""trechos de dois romances"" (Germano Almeida e Machado); enunciado fala em ""dois excertos"""
+SIM2,10,1,1,"""O texto e as imagens ... referem-se as questoes 10 e 11"": ha um unico texto verbal"
+SIM2,12,0,2,"""Observe os dois textos a seguir"" (letra de musica + soneto); ""ambos os textos"""
+SIM2,15,1,2,so a foto do ator; o topo e' sobra da Q14
+SIM2,33,5,1,cinco imagens - uma em cada alternativa
+SIM2,34,1,0,so a foto da encosta
+SIM2,46,0,0,quadro de acessos x vendas - tabela
+SIM2,59,0,0,tabela numerica
+SIM2,68,0,1,"falso positivo na tarja ""CIENCIAS DA NATUREZA"""
+SIM2,82,1,1,figura unica com seis baloes numerados
+SSA2V1,11,0,1,texto em quadro
+SSA2V1,14,0,2,dois textos em quadro (letra + verbete)
+SSA2V1,15,1,1,"o Texto 8 e uma foto de baile funk, nao texto verbal: 1 texto + 1 imagem"
+SSA2V1,46,0,0,falso positivo na tarja de secao
+SSA2V1,61,0,1,falso positivo sobre alternativas
+SSA2V1,68,1,0,um fluxograma (o 2o blob e' a tarja de secao)
+SSA2V1,80,0,0,falso positivo sobre texto
+SSA2V1,81,1,0,uma charge
+SSA2V1,86,0,0,falso positivo sobre texto
+SSA2V1,89,0,0,equacao quimica em linha
+SSA2V2,11,1,1,so o Texto 4 (cronica); o rotulo do Texto 5 cai neste span mas pertence ao item 12
+SSA2V2,22,2,0,quadro ilustrado de apresentacao + tira comica
+SSA2V2,24,1,0,um mapa
+SSA2V2,39,1,0,so o mapa dos EUA
+SSA2V2,46,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,47,1,0,dia 2 escaneado - conferido a olho
+SSA2V2,48,2,1,recorte da materia + infografico
+SSA2V2,49,1,0,dia 2 escaneado - conferido a olho
+SSA2V2,50,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,51,0,0,trecho de planilha - tabela
+SSA2V2,52,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,53,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,54,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,55,1,1,materia jornalistica + grafico
+SSA2V2,56,1,0,malha quadriculada
+SSA2V2,57,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,58,1,0,peca de cubinhos
+SSA2V2,59,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,60,1,0,paralelepipedo ABCDEFGH
+SSA2V2,61,1,0,esquema de cidades e estradas
+SSA2V2,62,1,0,tronco de piramide
+SSA2V2,63,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,64,1,0,hexagono em disco de madeira
+SSA2V2,65,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,66,1,0,prisma + piramide hexagonal
+SSA2V2,67,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,68,1,1,esquema do demonio de Maxwell
+SSA2V2,69,0,1,dia 2 escaneado - conferido a olho
+SSA2V2,70,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,71,0,0,equacao quimica em linha
+SSA2V2,72,1,1,esquema do ceratocone
+SSA2V2,73,1,0,grafico pressao x volume
+SSA2V2,74,1,0,cartas do jogo (figura composta)
+SSA2V2,75,1,1,dois esquemas de foraminifero (mesma fonte)
+SSA2V2,76,1,0,formulas estruturais em imagem
+SSA2V2,77,0,1,dia 2 escaneado - conferido a olho
+SSA2V2,78,1,0,quatro pulmoes numa figura so
+SSA2V2,79,1,0,esquema da hipofise
+SSA2V2,80,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,81,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,82,1,0,esquema de espelhos
+SSA2V2,83,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,84,0,1,tabela de ambiente x doenca
+SSA2V2,85,0,1,dia 2 escaneado - conferido a olho
+SSA2V2,86,0,0,dia 2 escaneado - conferido a olho
+SSA2V2,87,1,0,esquema da fibra optica
+SSA2V2,88,0,0,tabela de parametros termodinamicos
+SSA2V2,89,1,1,foto da abelha na flor
+SSA2V2,90,0,0,dia 2 escaneado - conferido a olho

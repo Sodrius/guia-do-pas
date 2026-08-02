@@ -1,0 +1,53 @@
+[
+  {
+    "item_id": "FICTICIO_Q01",
+    "fase": "SSA1",
+    "disciplina": "Biologia",
+    "assunto": "Ecologia fictícia",
+    "texto_motivador": "DADO FICTÍCIO PARA TESTE. Em um ambiente hipotético, uma população apresenta crescimento limitado pelos recursos.",
+    "comando": "Qual alternativa descreve corretamente o comportamento dessa população?",
+    "alternativas": [
+      {"letra": "A", "texto": "Cresce indefinidamente, sem relação com os recursos."},
+      {"letra": "B", "texto": "Oscila em torno da capacidade de suporte do ambiente."},
+      {"letra": "C", "texto": "Desaparece sempre que ocorre competição intraespecífica."},
+      {"letra": "D", "texto": "Mantém taxa de crescimento constante em qualquer densidade."},
+      {"letra": "E", "texto": "Duplica apenas quando não existem produtores."}
+    ],
+    "gabarito": "B",
+    "origem": "desconhecida"
+  },
+  {
+    "item_id": "FICTICIO_Q02",
+    "fase": "SSA1",
+    "disciplina": "Matemática",
+    "assunto": "Proporção fictícia",
+    "texto_motivador": "DADO FICTÍCIO PARA TESTE. Uma mistura hipotética contém duas partes de X para três partes de Y.",
+    "comando": "Em uma mistura de 25 unidades, quantas unidades correspondem a X?",
+    "alternativas": [
+      {"letra": "A", "texto": "5"},
+      {"letra": "B", "texto": "8"},
+      {"letra": "C", "texto": "10"},
+      {"letra": "D", "texto": "15"},
+      {"letra": "E", "texto": "20"}
+    ],
+    "gabarito": "C",
+    "origem": "desconhecida"
+  },
+  {
+    "item_id": "FICTICIO_Q03",
+    "fase": "SSA1",
+    "disciplina": "História",
+    "assunto": "Fonte fictícia",
+    "texto_motivador": "DADO FICTÍCIO PARA TESTE. Um registro hipotético descreve relações de poder em uma sociedade inventada.",
+    "comando": "A leitura do registro permite concluir que",
+    "alternativas": [
+      {"letra": "A", "texto": "as relações políticas eram inexistentes."},
+      {"letra": "B", "texto": "o documento elimina toda divergência interpretativa."},
+      {"letra": "C", "texto": "a fonte precisa ser relacionada ao contexto de produção."},
+      {"letra": "D", "texto": "o autor representa sozinho todos os grupos sociais."},
+      {"letra": "E", "texto": "a narrativa dispensa outras evidências históricas."}
+    ],
+    "gabarito": "C",
+    "origem": "desconhecida"
+  }
+]

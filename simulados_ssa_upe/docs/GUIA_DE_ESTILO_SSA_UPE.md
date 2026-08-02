@@ -2,6 +2,8 @@
 
 Este guia é operacional e evolutivo. Para os simulados atuais, vale prioritariamente o regime do SSA 1 de 2023–2026, com o processo 2025 como espelho principal.
 
+> Este é o resumo curto, para o elaborador. As convenções detalhadas de forma, comando, referência, distratores e revisão estão em `GUIA_ELABORACAO_SSA_UPE.md`, que é o documento de trabalho do coordenador.
+
 ## Uma questão que parece SSA 1 atual
 
 - pertence claramente a uma área e tem disciplina principal identificável;

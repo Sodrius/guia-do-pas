@@ -1,0 +1,64 @@
+﻿fase,ano,dia,numero_no_dia,numero_global,obras,situacao
+SSA1,2017,1,11,11,Auto da Barca do Inferno (Gil Vicente),ok
+SSA1,2017,1,12,12,Antologia (Gregorio de Matos),ok
+SSA1,2018,1,9,9,Antologia (Gregorio de Matos) | Auto da Barca do Inferno (Gil Vicente),ok
+SSA1,2018,1,10,10,Antologia (Gregorio de Matos) | Auto da Barca do Inferno (Gil Vicente),ok
+SSA1,2018,1,12,12,Cartas Chilenas (Gonzaga),ok
+SSA1,2019,1,10,10,Auto da Barca do Inferno (Gil Vicente),ok
+SSA1,2019,1,11,11,Cartas Chilenas (Gonzaga),ok
+SSA1,2019,1,12,12,Cartas Chilenas (Gonzaga),ok
+SSA1,2020,1,11,11,Antologia (Gregorio de Matos),ok
+SSA1,2020,1,12,12,Cartas Chilenas (Gonzaga),ok
+SSA1,2021,1,1,1,Cartas Chilenas (Gonzaga) | Antologia (Gregorio de Matos) | Auto da Barca do Inferno (Gil Vicente),ok
+SSA1,2021,1,5,5,Antologia (Gregorio de Matos) | Terra Papagalli,ok
+SSA1,2021,1,9,9,Cartas Chilenas (Gonzaga),ok
+SSA1,2022,1,1,1,Antologia (Gregorio de Matos),ok
+SSA1,2022,1,2,2,Antologia (Gregorio de Matos),ok
+SSA1,2022,1,3,3,Antologia (Gregorio de Matos),ok
+SSA1,2022,1,4,4,Cartas Chilenas (Gonzaga),ok
+SSA1,2022,1,8,8,Cronistas do Descobrimento,ok
+SSA1,2022,1,10,10,Cartas Chilenas (Gonzaga),ok
+SSA1,2023,1,1,1,O Karaiba (Munduruku) | Cronistas do Descobrimento,ok
+SSA1,2023,1,6,6,Poemas Escolhidos (Gregorio de Matos),ok
+SSA1,2023,1,9,9,Marilia de Dirceu / Cartas Chilenas (Gonzaga),ok
+SSA1,2024,1,13,13,Poemas Escolhidos (Gregorio de Matos),ok
+SSA1,2024,1,16,16,Marilia de Dirceu / Cartas Chilenas (Gonzaga),ok
+SSA1,2025,1,6,6,Marilia de Dirceu / Cartas Chilenas (Gonzaga),ok
+SSA1,2026,1,4,4,O Karaiba (Munduruku),ok
+SSA2,2017,1,9,9,Senhora (Jose de Alencar),ok
+SSA2,2017,1,10,10,Memorias de um Sargento de Milicias,ok
+SSA2,2017,1,11,11,Memorias Postumas de Bras Cubas | O cortico (Aluisio Azevedo),ok
+SSA2,2018,1,10,10,Memorias Postumas de Bras Cubas,ok
+SSA2,2018,1,11,11,Senhora (Jose de Alencar) | O cortico (Aluisio Azevedo),ok
+SSA2,2018,1,12,12,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2019,1,9,9,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2019,1,10,10,Senhora (Jose de Alencar) | Memorias Postumas de Bras Cubas | O cortico (Aluisio Azevedo),ok
+SSA2,2019,1,11,11,Senhora (Jose de Alencar) | Memorias Postumas de Bras Cubas | O cortico (Aluisio Azevedo) | Memorias de um Sargento de Milicias,ok
+SSA2,2020,1,9,9,Senhora (Jose de Alencar),ok
+SSA2,2020,1,10,10,Memorias de um Sargento de Milicias,ok
+SSA2,2020,1,11,11,Memorias Postumas de Bras Cubas | O cortico (Aluisio Azevedo),ok
+SSA2,2020,2,25,70,O cortico (Aluisio Azevedo),ok
+SSA2,2021,1,5,5,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2021,1,6,6,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2021,1,8,8,Memorias Postumas de Bras Cubas,ok
+SSA2,2021,1,11,11,O cortico (Aluisio Azevedo),ok
+SSA2,2022,1,8,8,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2022,1,9,9,Memorias Postumas de Bras Cubas,ok
+SSA2,2022,1,11,11,O cortico (Aluisio Azevedo),ok
+SSA2,2023,1,1,1,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2023,1,2,2,Antologia de poesia brasileira: Romantismo,ok
+SSA2,2023,1,9,9,Senhora (Jose de Alencar),ok
+SSA2,2023,1,10,10,Senhora (Jose de Alencar),ok
+SSA2,2023,1,11,11,Memorias Postumas de Bras Cubas,ok
+SSA2,2023,1,12,12,Senhora (Jose de Alencar),ok
+SSA2,2024,1,1,1,Contos africanos dos paises de lingua portuguesa,ok
+SSA2,2024,1,5,5,Contos africanos dos paises de lingua portuguesa,ok
+SSA2,2024,1,13,13,O cortico (Aluisio Azevedo),ok
+SSA2,2024,1,14,14,O cortico (Aluisio Azevedo) | Ursula (Maria Firmina dos Reis),ok
+SSA2,2024,1,16,16,Dom Casmurro,ok
+SSA2,2026,1,4,4,Ursula (Maria Firmina dos Reis),ok
+SSA2,2026,1,5,5,Ursula (Maria Firmina dos Reis),ok
+SSA2,2026,1,7,7,Dom Casmurro,ok
+SSA2,2026,1,11,11,Senhora (Jose de Alencar) | Memorias Postumas de Bras Cubas,ok
+SSA2,2026,1,14,14,Ursula (Maria Firmina dos Reis),ok
+SSA2,2026,2,,,,prova_escaneada_sem_texto

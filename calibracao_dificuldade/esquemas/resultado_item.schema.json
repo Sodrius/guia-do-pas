@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resultado da calibração de um item",
+  "type": "object",
+  "required": ["item_id", "localizacao", "validade", "nota_editorial", "acerto_previsto", "faixa", "confianca", "selo", "versao_modelo", "versao_fontes"],
+  "properties": {
+    "item_id": {"type": "string"},
+    "localizacao": {"type": "string"},
+    "validade": {"enum": ["valido", "nao_classificavel"]},
+    "nota_editorial": {"type": ["integer", "null"], "minimum": 0, "maximum": 10},
+    "acerto_previsto": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "intervalo_acerto": {
+      "type": ["array", "null"],
+      "items": {"type": "number", "minimum": 0, "maximum": 1},
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "rotulo_acerto": {"type": ["string", "null"]},
+    "faixa": {"type": ["string", "null"]},
+    "confianca": {"enum": ["baixa", "media", "alta", "nao_aplicavel"]},
+    "selo": {"type": "string"},
+    "versao_modelo": {"type": "string"},
+    "versao_fontes": {"type": "string"}
+  }
+}

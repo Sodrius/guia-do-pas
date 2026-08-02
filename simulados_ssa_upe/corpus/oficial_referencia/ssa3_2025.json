@@ -1,0 +1,2220 @@
+{
+  "grupo": "SSA3-2025",
+  "regra_split": "ano inteiro; nenhuma questão deste grupo aparece em outro split",
+  "hashes_fontes": {
+    "SSA3_2025_Prova_Dia1.pdf": "6d6f335459776262f12b7b8d4a718f9bd977725dff796299df5eab287d41837a",
+    "SSA3_2025_Prova_Dia2.pdf": "f8f21a1a9db6ffe31e548820f3113fa9acd8f0d05932bb56d8cd01b66b0719a9"
+  },
+  "status": "extração automática; conferir itens visuais e paginação",
+  "itens": [
+    {
+      "item_id": "SSA3-2025-D1-Q23",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Tras la lectura del infográfico,",
+      "comando": "elija la opción CORRECTA:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15% de la población indígena en el mundo vive en pobreza y la mayoría de estos grupos está en el continente asiático."
+        },
+        {
+          "letra": "B",
+          "texto": "América Latina abarca 800 mil de los 45 millones de los indígenas en el mundo."
+        },
+        {
+          "letra": "C",
+          "texto": "Brasil, Indonesia y México son los países más amenazadores del mundo para la vida indígena."
+        },
+        {
+          "letra": "D",
+          "texto": "Los indígenas están ubicados en 20% del territorio del planeta."
+        },
+        {
+          "letra": "E",
+          "texto": "Hay 5 mil grupos indígenas distribuidos entre 70 países del mundo y esto corresponde a 8% de la población mexicana. Tradução: 1.Ano 2008: O furo 2. Anos 2009 a 2013: O afundamento 3. Ano 2014: Saímos à tona! Comparando a crise econômica ilustrada na sequência de quadros da charge com a crise de 1929, uma evidente"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.eldiario.es/opinion/crisis-espanola-explicada-veraneantes_131_4696689.html. Acesso em: 10 jun. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D1-Q24",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "semelhança sociopolítica é a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "insatisfação com o sistema democrático."
+        },
+        {
+          "letra": "B",
+          "texto": "ascensão de regimes totalitários."
+        },
+        {
+          "letra": "C",
+          "texto": "opção pelo Socialismo Real."
+        },
+        {
+          "letra": "D",
+          "texto": "expansão do modelo parlamentar."
+        },
+        {
+          "letra": "E",
+          "texto": "contenção das ultradireitas."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D1-Q33",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. Em que contexto sociopolítico do Brasil a cena retratada",
+      "comando": "está situada?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Reformas econômicas e industrialização acelerada"
+        },
+        {
+          "letra": "B",
+          "texto": "Crescimento do movimento feminista e luta pela reforma agrária"
+        },
+        {
+          "letra": "C",
+          "texto": "Luta pela anistia e necessidade de eleições diretas"
+        },
+        {
+          "letra": "D",
+          "texto": "Expansão da economia agrária e incentivo ao desenvolvimento rural"
+        },
+        {
+          "letra": "E",
+          "texto": "Emergência de movimentos separatistas e regionalistas Chegada do ex-governador deposto a Recife. Diário de Pernambuco, 17 de setembro de 1979. Considerando a perspectiva do pesquisador Boaventura de Sousa Santos, podemos dizer que o fascismo é"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D1-Q37",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe os mapas a seguir. Disponíveis em: https://bnb.gov.br/web/guest/etene/mapas/indicadores-de-emprego-e-renda.Acesso em: 26 jun. 2024. Eles apresentam dados fundamentais sobre emprego em diferentes setores da economia e possibilitam entender os processos produtivos e seus impactos socioambientais no meio. Podem ser analisados considerando a região de forma homogênea e também a partir das meso e microrregiões dos Estados.",
+      "comando": "Assinale a alternativa que registra CORRETAMENTE a leitura dos mapas.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Eles apresentam o dinamismo econômico de regiões com alta produção agropecuária como os polos Petrolina-Juazeiro e municípios do oeste baiano, como São Desidério."
+        },
+        {
+          "letra": "B",
+          "texto": "Eles destacam o crescimento da oferta de empregos em todo o Estado do Piauí, causado pelos polos de desenvolvimento agrícola e comercial que se distribuem pelo território."
+        },
+        {
+          "letra": "C",
+          "texto": "Eles mostram que a região litorânea tem grande dinamismo no setor industrial e tecnologia de ponta, principalmente nas regiões metropolitanas como as de Recife e Salvador."
+        },
+        {
+          "letra": "D",
+          "texto": "Eles apresentam um vazio de empregos no interior da região, especialmente entre Bahia, Pernambuco e Piauí, originado devido ao clima semiárido e à vegetação xerófila."
+        },
+        {
+          "letra": "E",
+          "texto": "Eles mostram alto nível de desemprego na região dos Vales do São Francisco e do Parnaíba, com origem na falta de políticas públicas para investimento na agricultura e no comércio."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q01",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Jogos do Brasil criam feriadão de 5 dias em cidade da Paraíba Aniversário da emancipação de Sapé coincidiu com as partidas da seleção brasileira na Copa do Catar. A \"folga\" estendida uniu o feriado de aniversário da cidade, com jogos da Seleção Brasileira na Copa do Mundo do Catar e o fim de semana. A cidade de Sapé fica a 40 km de João Pessoa, conforme representado no mapa a seguir, elaborado pelo portal G1. jogos-do-brasil-na-copa.ghtml. Acesso em: 11 jun. 2024. Adaptado. Se, no mapa, a distância entre Sapé e João Pessoa for representada por um segmento medindo ,",
+      "comando": "então qual é a escala utilizada na construção desse mapa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1:40"
+        },
+        {
+          "letra": "B",
+          "texto": "1:8"
+        },
+        {
+          "letra": "C",
+          "texto": "1:50"
+        },
+        {
+          "letra": "D",
+          "texto": "1:5000"
+        },
+        {
+          "letra": "E",
+          "texto": "1:500000 MATEMÁTICA E SUAS TECNOLOGIAS Questões de 01 a 23 SSA – 3ª FASE 2º DIA 4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/pb/paraiba/noticia/2022/12/05/sape-na-pb-tem-feriadao-com-combinacao-de-aniversario-da-cidade-e-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q02",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Quando a Warner Bros. Entertainment, empresa da mídia norte-americana, revelou o logotipo oficial da saga Duna em 2020 (presente na figura a seguir), muitos espectadores do filme ficaram intrigados ao ler “DUNC” em vez de “DUNE” (o original em inglês). Essa aparente confusão gerou uma série de piadas e memes na Internet, na qual o título parecia se transformar em \"DUNC\", levando os fãs a questionarem se haviam entendido mal o nome do filme. RIBEIRO, Giovanna. Não, o filme não se chama DUNC, mas sim Duna. É por isso que a Warner Bros mudou o logotipo do filme de Villeneuve. Adoro Cinema, 2024. Disponível em: https://www.adorocinema.com/noticias/filmes/noticia-1000068228/. Acesso em: 30 maio 2024. Adaptado. A ambiguidade foi causada pela escolha em representar as 4 letras do título em inglês (D, U, N, E) pela mesma forma geométrica. Seguindo a figura, da esquerda para a direita, partindo da letra D, obteve-se o símbolo da letra U por meio de ____(I)____. A partir da letra U, por sua vez, obteve-se a letra N por meio de ____(II)____ e, por fim, a partir da letra N, obteve-se a letra E por meio de ____(III)____. Assinale a alternativa que apresenta as palavras/frases que preenchem CORRETAMENTE as lacunas",
+      "comando": "(I), (II) e (III) do texto, respectivamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(I): uma rotação de 90° no sentido anti-horário; (II): uma reflexão; e (III): uma rotação de 90° no sentido anti-horário."
+        },
+        {
+          "letra": "B",
+          "texto": "(I): uma rotação de 90° no sentido horário; (II): uma reflexão; e (III): uma rotação de 90° no sentido horário."
+        },
+        {
+          "letra": "C",
+          "texto": "(I): uma rotação de 90° no sentido anti-horário; (II): uma reflexão; e (III): uma rotação de 90° no sentido horário."
+        },
+        {
+          "letra": "D",
+          "texto": "(I): uma rotação de 90° no sentido horário; (II): uma reflexão; e (III): uma rotação de 90° no sentido anti-horário."
+        },
+        {
+          "letra": "E",
+          "texto": "(I): uma rotação de 90° no sentido horário; (II): uma rotação de 90° no sentido anti-horário; e (III): uma reflexão."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q03",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A duração da luz solar em Ancara, na Turquia, em horas, no dia do ano, pode ser modelada pela função dada por No domínio dessa função, indica o dia 1º de janeiro, indica o dia 2 de janeiro, e assim por diante, até , que indica o dia 31 de dezembro. STEWART, James. Cálculo. Tradução: Antonio Carlos Moretti, Antonio Carlos Gilli Martins. São Paulo, SP: Cengage, 2010.",
+      "comando": "De acordo com o modelo apresentado, a luz solar atinge duração máxima em Ancara em qual mês do ano?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Maio"
+        },
+        {
+          "letra": "B",
+          "texto": "Junho"
+        },
+        {
+          "letra": "C",
+          "texto": "Julho"
+        },
+        {
+          "letra": "D",
+          "texto": "Agosto"
+        },
+        {
+          "letra": "E",
+          "texto": "Setembro SSA – 3ª FASE 2º DIA 5"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q04",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Imagens de eclipse solar total 'multiplicado' no chão chamam a atenção; ciência explica fenômeno Pequenos círculos, com o centro escuro e as bordas claras, se movimentam pelo chão. Imagens que mostram esse efeito curioso do eclipse solar total na sombra das árvores chamaram a atenção nas redes sociais. O que acontece é que a passagem de luz através das folhas das árvores projeta a imagem do eclipse no chão, agindo como uma \"câmera pinhole\" (na tradução literal do inglês, \"buraco de alfinete\") – semelhante àquele experimento comum nos anos iniciais da escola, feito com uma caixa e um pequeno buraco, para projetar a imagem do outro lado. CASEMIRO, Poliana. Imagens de eclipse solar total 'multiplicado' no chão chamam a atenção; ciência explica fenômeno. G1, 2024. Disponível em: https://g1.globo.com/ciencia/noticia/2024/04/09/ imagens-de-eclipse-solar-total-multiplicado-no-chao-chamam-a- atencao-ciencia-explica-fenomeno.ghtml. Acesso em: 30 maio 2024. O esquema a seguir é uma representação, com base na explicação anterior, fora de escala, na qual é o diâmetro do sol, P é a pinhole, e é o comprimento da imagem projetada por P, com e paralelos. De maneira simplificada, a distância da Terra ao Sol é 107 vezes maior do que o diâmetro do Sol. Qual é, aproximadamente, a medida de",
+      "comando": "?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,22 cm"
+        },
+        {
+          "letra": "B",
+          "texto": "4,67 cm"
+        },
+        {
+          "letra": "C",
+          "texto": "8,43 cm"
+        },
+        {
+          "letra": "D",
+          "texto": "5,35 cm"
+        },
+        {
+          "letra": "E",
+          "texto": "21,4 cm SSA – 3ª FASE 2º DIA 6"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q05",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um motorista de aplicativo, a partir dos dados registrados no decorrer dos anos, tem a informação, gerada pelo próprio aplicativo, de que a probabilidade de atingir o bônus premium no mês em que o time local joga em casa é de 85%. Caso contrário, essa probabilidade cai para 48%. Os noticiários anunciaram que a probabilidade de o time local jogar em casa no mês seguinte, que é condicionada ao seu desempenho na próxima partida, é de 20%. Qual é, então, a probabilidade de esse motorista de aplicativo atingir o bônus premium no próximo",
+      "comando": "mês?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "17,0%"
+        },
+        {
+          "letra": "B",
+          "texto": "38,4%"
+        },
+        {
+          "letra": "C",
+          "texto": "55,4%"
+        },
+        {
+          "letra": "D",
+          "texto": "62,8%"
+        },
+        {
+          "letra": "E",
+          "texto": "85,0%"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q06",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma equipe de técnicos, após um estudo detalhado de um fenômeno periódico, construiu um , com e inteiros não negativos. A função , cujo período é igual a , tem um trecho do seu gráfico representado a seguir. Interessados em conhecer o comportamento desse fenômeno no ponto de abscissa , a equipe calculou corretamente a sua imagem . Qual é, aproximadamente, o valor obtido?",
+      "comando": "Considere .",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,87"
+        },
+        {
+          "letra": "B",
+          "texto": "2,75"
+        },
+        {
+          "letra": "C",
+          "texto": "2,68"
+        },
+        {
+          "letra": "D",
+          "texto": "2,55"
+        },
+        {
+          "letra": "E",
+          "texto": "2,38 SSA – 3ª FASE 2º DIA 7"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q07",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Paulo construiu uma cabana ecológica, erguida totalmente com materiais recicláveis, destinada a atividades de recreação do seu filho, conforme esboço da figura ao lado. Após finalizada, ele verificou que o telhado ficou instável. Para corrigir essa instabilidade, decidiu inserir uma ripa de madeira AH, de comprimento , perpendicular ao segmento BC e conectada em A, conforme o esquema da figura. Sabendo que e ,",
+      "comando": "qual deve ser o comprimento dessa ripa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,9 m"
+        },
+        {
+          "letra": "B",
+          "texto": "1,0 m"
+        },
+        {
+          "letra": "C",
+          "texto": "1,1 m"
+        },
+        {
+          "letra": "D",
+          "texto": "1,2 m"
+        },
+        {
+          "letra": "E",
+          "texto": "1,3 m"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q09",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. O fotógrafo lituano Eugenijus Kavaliauskas foi premiado em um concurso de fotografia da Nikon após apresentar imagens da “verdadeira face” de uma formiga. O concurso, que exibe a arte da fotografia com microscópio, é deste ano, e o retrato do inseto viralizou nas redes sociais. De acordo com o Portal UOL, a cara da formiga foi ampliada cinco vezes sob um microscópio. O resultado é impressionante: o bicho parece ter saído de um filme de terror. Em entrevista ao Insider, Kavaliauskas foi questionado se achava a imagem aterrorizante, ao que respondeu que “não há horrores na natureza”. BRENNER, Saullo. Foto do rosto de uma formiga no microscópio assusta a web: “Monstro”. Metrópoles, 2022. Disponível em: https://www.metropoles.com/sai-do-serio/ta-bombando/rosto-de-formiga-no-microscopio-assusta-a-web-monstro. Acesso em: 11 jun. 2024. A fotografia obtida é uma imagem bidimensional da formiga, que pode ser obtida por homotetia, conforme a figura a seguir, cuja razão entre as medidas lineares da fotografia e da formiga é de cinco para um, de acordo com o texto. Considere que uma dada região da fotografia tem área medindo . Qual é a medida da área dessa mesma região na formiga, em centímetros",
+      "comando": "quadrados?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,09"
+        },
+        {
+          "letra": "B",
+          "texto": "0,25"
+        },
+        {
+          "letra": "C",
+          "texto": "0,45"
+        },
+        {
+          "letra": "D",
+          "texto": "5,63"
+        },
+        {
+          "letra": "E",
+          "texto": "11,25"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q10",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. PE3D: mapeamento digital do território de Pernambuco é liberado ao público; saiba como acessar O Governo de Pernambuco liberou para acesso ao público o Pernambuco Tridimensional (PE3D), primeiro mapeamento digital feito em três dimensões de todo o território do Estado. Os mapas podem ser acessados no site do projeto. O grupo mapeou inteiramente o Estado, com ortofotos e perfilamento a laser, na escala 1:5.000 e, em 17 das cidades, na escala 1:1.000 — que tem maior precisão e menor margem de erro. PE3D: mapeamento digital do território de Pernambuco é liberado ao público; saiba como acessar. Folha de Pernambuco, 2023. SSA – 3ª FASE 2º DIA 9 O trecho de uma estrada de Pernambuco foi mapeado utilizando, entre as duas escalas, a de maior precisão, que resultou no mapa em um segmento de . Todavia, verificou-se que o uso da escala com maior precisão, nesse caso, foi um erro, substituindo-a logo em seguida pela outra opção.",
+      "comando": "Após a mudança de escala, a estrada passou a ter no mapa um comprimento de quantos centímetros?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,3"
+        },
+        {
+          "letra": "B",
+          "texto": "1,6"
+        },
+        {
+          "letra": "C",
+          "texto": "1,8"
+        },
+        {
+          "letra": "D",
+          "texto": "2,1"
+        },
+        {
+          "letra": "E",
+          "texto": "2,4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.folhape.com.br/noticias. Acesso em: 11 jun. 2024."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q11",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A equipe responsável por uma corrida de rua definiu que os corredores percorrerão a via AB, no sentido de A para B, e concluirão o trajeto no ponto C. Para isso, devem decidir a melhor trajetória: seguir em frente até D e, em seguida, entrar na via DC ou seguir em frente apenas até B e entrar na via BC. A fim de auxiliar na decisão, calcularam corretamente a razão entre as medidas dos segmentos BC e DC, com o intuito de determinar quantas vezes um percurso é maior do que o outro.",
+      "comando": "Qual é o valor dessa razão?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": ""
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q12",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No projeto de um engenheiro, a circunferência de equação intercepta os eixos e nos pontos A e B de coordenadas não negativas, respectivamente. É do interesse desse engenheiro determinar a equação da reta secante a essa circunferência que passa pelos pontos A e B.",
+      "comando": "Qual é a equação dessa reta?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA – 3ª FASE 2º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q13",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O reality show Além do Peso, veiculado pela rede Record de televisão entre os anos de 2013 e 2015, unia um grupo de pessoas que tinham o interesse em emagrecer e estabelecer um novo estilo de vida. Toda semana ocorria uma pesagem eliminatória: era necessário reduzir pelo menos 1% da massa da semana anterior para não ser eliminado do reality. Chamemos de o tempo máximo, em semanas, para que um participante reduza em 20% a sua massa, sem ser eliminado do reality.",
+      "comando": "Qual equação permite calcular corretamente o valor de ?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": ""
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q14",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um pedreiro colocará uma fita ligando os pontos A e B nas duas paredes perpendiculares conforme a figura a seguir.",
+      "comando": "Qual é a medida do comprimento AB dessa fita?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 m"
+        },
+        {
+          "letra": "B",
+          "texto": "9 m"
+        },
+        {
+          "letra": "C",
+          "texto": "10 m"
+        },
+        {
+          "letra": "D",
+          "texto": "11 m"
+        },
+        {
+          "letra": "E",
+          "texto": "12 m SSA – 3ª FASE 2º DIA 11"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q15",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um programador representou, por meio do fluxograma a seguir, um algoritmo que associa a cada valor real não negativo um valor .",
+      "comando": "Qual dos seguintes gráficos representa adequadamente os resultados desse algoritmo para ?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA – 3ª FASE 2º DIA 12 Utilize as informações a seguir para resolver as questões 16 e 17. Chamamos de deserto qualquer região estéril que sustente poucas formas de vida. O quadro a seguir apresenta as áreas de cinco dos maiores desertos do mundo, com as suas áreas medidas em milhares de quilômetros quadrados. Deserto Patagônia (América do Sul) Saara (África) Arábia (Ásia) Gobi (Ásia) Grande Vitória (Oceania) Área 673 8 600 2 330 1 166 647"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q16",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em notação científica, quantos quilômetros quadrados o deserto do Saara tem a mais do que o",
+      "comando": "deserto Gobi?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7,4 × 106 km2"
+        },
+        {
+          "letra": "B",
+          "texto": "9,8 × 105 km2"
+        },
+        {
+          "letra": "C",
+          "texto": "6,3 × 105 km2"
+        },
+        {
+          "letra": "D",
+          "texto": "3,4 × 106 km2"
+        },
+        {
+          "letra": "E",
+          "texto": "1,5 × 106 km2"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q17",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Como podemos observar, de acordo com as informações anteriores, o deserto do Saara é mesmo o maior deserto do mundo. Então, vamos imaginar que os desertos da Patagônia, Arábia, Gobi e Grande Vitória serão, cada um deles, assentados sobre o deserto do Saara.",
+      "comando": "Se isso fosse possível, quanto por cento, aproximadamente, de deserto ainda sobraria no Saara?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60%"
+        },
+        {
+          "letra": "B",
+          "texto": "56%"
+        },
+        {
+          "letra": "C",
+          "texto": "48%"
+        },
+        {
+          "letra": "D",
+          "texto": "44%"
+        },
+        {
+          "letra": "E",
+          "texto": "32%"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q18",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Paulo está fazendo dobraduras em uma folha retangular de papel com 6 cm de comprimento e 4 cm de largura. Ele dobra um dos vértices do retângulo para o interior do quadrilátero, formando um ângulo x, conforme a figura a seguir.",
+      "comando": "Qual é a medida do segmento y obtido após a dobra, em função de x?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA – 3ª FASE 2º DIA 13"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q19",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O sonho de um jovem casal é ter três filhos, podendo ser uma menina e dois meninos, nessa ordem de nascimento, ou um menino e duas meninas, também nessa ordem, uma vez que a ordem de nascimento determinará os nomes que eles vão dar aos filhos.",
+      "comando": "Qual é a probabilidade de o sonho do jovem casal ser realizado?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "75%"
+        },
+        {
+          "letra": "B",
+          "texto": "50%"
+        },
+        {
+          "letra": "C",
+          "texto": "25%"
+        },
+        {
+          "letra": "D",
+          "texto": "20%"
+        },
+        {
+          "letra": "E",
+          "texto": "10%"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q20",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em 1802, Joseph Gay-Lussac verificou que, se a temperatura fosse medida pela escala Kelvin, a pressão (P) e a temperatura (T) apresentariam variação proporcional. Da mesma forma, à temperatura constante, o volume (V) ocupado pelo gás é inversamente proporcional à pressão exercida. Relacionando essas três variáveis matematicamente, obtemos uma relação denominada equação geral dos gases: em que e indicam as condições iniciais de pressão, volume e temperatura do gás, e e indicam as condições de pressão, volume e temperatura do mesmo gás, após ser submetido a algum tipo de transformação. USBERCO, João; SALVADOR, Edgard. Química – volume único. 5. ed. São Paulo: Saraiva, 2002. Adaptado. Após ser submetido a um aumento de pressão, um gás passa a ter o dobro da pressão inicial enquanto a temperatura cai para um quarto da inicial.",
+      "comando": "O novo volume do gás é igual a quanto por cento do seu volume inicial ?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50%"
+        },
+        {
+          "letra": "B",
+          "texto": "42%"
+        },
+        {
+          "letra": "C",
+          "texto": "30%"
+        },
+        {
+          "letra": "D",
+          "texto": "12,5%"
+        },
+        {
+          "letra": "E",
+          "texto": "10% SSA – 3ª FASE 2º DIA 14"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q21",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o gráfico a seguir, no qual consta a participação das Grandes Regiões e Unidades da Federação na produção de cereais, leguminosas e oleaginosas, em março de 2019, de acordo com o IBGE. noticias/releases/24196-em-marco-ibge-preve-alta-de-1-6-na-safra-de-graos-de-2019. Acesso em: 13 abr. 2019. Sabe-se que a região Nordeste contribui com uma produção de perto de 20 milhões de toneladas no período considerado. Portanto, é correto afirmar que, nesse mesmo período, a produção da região Sul,",
+      "comando": "em toneladas, ficou em torno de quanto?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "81,7 milhões"
+        },
+        {
+          "letra": "B",
+          "texto": "88 milhões"
+        },
+        {
+          "letra": "C",
+          "texto": "89 milhões"
+        },
+        {
+          "letra": "D",
+          "texto": "95 milhões"
+        },
+        {
+          "letra": "E",
+          "texto": "98 milhões SSA – 3ª FASE 2º DIA 15"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q22",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Sr. Lucas, dono de uma loja de automóveis novos e usados, comprou um Fiesta 2013 no final da tarde do sábado. Ele, o Sr. Lucas, acresceu 20% no valor de compra do carro e o colocou na vitrine da loja com o seu valor de venda. Na segunda-feira, logo cedo, um de seus vendedores chamado Zé Luiz, que sabia que o Sr. Lucas tinha acrescido 20%, olhou para o cartaz de apresentação do veículo e, depois de visualizar o preço de venda do Fiesta, fez a si próprio o seguinte questionamento: Que conta eu devo fazer para saber o valor de compra desse veículo adquirido pelo meu patrão? Sendo V reais o valor de venda do Fiesta, Zé Luiz poderia ter feito qual operação para encontrar o",
+      "comando": "valor aproximado de compra desse veículo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6×V÷5"
+        },
+        {
+          "letra": "B",
+          "texto": "5×V÷6"
+        },
+        {
+          "letra": "C",
+          "texto": "2×V÷3"
+        },
+        {
+          "letra": "D",
+          "texto": "3×V÷2"
+        },
+        {
+          "letra": "E",
+          "texto": "12×V÷5"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q23",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Jairo, de altura H, no mesmo ângulo de visão, mirou o topo do edifício de altura 26,8 m e, também, o poste de 11,80 m de altura (veja a figura).",
+      "comando": "Qual é a medida da altura H de Jairo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,60 m"
+        },
+        {
+          "letra": "B",
+          "texto": "1,65 m"
+        },
+        {
+          "letra": "C",
+          "texto": "1,70 m"
+        },
+        {
+          "letra": "D",
+          "texto": "1,75 m"
+        },
+        {
+          "letra": "E",
+          "texto": "1,80 m H 20 m 11,80 m 30 m 26,8 m SSA – 3ª FASE 2º DIA 16"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q24",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na charge a seguir, após refletir sobre a pergunta, o vovô João enumerou algumas características comuns possíveis de serem herdadas pelo seu neto Lucas. Acesso em: 13 jun. 2024.",
+      "comando": "Os quadrinhos 3 e 4 apresentam, respectivamente, heranças do tipo",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autossômica, caracterizada pela ação dos genes dominantes ao se expressarem, e ligada ao Y, apresentando expressão distinta para homens e mulheres."
+        },
+        {
+          "letra": "B",
+          "texto": "monogênica, exibindo dois pares de alelos para cada característica em locos iguais, e holândrica, com genes se expressando em ambos o sexos."
+        },
+        {
+          "letra": "C",
+          "texto": "poligênica, induzida pelos inúmeros genes na manifestação do genótipo, e ligada ao Sexo, por causa do alelo para a característica estar no cromossomo X."
+        },
+        {
+          "letra": "D",
+          "texto": "qualitativa, por causa do estilo de vida do indivíduo, e limitada pelo Sexo, por estar no DNA mitocondrial paterno."
+        },
+        {
+          "letra": "E",
+          "texto": "quantitativa, com ação de genes e fatores ambientais na manifestação do fenótipo, e influenciada pelo Sexo, devido aos hormônios do indivíduo. 1 2 3 4 Nas questões com respostas numéricas, considere o módulo da aceleração da gravidade como g = 10,0 m/s2, raio da Terra R = 6,4 x 103 km, densidade da água ρ = 1,0 g/cm3, o módulo da carga do elétron como e = 1,6 x 10−19 C, massa do próton mp = 1,7 x 10−27 kg, massa do elétron me = 9,1 x 10−31 kg, o número π = 3, constante de Planck h = 6,6 x 10−34 Js ou 4,14 x 10 −15 eVs e a velocidade da luz como c = 3 x 108 m/s. CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS Questões de 24 a 50 SSA – 3ª FASE 2º DIA 17 N H N CH3 C H3 CH3 O H CH3 NH CH3 e N H N CH3 C H3 CH3 O H e CH3 NH N N N N O O CH3 CH3 N H N CH3 C H3 CH3 O H OH N H CH3 CH3 e CH3 NH CH3 OH N H CH3 CH3 e OH N H CH3 CH3 e CH3 NH N N N N O O CH3 CH3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://sme.goiania.go.gov.br/conexaoescola/eaja/educacao-fisica-mendel-e-as-origens-da-genetica/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q25",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em ano de Jogos Olímpicos, é comum o debate sobre o uso de drogas para melhorar o desempenho atlético. Esse é um problema de ordem pública, que atinge vários segmentos da sociedade. Na Segunda Guerra Mundial, as tropas alemãs e aliadas usaram metanfetamina, que é uma amina secundária que apresenta apenas um centroestereogênico, para manter os soldados ativos por dias e alcançarem seus objetivos. Em 2015, os ataques terroristas, na casa de shows Bataclan (Paris) e na Tunísia, foram executados por pessoas sob efeito de fenetina, que é uma amina oxigenada com um carbono quiral. No esporte, há relatos de uso de esteroide anabolizante, como o do caso de Ben Johnson, nos Jogos de 1988, e de inibidores de fome, como a efedrina, um composto quiral contendo as funções amina e álcool, que foi encontrada no exame de Maradona, na Copa do Mundo de 1994. Com base nas informações apresentadas, assinale a alternativa que apresenta CORRETAMENTE as estruturas dos compostos usados pelos soldados, na Segunda Guerra, e por Maradona, na Copa de 1994,",
+      "comando": "respectivamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA – 3ª FASE 2º DIA 18"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q26",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Acerca do processo da formação do Sistema Solar, a teoria aceita atualmente é a Teoria da Nebulosa Solar, que propõe que o Sistema Solar se formou há cerca de 4,6 bilhões de anos quando o material interestelar (formado por poeira e gás, composto principalmente de elementos leves) de um braço espiral da Via Láctea se condensou e entrou em colapso, e, por influência da força de gravitação, esse material se concentrou num disco em movimento rotacional, tendo ao centro o Sol e orbitando ao seu redor vários planetas, satélites, asteroides, cometas, etc. A nebulosa giratória coletou a grande maioria do material em seu centro, razão pela qual o Sol representa mais de 99% da massa do nosso Sistema Solar.",
+      "comando": "Assinale a afirmativa CORRETA sobre as evidências favoráveis à Teoria da Nebulosa Solar.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os planetas que compõem o Sistema Solar realizam órbitas em sentidos opostos e realizadas quase no mesmo plano."
+        },
+        {
+          "letra": "B",
+          "texto": "A maioria do material da nebulosa foi atraído para o centro, formando o Sol e os planetas gasosos próximos ao centro, ao passo que os planetas mais densos ficaram mais afastados."
+        },
+        {
+          "letra": "C",
+          "texto": "Júpiter e Saturno têm luas, que podem ter se originado de discos ao redor de cada planeta gigante da mesma forma que os planetas se formaram a partir do disco ao redor do Sol."
+        },
+        {
+          "letra": "D",
+          "texto": "Sugestão de existência de água fora do planeta Terra, inclusive na forma líquida, conforme é apontado por evidências como a da lua Europa na forma de vasto oceano subterrâneo."
+        },
+        {
+          "letra": "E",
+          "texto": "Datação de rochas e meteoritos por meio do decaimento de elementos radioativos apontam que a Terra e o Sistema Solar têm cerca de 13,8 bilhões de anos."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q28",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe o quadro a seguir, que apresenta compostos orgânicos presentes majoritariamente nos óleos essenciais de cinco especiarias. O objetivo é escolher um desses óleos para compor um produto a ser empregado como desodorizador sanitário. É importante que a substância selecionada seja aquela mais volátil. I II III IV V Considerando que a volatilidade de compostos orgânicos é afetada pela sua massa molar, pela polaridade e pelas interações intermoleculares que podem fazer, assinale a alternativa que apresenta",
+      "comando": "CORRETAMENTE o composto indicado para ser usado como desodorizador sanitário.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I"
+        },
+        {
+          "letra": "B",
+          "texto": "II"
+        },
+        {
+          "letra": "C",
+          "texto": "III"
+        },
+        {
+          "letra": "D",
+          "texto": "IV"
+        },
+        {
+          "letra": "E",
+          "texto": "V"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q29",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma pesquisa apresentada em 2019 pela Fundação Fiocruz revelou que mais da metade das amostras de cabelo de indígenas yanomamis, entre adultos e crianças na região denominada Maturacá no Amazonas, estavam com concentrações de mercúrio acima do limite estabelecido pela Organização Mundial da Saúde (OMS), que é de 2 microgramas por grama. Isso se torna ameaçador, principalmente para 80% das crianças que se apresentavam desnutridas nas aldeias estudadas. Os pesquisadores apontaram uma relação entre fonte de contaminação, processo e efeitos sobre a saúde humana.",
+      "comando": "Assinale a alternativa que registra CORRETAMENTE essa associação.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O esgoto é a causa da eutrofização nos corpos d’água acarretando problemas gastrointestinais nas pessoas."
+        },
+        {
+          "letra": "B",
+          "texto": "Os efluentes atmosféricos da indústria petroquímica causam a bioacumulação nos organismos, trazendo problemas respiratórios às pessoas."
+        },
+        {
+          "letra": "C",
+          "texto": "Fertilizantes usados na agricultura são lixiviados para os rios, causando a queda de cabelos e enfraquecimento dos dentes."
+        },
+        {
+          "letra": "D",
+          "texto": "Fezes de animais de pastagem, como gado, contaminam o lençol freático causando câncer de pele nas pessoas."
+        },
+        {
+          "letra": "E",
+          "texto": "O garimpo contamina a água, gerando a biomagnificação ao longo da cadeia trófica, causando sérios danos ao sistema nervoso. O H O O OH O O H O SSA – 3ª FASE 2º DIA 20 N O CH3 OH O2N CH3 CH3 C H3 N O CH3 F OH O2N N O CH3 OH O2N O2N N O CH3 OH O2N C H3 N O CH3 OH O2N CH3 C H3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q30",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Muitos programas de restauração e manejo florestal levam em consideração a presença da fauna nos remanescentes de florestas, levando em conta o chamado Efeito de Borda, que consiste na fragmentação dos ambientes, promovendo modificações nos fatores abióticos e bióticos que regulam o ecossistema. É importante que nessas áreas se observe o comportamento das espécies de aves e mamíferos e sua relação com as árvores, principalmente a importância da fauna na dispersão de",
+      "comando": "sementes. A relação mais estudada para essa finalidade é a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "genocoria."
+        },
+        {
+          "letra": "B",
+          "texto": "botanocoria."
+        },
+        {
+          "letra": "C",
+          "texto": "hidrocória."
+        },
+        {
+          "letra": "D",
+          "texto": "zoocoria."
+        },
+        {
+          "letra": "E",
+          "texto": "anemocoria."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q31",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No desenvolvimento de novos fármacos, é importante entender o efeito de grupos substituintes sobre a atividade farmacológica da substância. Nesse sentido, consideram-se aspectos como o volume do substituinte e a sua capacidade de retirar ou aumentar a densidade eletrônica. A estrutura apresentada ao lado é de um conjunto de substâncias com potencial para uso como quimioterápico para diferentes tipos de câncer. Sabe-se que grupos substituintes R, que são volumosos e retiradores de elétrons, aumentam a atividade quimioterápica e diminuem os efeitos colaterais do candidato a fármaco. Considerando apenas as informações apresentadas, assinale a alternativa que apresenta",
+      "comando": "CORRETAMENTE o candidato a quimioterápico mais promissor.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "N O CH3 R OH O2N SSA – 3ª FASE 2º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q32",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Danos severos em maquinários podem ocorrer quando vibrações críticas não são identificadas e sanadas. Uma máquina industrial de massa m = 120 kg vibra ao longo de um eixo x horizontal cuja vibração é modelada pela equação x(t) = 4sen(2πt + π/5), com x em milímetros e t em segundos.",
+      "comando": "Então, para reduzir sua frequência de oscilação para 40 rpm, podemos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "diminuir seu peso para 90 kg."
+        },
+        {
+          "letra": "B",
+          "texto": "diminuir seu peso para 30 kg."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar seu peso em 150 kg."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar seu peso em 270 kg."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar seu peso para 320 kg."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q33",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os filtros de ar eletrostáticos usam campos elétricos para remover partículas de poeira, fuligem e cinzas do ar filtrado. O filtro eletrostático fornece uma carga negativa a cada partícula de sujeira, que depois é coletada em uma superfície carregada positivamente. A figura a seguir ilustra um esquema simplificado de funcionamento de um filtro eletrostático de campo elétrico vertical constante e igual a E = 104 N/C. Efeitos gravitacionais sobre partículas de sujeira são desprezíveis. Considere apenas as interações eletrostáticas da partícula e o campo elétrico do filtro. Sabendo que o ar passa pelo filtro em 1 segundo, estime a menor relação entre carga e massa para uma partícula que entra na extremidade",
+      "comando": "inferior do filtro ficar retida.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "– 1 x 10−8 C/g"
+        },
+        {
+          "letra": "B",
+          "texto": "– 2 x 10−5 C/g"
+        },
+        {
+          "letra": "C",
+          "texto": "+ 1 x 10−4 C/g"
+        },
+        {
+          "letra": "D",
+          "texto": "– 1 x 10−4 C/g"
+        },
+        {
+          "letra": "E",
+          "texto": "+ 1 x 10−8 C/g"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q34",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Você sabia que o Recife é uma das cidades mais vulneráveis às mudanças climáticas no mundo? Segundo o Painel Intergovernamental sobre Mudanças Climáticas (IPCC), a capital pernambucana é a 16ª cidade mais vulnerável frente aos eventos climáticos extremos e à elevação do nível do mar, devido às características naturais da cidade, às alterações antrópicas e às questões sociais.",
+      "comando": "Cientistas apontam como responsáveis pela situação os seguintes indicadores:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "presença de morros no entorno da planície fluviomarinha, aterros sobre mangues e moradias de baixa renda em áreas de risco."
+        },
+        {
+          "letra": "B",
+          "texto": "vasta área de mangues, bairros abaixo do nível do mar e adensamento populacional na linha de praia."
+        },
+        {
+          "letra": "C",
+          "texto": "região costeira exposta às ações de ondas, falta de saneamento básico e verticalização dos bairros nobres da cidade."
+        },
+        {
+          "letra": "D",
+          "texto": "alta taxa pluviométrica no verão, erosão costeira acelerada pela ocupação da linha de praia e transporte público ineficiente."
+        },
+        {
+          "letra": "E",
+          "texto": "região recortada por rios e canais, disposição inadequada dos resíduos sólidos e maior densidade de população de baixa renda em áreas abaixo do nível do mar. SSA – 3ª FASE 2º DIA 22 O O H CH3 NH2 OH O N H2 O H NH2 O H O SH O H O NH2 S S N H2 OH O O O H NH2"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q35",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um comerciante resolveu patrocinar uma competição de futsal, dispondo-se a custear as medalhas que seriam dadas aos atletas da equipe campeã do torneio. Ele teria que comprar 10 (dez) medalhas. Na verdade, as medalhas douradas são produzidas com aço inoxidável e “banhadas” com uma camada de 1,0 g de cromo, que é eletrodepositado usando uma célula com corrente igual a 10 A e solução de íons cromo III (Cr3+). Então, o comerciante perguntou ao funcionário da empresa responsável pela confecção das medalhas qual era o tempo necessário para “banhar” as medalhas de que ele precisava. Assinale a alternativa que apresenta CORRETAMENTE o tempo aproximado para fazer a eletrodeposição, em etapa única.",
+      "comando": "Dados: massas molares (g/mol): Cr = 52. Constante de Faraday = 96500 C/mol",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 h"
+        },
+        {
+          "letra": "B",
+          "texto": "1,5 h"
+        },
+        {
+          "letra": "C",
+          "texto": "2,0 h"
+        },
+        {
+          "letra": "D",
+          "texto": "3,0 h"
+        },
+        {
+          "letra": "E",
+          "texto": "3,5 h"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q36",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O aspecto físico dos cabelos, entre outras coisas, está intimamente relacionado à composição de aminoácidos. Por exemplo, cabelos de pessoas de origem africana, geralmente, são encaracolados, tendo maior elipticidade que cabelos de pessoas de outros grupos étnicos, como os asiáticos e caucasianos. Isso se dá por conta da maior presença de pontes de dissulfeto observada nos cabelos de pessoas afrodescendentes. No processo de alisamento, essas pontes de dissulfeto são quebradas, em meio alcalino e sob aquecimento. Assinale a alternativa que apresenta CORRETAMENTE o aminoácido que é responsável pela ondulação observada em cabelos de afrodescendentes e que tem sua estrutura química modificada",
+      "comando": "durante o processo de alisamento do cabelo.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA – 3ª FASE 2º DIA 23"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q37",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. Filho do cantor Zé Vaqueiro morre aos 11 meses; bebê tinha síndrome rara. Arthur nasceu em julho de 2023 e foi diagnosticado com a Síndrome de Patau, que resulta em várias anomalias físicas, como fenda labial/palatina, dedos extras e baixo tônus muscular. Também afeta órgãos internos levando a dificuldades alimentares e insuficiência cardíaca. Nas redes sociais, cantor e esposa agradeceram o apoio e as orações do público. Acesso em: 15 jul. 2024. Adaptado. Observe, a seguir, um cariótipo masculino da Síndrome de Patau. Com base no texto e na imagem, é CORRETO afirmar que a alteração cromossômica Síndrome de",
+      "comando": "Patau é uma",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "alteração estrutural por duplicação de informação genética."
+        },
+        {
+          "letra": "B",
+          "texto": "mutação gênica apresentando cariótipo 2n= 46, XY."
+        },
+        {
+          "letra": "C",
+          "texto": "trissomia (2n +1) de um cromossomo sexual."
+        },
+        {
+          "letra": "D",
+          "texto": "aneuploidia por acréscimo de um autossomo."
+        },
+        {
+          "letra": "E",
+          "texto": "triploidia do cromossomo 13."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/ce/ceara/noticia/2024/07/09/filho-de-ze-vaqueiro-que-tinha-sindrome-rara-morre-aos-11-meses.ghtml.",
+        "https://wellcomecollection.org/works/vcum4sv6. Acesso em: 16 Set. 2024. Adaptada."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q38",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A indução eletromagnética é um fenômeno presente no cotidiano, por exemplo, em fogões por indução, carregadores de celular por indução e freios magnéticos. A manifestação do fenômeno pode ser realizada quando é introduzido um dos polos de um ímã na forma de uma barra no interior de um",
+      "comando": "solenoide em circuito aberto. Nesse processo, é desenvolvido(a) um(a)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corrente elétrica contínua que percorre o solenoide."
+        },
+        {
+          "letra": "B",
+          "texto": "campo magnético induzido e perpendicular ao eixo do solenoide."
+        },
+        {
+          "letra": "C",
+          "texto": "campo magnético induzido paralelo ao eixo do solenoide."
+        },
+        {
+          "letra": "D",
+          "texto": "diferença de potencial entre os terminais do solenoide."
+        },
+        {
+          "letra": "E",
+          "texto": "corrente elétrica alternada que circula pelo solenoide. SSA – 3ª FASE 2º DIA 24"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q39",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Para investigar mais a fundo os detalhes da física de partículas de altas energias, a próxima geração de aceleradores de partícula conta com o projeto do Colisor Linear Internacional para providenciar colisões mais energéticas entre feixes de elétrons e pósitrons (pósitron é uma partícula subatômica com mesma massa do elétron e carga elétrica oposta à do elétron). O projeto do Colisor é composto por dois aceleradores lineares de 11,3 km de comprimento que permitirão acelerar um elétron a uma energia cinética de 250 GeV e atingir um pósitron com mesma energia movendo-se na direção oposta. Em quanto segundos, aproximadamente, um elétron com energia total igual a 4 milionésimos da energia alcançada pelo acelerador percorreria uma distância equivalente ao comprimento da linha do",
+      "comando": "equador da Terra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,064"
+        },
+        {
+          "letra": "B",
+          "texto": "0,15"
+        },
+        {
+          "letra": "C",
+          "texto": "0,32"
+        },
+        {
+          "letra": "D",
+          "texto": "0,51"
+        },
+        {
+          "letra": "E",
+          "texto": "0,84"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Scientific American Brasil nº 70, março de 2008. Acesso em: 06 set. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q40",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A ciência tem conseguido desenvolver tecnologias para recuperar os ambientes recifais, por meio da coleta de fragmentos de colônias de corais pétreos que se desprenderam e foram encontrados soltos no fundo do mar, e, após serem examinados, são colocados em berçários. São, então, levados para laboratório, onde são estimulados a se desenvolverem. Após alguns meses, e certificado que estão saudáveis, retornam para as áreas degradadas. A capacidade dos cnidários de absorver carbonato de cálcio da água do mar favorece a reintrodução de algumas espécies nas áreas",
+      "comando": "degradadas, devido à",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proliferação de zooxantelas em simbiose com outros organismos."
+        },
+        {
+          "letra": "B",
+          "texto": "sedimentação das colônias em substratos duros."
+        },
+        {
+          "letra": "C",
+          "texto": "produção de defesas contra predadores."
+        },
+        {
+          "letra": "D",
+          "texto": "modificação das características físico-químicas da água do mar."
+        },
+        {
+          "letra": "E",
+          "texto": "atração de organismos simbiontes no processo de sucessão ecológica."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q41",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os estudantes de uma turma de robótica foram desafiados a construir uma bateria cuja diferença de potencial elétrico fosse maior que 1,00 V e menor que 1,50 V, usando uma solução 0,5 M de sulfato de cobre II (CuSO4) e uma das soluções disponíveis no laboratório da escola (ver tabela). Além das soluções aquosas, eles dispõem de barras metálicas de cada um dos metais citados. Dados: Potencial padrão de redução do Cu2+ é igual a +0,34 V Assinale a alternativa que apresenta CORRETAMENTE a solução que atende ao desafio",
+      "comando": "apresentado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I"
+        },
+        {
+          "letra": "B",
+          "texto": "II"
+        },
+        {
+          "letra": "C",
+          "texto": "III"
+        },
+        {
+          "letra": "D",
+          "texto": "IV"
+        },
+        {
+          "letra": "E",
+          "texto": "V SSA – 3ª FASE 2º DIA 25"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q42",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O poliacrilato de sódio é uma importante substância orgânica em aplicações na sociedade, pois é capaz de absorver água na proporção de 200 a 300 vezes a sua massa. Determinada indústria química adquiriu uma considerável quantidade de propileno e pretende utilizá-lo na produção do superabsorvente. Para isso, inicialmente converte o hidrocarboneto em ácido acrílico, para, em seguida, transformá-lo em ácido poliacrílico. Por fim, o produto é tratado com soda cáustica, resultando em substância de interesse comercial. Assinale a alternativa que apresenta, na ordem CORRETA, as reações orgânicas realizadas pela",
+      "comando": "indústria.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Oxidação branda, polimerização e saponificação."
+        },
+        {
+          "letra": "B",
+          "texto": "Oxidação energética, ácido-base e eliminação."
+        },
+        {
+          "letra": "C",
+          "texto": "Oxidação energética, polimerização e ácido-base."
+        },
+        {
+          "letra": "D",
+          "texto": "Ácido-Base, oxidação energética e polimerização."
+        },
+        {
+          "letra": "E",
+          "texto": "Polimierização, hidrólise e saponificação."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q43",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em uma gincana, foi dado o seguinte texto sobre o tema Aids para análise de cinco grupos. Inicialmente a epidemia de Aids atingiu sobretudo homens homossexuais. Eles eram vistos como “grupo de risco”, mesmo depois que a doença alcançou heterossexuais e se comprovaram outras vias de transmissão além da sexual, como a sanguínea. Depois que uma pessoa contrai o retrovírus HIV, leva cerca de oito anos para aparecerem os sintomas. Dá tempo para fazer o diagnóstico, iniciar o tratamento e permitir ao paciente ficar com carga viral indetectável. Mas o Brasil ainda enfrenta obstáculos, causados especialmente pelas desigualdades, que impedem que pessoas e grupos em situação de vulnerabilidade tenham pleno acesso aos recursos de prevenção e tratamento do HIV. Assim, nosso país terá de reforçar a atenção com os grupos ainda pouco atendidos se quiser atingir a meta “95-95-95” estabelecida pelo Programa Mundial de Aids das Nações Unidas (Unaids) para 2030 – diagnosticar 95% das pessoas soropositivas, tratar 95% delas com antirretrovirais e atingir carga viral indetectável em 95% das pessoas em tratamento. Até o momento atingiu 88-83-95, respectivamente. Hoje, o controle da doença não é mais questão de tecnologia, mas de cidadania e respeito aos direitos humanos. Cada grupo trouxe um pensamento evolucionista sobre a compreensão do HIV. Assinale a alternativa que registra o grupo que apresentou argumentos CORRETOS. GRUPO",
+      "comando": "PENSAMENTO",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "G1 A seleção viral pode ocorrer quando há diferenças entre as linhagens em sua capacidade de sobreviver e se reproduzir no interior de um determinado hospedeiro. Outro nível de seleção acontece pela capacidade de se deslocar de um hospedeiro para outro, pois as de fácil transmissão se tornarão mais comuns, e as outras terminarão desaparecendo."
+        },
+        {
+          "letra": "B",
+          "texto": "G2 A letalidade da infecção pelo HIV é devida às características que predispõem as populações de HIV a matarem seus hospedeiros, como a lenta replicação do DNA viral, o escape do sistema imune e a manutenção de pequenas populações que, também, fortalecem sua capacidade de colonização do hospedeiro."
+        },
+        {
+          "letra": "C",
+          "texto": "G3 Um único genoma humano de referência, para triagem de indivíduos suscetíveis ao HIV, é suficiente para a representatividade da diversidade na população humana, afetando positivamente a descoberta de variantes, estudos de associação gene-doença e a precisão das análises genéticas usadas para nossa espécie."
+        },
+        {
+          "letra": "D",
+          "texto": "G4 Por meio da rede de atendimento do SUS, preservativos, medicamentos e testes diagnósticos do retrovírus HIV chegaram à população, alterando o impacto ambiental/populacional em humanos e driblando a seleção artificial. Mas, se pessoas suscetíveis ao HIV morrerem em taxas mais altas do que os resistentes, a composição genética da população irá estabilizar."
+        },
+        {
+          "letra": "E",
+          "texto": "G5 Existe uma enorme diversidade étnico-cultural-sexual humana, que pode se refletir em racismo. As populações periféricas, negras e de menor renda e escolaridade são as mais afetadas pelo HIV. Homens e mulheres cis figuram no extremo da vulnerabilidade social e econômica. Grávidas e crianças recebem ampla cobertura do SUS, minimizando os riscos do HIV. SSA – 3ª FASE 2º DIA 26"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://revistapesquisa.fapesp.br/aids-uma-epidemia-que-nao-terminou/. Acesso em 19 jun. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q44",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O aumento da frota global de carros elétricos, que deverá representar 16% do total de automóveis em circulação no planeta em 2030, está gerando uma corrida na pesquisa e no desenvolvimento de novas baterias, a fonte de energia desses veículos. As baterias de lítio-íon permitem que os motoristas rodem em média 250 quilômetros sem necessidade de recarga. O ideal é que esse patamar seja duplicado, equiparando os veículos elétricos à autonomia dos carros movidos a combustíveis fósseis e etanol. Mesmo assim, os modelos mais avançados ainda estão longe de ter a mesma densidade de energia do etanol ou da gasolina. Enquanto as células de lítio armazenam cerca de 690 Wh por litro, 1 litro de etanol hidratado tem aproximadamente 6000 Wh, e 1 litro de gasolina comum, cerca de 9000 Wh. A eficiência de conversão de energia da bateria para as rodas do carro elétrico é da ordem de 90%. Já a eficiência de conversão energética da gasolina e do etanol é muito menor, da ordem de 20%. Considerando as informações do texto, um modelo de carro movido a gasolina, equipado com um tanque de combustível de 50 litros, em sua versão elétrica com a mesma autonomia de sua versão à",
+      "comando": "combustão, deve reservar um volume para baterias de lítio-íon de aproximadamente quanto?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 litros"
+        },
+        {
+          "letra": "B",
+          "texto": "32 litros"
+        },
+        {
+          "letra": "C",
+          "texto": "69 litros"
+        },
+        {
+          "letra": "D",
+          "texto": "118 litros"
+        },
+        {
+          "letra": "E",
+          "texto": "145 litros"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://revistapesquisa.fapesp.br. Acesso em: 2 jul. 2024. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q45",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto e analise a figura sobre causas e consequências do degelo do Permafrost. Um dos maiores desafios da humanidade é reduzir a produção de gases que estão superaquecendo a atmosfera (1). O permafrost (2) é um solo permanentemente congelado composto por terra, sedimentos e rochas. Atualmente, está derretendo e revelando fósseis do Pleistoceno, liberando vírus e bactérias (3). Como agravante, temos os microplásticos (3) levados pelas correntes marítimas globais até o Ártico. O degelo ocasiona emissões de carbono e metano, bem como de mercúrio tóxico e gás radônio, ambos cancerígenos (4). Hoje, o permafrost emite mais carbono do que absorve, passando de reservatório de carbono (mais de 1.500 bilhões de toneladas) a fonte de poluição (5). 52971813. Acesso em: 09 jun. 2024. Adaptado. ; Acesso em: 09 jun. 2024. Adaptado. SSA – 3ª FASE 2º DIA 27 Com base nos dados e nos seus conhecimentos, assinale a alternativa CORRETA sobre o que",
+      "comando": "acontece quando o permafrost derrete.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em muitas áreas, fósseis de animais do Pleistoceno, como os Dinossauros, estão aparecendo. Eles se encontram em camadas mais recentes, pois, na transição entre as eras Mesozoica e Cenozoica, a Terra novamente esquentou."
+        },
+        {
+          "letra": "B",
+          "texto": "O colapso do solo congelado causa afundamento de terras e inundações repentinas, trazendo impacto para a vida de milhões de seres vivos dessas áreas, contudo os humanos conseguem se adaptar por serem os mais fortes."
+        },
+        {
+          "letra": "C",
+          "texto": "Os organismos eliminam o metano, pois ele se acumula de forma biológica na cadeia alimentar. Junto ao radônio, é uma preocupação para as pessoas, visto o potencial mutagênico, mas não para a vida selvagem."
+        },
+        {
+          "letra": "D",
+          "texto": "Adoecemos ao comer microplásticos por meio da ingestão de animais marinhos, que os ingerem. Porém, o calor diminui o predomínio de doenças oriundas de vírus inativados e bactérias, como resultado do degelo e da deriva gênica."
+        },
+        {
+          "letra": "E",
+          "texto": "As iniciativas para diminuição de emissão de gases tomadas pela comunidade internacional terão um impacto substancial sobre as quantidades de carbono a serem liberadas e a quantidade de permafrost descongelada."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.bbc.com/portuguese/vert-fut-",
+        "https://www.bbc.com/portuguese/geral-59179808."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q46",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O microscópio eletrônico é um instrumento desenvolvido para a visualização de estruturas microscópicas em materiais inorgânicos e biológicos por meio do uso de um feixe de elétrons no lugar de um feixe de luz. O esquema de um microscópio eletrônico pode ser comparado ao de um microscópio óptico, com lentes que colimam o feixe de elétrons e lente objetiva por meio da ação de campos magnéticos. A resolução é a capacidade máxima do instrumento de separar os detalhes de uma estrutura. Determine a resolução em nanômetros que é da ordem do comprimento de onda de De Broglie do",
+      "comando": "elétron do feixe incidente que é acelerado por uma diferença de potencial de 100 kV.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,0086"
+        },
+        {
+          "letra": "B",
+          "texto": "0,0038"
+        },
+        {
+          "letra": "C",
+          "texto": "0,043"
+        },
+        {
+          "letra": "D",
+          "texto": "0,12"
+        },
+        {
+          "letra": "E",
+          "texto": "0,90"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q47",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A pilha de Daniell é um marco importante na história da eletroquímica. Foi desenvolvida em 1836, por John Frederic Daniell, sendo um aprimoramento da pilha de Volta. Uma das principais diferenças entre as pilhas de Daniell e de Volta está no tempo em que a eletricidade é gerada, sendo relativamente maior na montagem de Daniell, a qual mantém o ânodo e o cátodo separados em compartimentos diferentes interligados por uma ponte salina. A pilha de Daniell é constituída por eletrodos de zinco e cobre imersos em soluções aquosas de sulfato de zinco e cobre, respectivamente. Dados: potenciais padrões de redução:",
+      "comando": "Sobre a pilha de Daniell, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Zn2+ é reduzido para Zn(s) durante a reação química."
+        },
+        {
+          "letra": "B",
+          "texto": "a pilha é formada por duas células galvânicas."
+        },
+        {
+          "letra": "C",
+          "texto": "o cobre metálico é oxidado para Cu2+ (aq) durante a reação química."
+        },
+        {
+          "letra": "D",
+          "texto": "a ponte salina tem a função de manter a neutralidade de cargas durante o processo."
+        },
+        {
+          "letra": "E",
+          "texto": "o autor, ao propor sua pilha, já tinha conhecimento sobre a existência do elétron. SSA – 3ª FASE 2º DIA 28"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q48",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Fazer compras é uma atividade recorrente para o ser humano na sociedade moderna. Toda semana, toda quinzena ou todo mês, a depender da organização do domicílio, vamos ao mercado, à feira ou à vendinha da esquina para comprar os itens de alimentação, limpeza e cuidados pessoais. Ao longo da história, a maneira como levamos para casa os produtos apresentou significativa mudança: dos sacos de papel utilizados principalmente nas décadas de 1980 e 1990, passamos para os sacos de plástico, que variaram de composição específica ao longo dos anos, até chegar aos programas de incentivo ao uso de sacos de algodão ou caixas de papelão. Na segunda década do século XXI, a composição dos sacos de transporte de produtos varia bastante, mas qual é a melhor opção, pensando no meio ambiente e na sustentabilidade?",
+      "comando": "Assinale a alternativa CORRETA quanto ao melhor material para os sacos de compras na atualidade.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sacos de papel, uma vez que o papel é mais fácil de ser degradado na natureza e utiliza menor quantidade de água na sua produção."
+        },
+        {
+          "letra": "B",
+          "texto": "Sacos de plástico, pois atualmente são confeccionados a partir do amido de milho, sendo facilmente processados na natureza, desaparecendo completamente em menos de dois anos."
+        },
+        {
+          "letra": "C",
+          "texto": "Sacos de algodão, pois utilizam menos carbono na sua produção, logo causam menos danos à natureza no processo de fragmentação por micro-organismos."
+        },
+        {
+          "letra": "D",
+          "texto": "Sacos de plástico, pois têm potencial de reutilização, servindo para descarte do lixo domiciliar, orgânico e reciclável."
+        },
+        {
+          "letra": "E",
+          "texto": "Sacos de algodão, pois, mesmo produzido em processos industriais de grande gasto energético, permitem um número de reutilização que garante a eficiência ambiental."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q49",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Pedro, um estudante do 3º Ano do Ensino Médio, estava organizando suas anotações das aulas de Química Orgânica. Ele observou um quadro que comparava os pontos de ebulição de dois hidrocarbonetos – metilpropano e n-butano. Substância Ponto de ebulição Metil propano –11,7ºC n-Butano –1,0ºC",
+      "comando": "Quanto aos dados apresentados, é CORRETO afirmar que as substâncias",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "são isômeros geométricos, o que explica a diferença entre os pontos de ebulição."
+        },
+        {
+          "letra": "B",
+          "texto": "são isômeros de cadeia, e a que apresenta cadeia ramificada tem menor ponto de ebulição."
+        },
+        {
+          "letra": "C",
+          "texto": "são isômeros ópticos, e a diferença observada nos pontos de ebulição deve-se a erros experimentais."
+        },
+        {
+          "letra": "D",
+          "texto": "têm a mesma fórmula molecular, C4H10, e a diferença observada nos pontos de ebulição deve-se a erros experimentais."
+        },
+        {
+          "letra": "E",
+          "texto": "são isômeros de posição, e a que apresenta a ramificação mais próxima à extremidade tem maior ponto de ebulição. SSA – 3ª FASE 2º DIA 29"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA3-2025-D2-Q50",
+      "fase": "SSA3",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise o texto e a figura a seguir buscando entender a edição de genes. Cientistas da Embrapa desenvolveram as primeiras canas-de-açúcar editadas, consideradas não transgênicas, do mundo. São as variedades Cana Flex I e Cana Flex II, frutos do silenciamento dos genes que apresentam, respectivamente, maior digestibilidade da parede celular e maior concentração de sacarose nos tecidos vegetais. Ambas as pesquisas utilizaram a técnica da edição genômica CRISPR (do inglês Clustered Regularly Interspaced Short Palindromic Repeats), técnica revolucionária de manipulação de genes, descoberta em 2012. A tecnologia utiliza a enzima Cas9 para cortar o DNA em pontos determinados, modificando regiões específicas. Acesso em: 08 jul. 2024. Adaptada. Assinale a alternativa que apresenta a correlação CORRETA entre as variedades de cana-de-açúcar,",
+      "comando": "a etapa da edição gênica e o texto.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(Etapa 1) O DNA, capaz de reconhecer os trechos de RNA a serem modificados em ambas as variedades, e a proteína Cas9 são introduzidos na mesma célula por um sistema de transporte como as vesículas de lipídios (lipossomos)."
+        },
+        {
+          "letra": "B",
+          "texto": "(Etapas 2 e 3) No núcleo, quando o RNA-guia identifica o trecho alvo do material genético, a Cas9 desenrola a molécula de RNA de uma variedade por vez e faz um corte em um ponto aleatório de cada fita do DNA."
+        },
+        {
+          "letra": "C",
+          "texto": "(Etapa 3) O sistema CRISPR-Cas9, formado por RNA acoplado à proteína Cas9, funciona como tesoura molecular. Cana Flex I e Cana Flex II foram consideradas editadas, porém livres de genes externos."
+        },
+        {
+          "letra": "D",
+          "texto": "(Etapa 4) A maquinaria de reparo celular remenda o corte copiando o mesmo trecho de outra molécula de DNA. Como o reparo é fiel, pode ocorrer uma mutação ativando o gene para rigidez da parede celular da Cana Flex I."
+        },
+        {
+          "letra": "E",
+          "texto": "(Etapa 5) Para corrigir o gene defeituoso, foi inserida uma versão corrigida, que serve de molde para reparar o DNA. É o caso da Cana Flex II, o que ocasionou um incremento considerável na produção de sacarose na planta. SSA – 3ª FASE 2º DIA 30 RASCUNHO SSA – 3ª FASE 2º DIA 31 RASCUNHO SSA – 3ª FASE 2º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://jornalcana.com.br/mercado/embrapa-desenvolve-primeira-cana-editada-nao-transgenica-do-mundo/.",
+        "https://revistapesquisa.fapesp.br/a-tesoura-dos-genes/. Acesso em: 03 maio 2024. Adaptada."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2025,
+      "prova_id": "SSA3-2025",
+      "corpus_split": "oficial_referencia",
+      "status_extracao": "automatica_pendente_revisao"
+    }
+  ]
+}

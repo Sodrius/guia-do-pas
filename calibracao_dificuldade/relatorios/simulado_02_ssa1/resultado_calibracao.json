@@ -1,0 +1,3364 @@
+{
+  "prova_id": "SIM2-SSA1",
+  "selo": "proxy SSA",
+  "rotulo_acerto": "estimativa provisória",
+  "versao_modelo": "0.1.0-proxy-ssa",
+  "versao_fontes": "fontes-2026-07-23",
+  "perfil_geral": {
+    "n_itens": 90,
+    "n_validos": 90,
+    "media_nota_editorial": 4.866667,
+    "mediana_nota_editorial": 5.0,
+    "media_acerto_previsto": 0.535667,
+    "distribuicao_faixas": {
+      "dificil": 8,
+      "facil": 8,
+      "media": 73,
+      "muito dificil": 1
+    }
+  },
+  "perfil_por_area": {
+    "arte": {
+      "n_itens": 4,
+      "n_validos": 4,
+      "media_nota_editorial": 4.0,
+      "mediana_nota_editorial": 4.0,
+      "media_acerto_previsto": 0.615,
+      "distribuicao_faixas": {
+        "facil": 1,
+        "media": 3
+      }
+    },
+    "biologia": {
+      "n_itens": 9,
+      "n_validos": 9,
+      "media_nota_editorial": 4.666667,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.555556,
+      "distribuicao_faixas": {
+        "media": 9
+      }
+    },
+    "educacao_fisica": {
+      "n_itens": 3,
+      "n_validos": 3,
+      "media_nota_editorial": 3.333333,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.673333,
+      "distribuicao_faixas": {
+        "facil": 1,
+        "media": 2
+      }
+    },
+    "filosofia": {
+      "n_itens": 4,
+      "n_validos": 4,
+      "media_nota_editorial": 4.75,
+      "mediana_nota_editorial": 4.5,
+      "media_acerto_previsto": 0.5475,
+      "distribuicao_faixas": {
+        "media": 4
+      }
+    },
+    "fisica": {
+      "n_itens": 8,
+      "n_validos": 8,
+      "media_nota_editorial": 6.125,
+      "mediana_nota_editorial": 6.0,
+      "media_acerto_previsto": 0.41875,
+      "distribuicao_faixas": {
+        "dificil": 3,
+        "media": 5
+      }
+    },
+    "geografia": {
+      "n_itens": 8,
+      "n_validos": 8,
+      "media_nota_editorial": 5.125,
+      "mediana_nota_editorial": 5.5,
+      "media_acerto_previsto": 0.51125,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 1,
+        "media": 6
+      }
+    },
+    "historia": {
+      "n_itens": 8,
+      "n_validos": 8,
+      "media_nota_editorial": 4.875,
+      "mediana_nota_editorial": 4.5,
+      "media_acerto_previsto": 0.53625,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "media": 7
+      }
+    },
+    "lingua_estrangeira": {
+      "n_itens": 4,
+      "n_validos": 4,
+      "media_nota_editorial": 3.75,
+      "mediana_nota_editorial": 3.5,
+      "media_acerto_previsto": 0.635,
+      "distribuicao_faixas": {
+        "facil": 2,
+        "media": 2
+      }
+    },
+    "lingua_portuguesa": {
+      "n_itens": 12,
+      "n_validos": 12,
+      "media_nota_editorial": 5.166667,
+      "mediana_nota_editorial": 5.0,
+      "media_acerto_previsto": 0.508333,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 2,
+        "media": 8,
+        "muito dificil": 1
+      }
+    },
+    "matematica": {
+      "n_itens": 22,
+      "n_validos": 22,
+      "media_nota_editorial": 4.954545,
+      "mediana_nota_editorial": 5.0,
+      "media_acerto_previsto": 0.527273,
+      "distribuicao_faixas": {
+        "dificil": 2,
+        "facil": 1,
+        "media": 19
+      }
+    },
+    "quimica": {
+      "n_itens": 6,
+      "n_validos": 6,
+      "media_nota_editorial": 4.666667,
+      "mediana_nota_editorial": 4.5,
+      "media_acerto_previsto": 0.555,
+      "distribuicao_faixas": {
+        "media": 6
+      }
+    },
+    "sociologia": {
+      "n_itens": 2,
+      "n_validos": 2,
+      "media_nota_editorial": 4.0,
+      "mediana_nota_editorial": 4.0,
+      "media_acerto_previsto": 0.62,
+      "distribuicao_faixas": {
+        "media": 2
+      }
+    }
+  },
+  "ajustes_ssa": [],
+  "diagnostico_resultado_geral": null,
+  "sequencias_de_tres_ou_mais": [
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q08",
+      "fim": "SIM2-D1-Q10",
+      "comprimento": 3
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q12",
+      "fim": "SIM2-D1-Q14",
+      "comprimento": 3
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q16",
+      "fim": "SIM2-D1-Q20",
+      "comprimento": 5
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q26",
+      "fim": "SIM2-D1-Q30",
+      "comprimento": 5
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q32",
+      "fim": "SIM2-D1-Q39",
+      "comprimento": 8
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D1-Q41",
+      "fim": "SIM2-D2-Q01",
+      "comprimento": 6
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D2-Q03",
+      "fim": "SIM2-D2-Q19",
+      "comprimento": 17
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D2-Q23",
+      "fim": "SIM2-D2-Q28",
+      "comprimento": 6
+    },
+    {
+      "faixa": "media",
+      "inicio": "SIM2-D2-Q33",
+      "fim": "SIM2-D2-Q43",
+      "comprimento": 11
+    }
+  ],
+  "itens": [
+    {
+      "item_id": "SIM2-D1-Q01",
+      "localizacao": "SIM2 dia 1 questão 1",
+      "fase": "SSA 1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Arte: Função social da arte — patrimônio material e imaterial de Pernambuco (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q02",
+      "localizacao": "SIM2 dia 1 questão 2",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Português: Compreensão e interpretação textual (campo artístico-literário) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q03",
+      "localizacao": "SIM2 dia 1 questão 3",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Português: Leitura crítica de mídia — checagem de fatos e desinformação (fake news) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q04",
+      "localizacao": "SIM2 dia 1 questão 4",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Português: Interpretação de imagens, charges e tirinhas (multimodalidade) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q05",
+      "localizacao": "SIM2 dia 1 questão 5",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Educação Física: Ginástica — condicionamento físico, benefícios e saúde (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q06",
+      "localizacao": "SIM2 dia 1 questão 6",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Português: Coesão textual — conectivos e sequenciação (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q07",
+      "localizacao": "SIM2 dia 1 questão 7",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Português: Variação linguística — português brasileiro regional e social (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q08",
+      "localizacao": "SIM2 dia 1 questão 8",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Educação Física: Lutas do Brasil — capoeira (Angola/Regional); luta x briga (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q09",
+      "localizacao": "SIM2 dia 1 questão 9",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Português: Semântica — campo semântico e efeitos de sentido lexicais (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q10",
+      "localizacao": "SIM2 dia 1 questão 10",
+      "fase": "SSA 1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Arte: Elementos formais das linguagens visuais — análise de obra (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q11",
+      "localizacao": "SIM2 dia 1 questão 11",
+      "fase": "SSA 1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Arte: Formas expressivas — danças e gêneros musicais pernambucanos (frevo/maracatu) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q12",
+      "localizacao": "SIM2 dia 1 questão 12",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Português: Gêneros de divulgação científica — leitura de dados/gráfico e confiabilidade (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q13",
+      "localizacao": "SIM2 dia 1 questão 13",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Português: Argumentação — tese e tipos de argumento (campo da vida pública / texto legal) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q14",
+      "localizacao": "SIM2 dia 1 questão 14",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Português: Concordância verbal e nominal (análise linguística) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q15",
+      "localizacao": "SIM2 dia 1 questão 15",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 9,
+        "evidencia": "Português: Literatura — teatro e intertextualidade (humanismo) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 9,
+      "acerto_previsto": 0.17,
+      "intervalo_acerto": [
+        0.0,
+        0.5161
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q16",
+      "localizacao": "SIM2 dia 1 questão 16",
+      "fase": "SSA 1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Arte: História da arte — arte moderna e contemporânea no Brasil e em Pernambuco (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q17",
+      "localizacao": "SIM2 dia 1 questão 17",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Educação Física: Práticas corporais de aventura urbana — risco, segurança e espaços públicos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q18",
+      "localizacao": "SIM2 dia 1 questão 18",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Português: Literatura — Arcadismo e lírica (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q19",
+      "localizacao": "SIM2 dia 1 questão 19",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Português: Literatura — literatura indígena e macrossistema em língua portuguesa (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q20",
+      "localizacao": "SIM2 dia 1 questão 20",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Língua estrangeira: Leitura e compreensão — ideia principal e inferência lexical (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q21",
+      "localizacao": "SIM2 dia 1 questão 21",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Língua estrangeira: Leitura e compreensão — posição do enunciador e argumentação (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q22",
+      "localizacao": "SIM2 dia 1 questão 22",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Língua estrangeira: Conhecimento gramatical em contexto — tempos verbais e conectores (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q23",
+      "localizacao": "SIM2 dia 1 questão 23",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Língua estrangeira: Leitura — gênero multimodal e aspectos socioculturais (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q24",
+      "localizacao": "SIM2 dia 1 questão 24",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Geografia: Introdução à Geografia — paisagem, conceitos e objeto de estudo (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q25",
+      "localizacao": "SIM2 dia 1 questão 25",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Geografia: Cartografia — coordenadas, escala e projeções (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q26",
+      "localizacao": "SIM2 dia 1 questão 26",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "História: Introdução aos estudos históricos — fontes e trabalho do historiador (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q27",
+      "localizacao": "SIM2 dia 1 questão 27",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Filosofia: Origens da Filosofia — mito, senso comum e pré-socráticos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q28",
+      "localizacao": "SIM2 dia 1 questão 28",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Geografia: Relações Terra-Sol — movimentos e suas consequências (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q29",
+      "localizacao": "SIM2 dia 1 questão 29",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Filosofia: Sócrates, Platão e Aristóteles — ética e política (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q30",
+      "localizacao": "SIM2 dia 1 questão 30",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "História: Surgimento da humanidade — povoamento das Américas e povos indígenas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q31",
+      "localizacao": "SIM2 dia 1 questão 31",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Geografia: Geologia, relevo e solos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q32",
+      "localizacao": "SIM2 dia 1 questão 32",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "História: Antigo Oriente — Egito e Oriente Médio (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q33",
+      "localizacao": "SIM2 dia 1 questão 33",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "História: Civilização Grega — política e pensamento no Mediterrâneo (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q34",
+      "localizacao": "SIM2 dia 1 questão 34",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Geografia: Climatologia — tempo, clima e poluição atmosférica (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q35",
+      "localizacao": "SIM2 dia 1 questão 35",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Geografia: Recursos hídricos e bacias hidrográficas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q36",
+      "localizacao": "SIM2 dia 1 questão 36",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Filosofia: Filosofias modernas — racionalismo e empirismo (Descartes/Locke) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q37",
+      "localizacao": "SIM2 dia 1 questão 37",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "História: Civilização Romana — sociedade e religiosidades; romanos na África (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q38",
+      "localizacao": "SIM2 dia 1 questão 38",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "História: Europa medieval — sociedades, poder e religiosidades (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q39",
+      "localizacao": "SIM2 dia 1 questão 39",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Geografia: Biosfera, biomas e vegetação (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q40",
+      "localizacao": "SIM2 dia 1 questão 40",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "História: Cidades e comércio na Europa e Afro-Ásia (séc. IV–XV) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q41",
+      "localizacao": "SIM2 dia 1 questão 41",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Geografia: Questão ambiental, gestão e sustentabilidade — saneamento (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q42",
+      "localizacao": "SIM2 dia 1 questão 42",
+      "fase": "SSA 1",
+      "area": "sociologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Sociologia: Introdução à Sociologia — o olhar sociológico e o estranhamento (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q43",
+      "localizacao": "SIM2 dia 1 questão 43",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Filosofia: Filosofia e questões contemporâneas — mídias, fake news e ideologia (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q44",
+      "localizacao": "SIM2 dia 1 questão 44",
+      "fase": "SSA 1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "História: Império Muçulmano — sociedades islâmicas, viajantes e relações interculturais (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D1-Q45",
+      "localizacao": "SIM2 dia 1 questão 45",
+      "fase": "SSA 1",
+      "area": "sociologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Sociologia: Cultura, diversidade e identidade (antropologia) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q01",
+      "localizacao": "SIM2 dia 2 questão 1",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Razão, proporção e regra de três (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q02",
+      "localizacao": "SIM2 dia 2 questão 2",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Matemática: Porcentagem e variação percentual (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q03",
+      "localizacao": "SIM2 dia 2 questão 3",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Matemática financeira — juros e descontos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q04",
+      "localizacao": "SIM2 dia 2 questão 4",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Expressões algébricas e produtos notáveis (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q05",
+      "localizacao": "SIM2 dia 2 questão 5",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Matemática: Equações e sistemas do 1º grau (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q06",
+      "localizacao": "SIM2 dia 2 questão 6",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Equação do 2º grau — situação-problema (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q07",
+      "localizacao": "SIM2 dia 2 questão 7",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Função afim — modelagem (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q08",
+      "localizacao": "SIM2 dia 2 questão 8",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Função afim — leitura e construção de gráfico (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q09",
+      "localizacao": "SIM2 dia 2 questão 9",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Função quadrática — máximos e mínimos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q10",
+      "localizacao": "SIM2 dia 2 questão 10",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Função quadrática — raízes e gráfico (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q11",
+      "localizacao": "SIM2 dia 2 questão 11",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Função exponencial — crescimento e decaimento (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q12",
+      "localizacao": "SIM2 dia 2 questão 12",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Progressão aritmética (PA) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q13",
+      "localizacao": "SIM2 dia 2 questão 13",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Progressão geométrica (PG) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q14",
+      "localizacao": "SIM2 dia 2 questão 14",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Matemática: Grandezas e medidas — conversões, SI e notação científica (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q15",
+      "localizacao": "SIM2 dia 2 questão 15",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Área e perímetro de figuras planas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q16",
+      "localizacao": "SIM2 dia 2 questão 16",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Matemática: Volume do paralelepípedo retângulo (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q17",
+      "localizacao": "SIM2 dia 2 questão 17",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Grandezas proporcionais — regra de três composta (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q18",
+      "localizacao": "SIM2 dia 2 questão 18",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Matemática: Estatística — média, moda e mediana (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q19",
+      "localizacao": "SIM2 dia 2 questão 19",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Matemática: Estatística — interpretação de gráficos e tabelas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q20",
+      "localizacao": "SIM2 dia 2 questão 20",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Matemática: Estatística — amplitude, variância e desvio padrão (dispersão) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q21",
+      "localizacao": "SIM2 dia 2 questão 21",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Matemática: Probabilidade — espaço amostral e eventos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q22",
+      "localizacao": "SIM2 dia 2 questão 22",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Matemática: Modelagem com funções (situação-problema interdisciplinar) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q23",
+      "localizacao": "SIM2 dia 2 questão 23",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Física: Conhecimentos básicos — grandezas, vetores e notação científica (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q24",
+      "localizacao": "SIM2 dia 2 questão 24",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Biologia: Bioquímica — água, sais, carboidratos, lipídios e proteínas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q25",
+      "localizacao": "SIM2 dia 2 questão 25",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Química: Propriedades da matéria — estados e separação de misturas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q26",
+      "localizacao": "SIM2 dia 2 questão 26",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Biologia: Citologia — organelas e membranas (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q27",
+      "localizacao": "SIM2 dia 2 questão 27",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Biologia: Metabolismo energético — respiração e fotossíntese (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q28",
+      "localizacao": "SIM2 dia 2 questão 28",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Física: Cinemática — MU e MUV (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q29",
+      "localizacao": "SIM2 dia 2 questão 29",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Física: Cinemática — lançamentos e movimento circular (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q30",
+      "localizacao": "SIM2 dia 2 questão 30",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Biologia: Origem da vida — hipóteses, experimentos e método científico (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q31",
+      "localizacao": "SIM2 dia 2 questão 31",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Biologia: Reprodução e embriologia animal (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q32",
+      "localizacao": "SIM2 dia 2 questão 32",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Física: Dinâmica — Leis de Newton e forças (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q33",
+      "localizacao": "SIM2 dia 2 questão 33",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Química: Modelos atômicos e periodicidade (tabela periódica) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q34",
+      "localizacao": "SIM2 dia 2 questão 34",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Química: Ligações químicas, geometria molecular e polaridade (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q35",
+      "localizacao": "SIM2 dia 2 questão 35",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Física: Matéria e energia — trabalho, potência e conservação (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q36",
+      "localizacao": "SIM2 dia 2 questão 36",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Química: Funções inorgânicas — ácidos, bases, sais e óxidos (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q37",
+      "localizacao": "SIM2 dia 2 questão 37",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Biologia: Ecologia — relações ecológicas e cadeias alimentares (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q38",
+      "localizacao": "SIM2 dia 2 questão 38",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Química: Transformações químicas — reações, balanceamento e estequiometria (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q39",
+      "localizacao": "SIM2 dia 2 questão 39",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Física: Hidrostática — pressão, Stevin e empuxo (Arquimedes) (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q40",
+      "localizacao": "SIM2 dia 2 questão 40",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Química: Radioatividade e carbono-14 (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q41",
+      "localizacao": "SIM2 dia 2 questão 41",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Biologia: Ecologia e meio ambiente — ciclos, ação antrópica e sustentabilidade (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q42",
+      "localizacao": "SIM2 dia 2 questão 42",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Física: Gravitação universal — Leis de Kepler (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q43",
+      "localizacao": "SIM2 dia 2 questão 43",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Biologia: Divisão celular — mitose e meiose (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q44",
+      "localizacao": "SIM2 dia 2 questão 44",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Física: Matéria e energia — quantidade de movimento, impulso e colisões (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    },
+    {
+      "item_id": "SIM2-D2-Q45",
+      "localizacao": "SIM2 dia 2 questão 45",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Biologia: Aspectos sociais da Biologia — ISTs, saúde e primeiros socorros (alvo de planejamento; recalibrar no item real)."
+      },
+      "ruidos": [],
+      "comparadores": [],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null
+    }
+  ]
+}

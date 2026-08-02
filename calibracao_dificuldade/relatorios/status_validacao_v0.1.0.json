@@ -1,0 +1,31 @@
+{
+  "data": "2026-07-23",
+  "modelo": "0.1.0-proxy-ssa",
+  "selo": "proxy SSA",
+  "rotulo_acerto": "estimativa provisória",
+  "estado": "infraestrutura_validada_sem_calibracao_empirica",
+  "dados": {
+    "enem_2022_2025": "fontes catalogadas; microdados não baixados nem processados",
+    "ssa_resultados_agregados": "não importados",
+    "guia_do_pas_respostas": "ainda inexistentes"
+  },
+  "verificacoes_concluidas": {
+    "testes_unitarios": 13,
+    "mapeamento_sintetico_quatro_areas": true,
+    "determinismo_tres_execucoes": true,
+    "reducao_confianca_discrepancia_ssa_maior_10pp": true,
+    "privacidade_listao_e_respostas": true,
+    "skill_quick_validate": true,
+    "validador_estrutural": true,
+    "smoke_test_interface_skill": true
+  },
+  "gates_pendentes": {
+    "amostra_manual_enem_oficial_quatro_areas": true,
+    "amostra_manual_ssa_oficial": true,
+    "holdout_edicao_enem_real": true,
+    "mae_holdout_ate_15pp": true,
+    "spearman_holdout_pelo_menos_0_50": true,
+    "comparacao_media_prevista_ssa_com_resultado_real": true
+  },
+  "proibicao": "não usar o rótulo calibração ENEM validada enquanto qualquer gate empírico permanecer pendente"
+}

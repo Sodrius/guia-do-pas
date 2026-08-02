@@ -96,6 +96,51 @@ def occurrences(doc: fitz.Document, day: int):
     return selected
 
 
+def page_lines(page: fitz.Page):
+    """Agrupa palavras em linhas físicas, ignorando o número de bloco do PyMuPDF.
+
+    O recuo pendurado das alternativas (texto embaixo de "e)") frequentemente
+    cai em um bloco novo mesmo sendo a continuação visual da mesma linha, o
+    que quebrava o agrupamento por block_no e cortava a última alternativa no
+    meio da frase.
+    """
+    grouped: dict[tuple[int, int], list] = {}
+    for word in page.get_text("words"):
+        grouped.setdefault((word[5], word[6]), []).append(word)
+    lines = [
+        {
+            "x0": min(w[0] for w in words),
+            "y0": min(w[1] for w in words),
+            "y1": max(w[3] for w in words),
+            "text": " ".join(w[4] for w in words),
+        }
+        for words in grouped.values()
+    ]
+    lines.sort(key=lambda ln: ln["y0"])
+    return lines
+
+
+def page_content_bounds(page: fitz.Page):
+    """Topo/rodapé reais de conteúdo da página.
+
+    A altura do cabeçalho corrido ("SSA UPE ... FASE ... DIA") e a presença
+    ou não de um título de seção variam de página para página, então usar
+    uma constante fixa corta o início do texto em algumas páginas. Aqui o
+    topo pula só a linha do cabeçalho corrido, e o rodapé pula o número de
+    página isolado, quando presente.
+    """
+    lines = page_lines(page)
+    if not lines:
+        return 48.0, page.rect.height - 34
+    top = lines[0]["y0"]
+    if lines[0]["y1"] < 40 and len(lines) > 1:
+        top = lines[1]["y0"]
+    bottom = lines[-1]["y1"]
+    if lines[-1]["text"].strip().isdigit() and len(lines) > 1:
+        bottom = lines[-2]["y1"]
+    return max(1.0, top - 2), min(page.rect.height - 1, bottom + 2)
+
+
 def alternative_ends(doc: fitz.Document, occs):
     ends = []
     for index, occ in enumerate(occs):
@@ -116,31 +161,48 @@ def alternative_ends(doc: fitz.Document, occs):
             ends.append((stop["page"], max(72, stop["y"] - 5)))
             continue
         page_index, e_word = candidates[-1]
-        block_number, line_number = e_word[5], e_word[6]
-        lines = {}
-        for word in doc[page_index].get_text("words"):
-            if word[5] == block_number and word[6] >= line_number:
-                lines.setdefault(word[6], [word[1], word[3]])
-                lines[word[6]][0] = min(lines[word[6]][0], word[1])
-                lines[word[6]][1] = max(lines[word[6]][1], word[3])
-        ordered = [lines[key] for key in sorted(lines)]
-        bottom = ordered[0][1]
-        for top, line_bottom in ordered[1:]:
-            if top - bottom > 6:
+        bottom = e_word[3]
+        page = doc[page_index]
+        for line in page_lines(page):
+            if line["y0"] < bottom - 0.5:
+                continue
+            if page_index == stop["page"] and line["y0"] >= stop["y"]:
                 break
-            bottom = max(bottom, line_bottom)
+            if line["y0"] - bottom > 6 or line["x0"] <= 45:
+                break
+            bottom = line["y1"]
+
+        # Se a alternativa terminou colada ao rodapé, ela pode continuar no
+        # topo da página seguinte (quebra de página no meio do texto).
+        page_bottom_margin = page.rect.height - 38
+        if page_index < stop["page"] and bottom >= page_bottom_margin - 20:
+            next_page = doc[page_index + 1]
+            next_lines = [ln for ln in page_lines(next_page) if ln["y0"] > 40]
+            if next_lines and next_lines[0]["x0"] > 45:
+                page_index += 1
+                bottom = next_lines[0]["y1"]
+                for line in page_lines(next_page)[1:]:
+                    if page_index == stop["page"] and line["y0"] >= stop["y"]:
+                        break
+                    if line["y0"] - bottom > 6 or line["x0"] <= 45:
+                        break
+                    bottom = line["y1"]
         ends.append((page_index, bottom))
     return ends
 
 
-def render_interval(doc, start, end, zoom=2.0):
+def render_interval(doc, start, end, zoom=3.0):
     parts = []
     for page_index in range(start[0], end[0] + 1):
         page = doc[page_index]
-        top = start[1] if page_index == start[0] else 54
-        bottom = end[1] if page_index == end[0] else page.rect.height - 38
-        top = max(48, top - 4)
-        bottom = min(page.rect.height - 34, bottom + 4)
+        content_top, content_bottom = page_content_bounds(page)
+        top = start[1] if page_index == start[0] else content_top
+        bottom = end[1] if page_index == end[0] else content_bottom
+        # Sem folga extra: os limites já batem exatamente no fim/início real
+        # da linha anterior/seguinte. Uma folga aqui reintroduziria a mesma
+        # linha (ou um fragmento dela) na imagem vizinha.
+        top = max(0.0, top)
+        bottom = min(page.rect.height - 1, bottom)
         if bottom <= top:
             continue
         clip = fitz.Rect(34, top, page.rect.width - 34, bottom)
@@ -162,7 +224,7 @@ def segment_day(day, pdf):
         occs = occurrences(doc, day)
         ends = alternative_ends(doc, occs)
         rendered = {}
-        previous_end = (2, 54)
+        previous_end = (2, page_content_bounds(doc[2])[0])
         for occ, end in zip(occs, ends):
             rendered.setdefault(occ["n"], []).append(
                 render_interval(doc, previous_end, end)

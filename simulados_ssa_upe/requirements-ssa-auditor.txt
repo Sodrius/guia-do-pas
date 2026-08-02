@@ -1,0 +1,5 @@
+pymupdf>=1.24
+scikit-learn>=1.5
+numpy>=2.0
+jsonschema>=4.23
+ftfy>=6.2

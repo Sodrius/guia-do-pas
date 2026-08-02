@@ -29,6 +29,34 @@ finaliza o que a importação não converte sozinha.
 - Reaplica a **formatação condicional**: a linha inteira fica **verde** ao marcar
   *Feito* e **roxa** ao marcar *Revisado*.
 
+## Acrescentar um novo simulado (`adicionar_ssa2.gs`)
+
+`adicionar_ssa2.gs` foi escrito para o SSA 2 (V1 = espelho do Processo 2025,
+V2 = espelho do Processo 2026) e serve de modelo para os próximos ciclos: cria
+a aba de itens duplicando a aba que já existe (herda cores, larguras, caixas de
+seleção e formatação condicional), preenche o bloco de referência (ID,
+prova-espelho, item, print, matéria) e as observações do raio-x, e acrescenta na
+aba PESSOAS as colunas de itens feitos e valor do novo simulado, passando o
+*Total base* a somar todos.
+
+Rode a função **`adicionarSSA2`**. Se a aba de itens já existir, ele **não mexe
+nas linhas** (o coordenador pode ter acrescentado versões de língua estrangeira,
+por exemplo) — só reafirma as fórmulas calculadas.
+
+### Três armadilhas que já custaram tempo
+
+1. **Separador de argumentos.** Esta planilha está numa configuração regional
+   que usa `;`. O Apps Script grava a fórmula do jeito que a planilha entende,
+   então uma fórmula montada com vírgula entra como texto inválido e vira
+   `#ERRO!` — inclusive fórmulas triviais como `=IF(B2="","",I2*30)`. O script
+   descobre o separador lendo uma fórmula que já funciona na aba de itens.
+2. **Nome de aba ambíguo.** `SSA2` também é uma referência de célula válida
+   (coluna `SSA`, linha 2), assim como `SSA1`. Toda referência a aba em fórmula
+   precisa vir entre aspas simples: `'SSA2'!$K$2:$K`.
+3. **Validação na coluna Criador.** A coluna herda uma regra de validação que
+   rejeita o resultado do próprio `VLOOKUP`; o script limpa a validação nesse
+   intervalo antes de escrever a fórmula.
+
 ## Pagamento
 
 Cada *Feito* marcado soma R$ 30 para o criador. Na aba PESSOAS, o pagamento é

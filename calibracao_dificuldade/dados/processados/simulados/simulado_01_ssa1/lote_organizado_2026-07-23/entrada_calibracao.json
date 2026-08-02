@@ -1,0 +1,972 @@
+{
+  "prova_id": "SIMULADO_01_SSA1_LOTE_ORGANIZADO_2026-07-23",
+  "itens": [
+    {
+      "item_id": "SIM1-Q01",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 1",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Distingue variação diatópica e diastrática na construção da voz do narrador, com distratores conceitualmente próximos.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q01",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q02",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 2",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Aplica o conceito de preconceito linguístico a uma afirmação explicitamente normativa.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q02",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q03",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 3",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Integra o soneto, reconhece o raciocínio paradoxal conceptista e discrimina sínteses interpretativas próximas.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q03",
+        "nota_editorial": 3,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q04",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 4",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Compara dois textos literários longos e articula concepções opostas de imaginação e existência.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q04",
+        "nota_editorial": 2,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q05",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 5",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Interpreta o deslocamento semântico de “indicador” pela relação entre fala e gesto na tirinha.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q05",
+        "nota_editorial": 3,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q06",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 6",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Rastreia referentes pronominais e conectores em dois textos quinhentistas.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q06",
+        "nota_editorial": 9,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q12",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 12",
+      "fase": "SSA1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Relaciona arte e território; o próprio texto oferece quase integralmente as duas relações exigidas.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q12",
+        "nota_editorial": 5,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q13",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 13",
+      "fase": "SSA1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Infere o caráter popular do TEP a partir da circulação e do palco ambulante descritos.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q13",
+        "nota_editorial": 2,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q15",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 15",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Integra capoeira e huka-huka e exige conhecimento específico sobre ritual, preparação corporal e regras.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "rótulo do slot (“Esporte e benefícios para a saúde”) não corresponde ao foco em lutas e ritualidade",
+        "fonte citada no item cobre capoeira, mas não documenta os detalhes de huka-huka"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q15",
+        "nota_editorial": 1,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q17",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 17",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Distingue finalidade escolar e rendimento competitivo com a resposta praticamente explicitada no texto.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q17",
+        "nota_editorial": 1,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q24",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 24",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Reconhece a paisagem como interação de elementos naturais e ações humanas já descrita no comando.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q24",
+        "nota_editorial": 9,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q25",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 25",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Aplica a relação entre inclinação terrestre, incidência solar e duração do dia nos solstícios.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q25",
+        "nota_editorial": 6,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q28",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 28",
+      "fase": "SSA1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Converte escala linear, calcula área real em km² e hectares e aplica a fração cultivável.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q24",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q28",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q49",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 49",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Extrapola três períodos de crescimento exponencial a partir do valor de 2023.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "contexto jornalístico não participa da resolução matemática"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q20",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q04",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q53",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 53",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Combina porcentagem de resíduo e porcentagem remanescente e converte o produto para decimal.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q08",
+        "nota_editorial": 5,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q55",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 55",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Determina sete horas de permanência e aplica o terceiro ramo da função por partes.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q20",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q10",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q59",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 59",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Seleciona a mediana para reduzir a influência do valor extremo e lê a posição central da lista.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SIM1-Q60",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 60",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Extrai quinze valores do gráfico, calcula quatro medidas e ordena os resultados.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "notícia e fotografia são extensão contextual sem função no cálculo"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q21",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q15",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q66",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 66",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Normaliza produção por item, combina quatro grandezas e compara 17.280 kits com 19.100 pedidos.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q21",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q21",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q68",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 68",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Compara controles e conclusões dos experimentos de Redi e Pasteur e evita extrapolação sobre a origem primordial.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q23",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q72",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 72",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Recorda diretamente que lactose é carboidrato dissacarídeo digerido pela lactase.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q27",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    },
+    {
+      "item_id": "SIM1-Q88",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 88",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Relaciona microtúbulos ao fuso e actina/miosina ao anel contrátil; a figura antecipa as relações.",
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "a própria figura nomeia fuso e anel contrátil, antecipando a resposta"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q43",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q43",
+        "nota_editorial": 6,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      }
+    }
+  ]
+}

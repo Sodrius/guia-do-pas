@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calibrar dificuldade de provas"
+  short_description: "Estima dificuldade de itens e provas com evidências"
+  default_prompt: "Use $calibrar-dificuldade-provas para calibrar a dificuldade desta prova e comparar cada item com espelhos oficiais."

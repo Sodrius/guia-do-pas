@@ -1,0 +1,3952 @@
+{
+  "grupo": "SSA1-2024",
+  "regra_split": "ano inteiro; nenhuma questão deste grupo aparece em outro split",
+  "hashes_fontes": {
+    "SSA1_2024_Prova_Dia1.pdf": "6a2e71ce30ae528d7b3e759d827d6bd782f4ccf4c3cd52e8e094df69a7d5c39c",
+    "SSA1_2024_Prova_Dia2.pdf": "c4dab0ba64517e76c3cc72a4e7460faff741ff1f53408bb858940d827772ed83"
+  },
+  "status": "extração automática; conferir itens visuais e paginação",
+  "itens": [
+    {
+      "item_id": "SSA1-2024-D1-Q01",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 1 tem por finalidade divulgar um conhecimento historicamente construído sobre a organização do nosso país. Ele contribui, portanto, para a manutenção de saberes na sociedade.",
+      "comando": "Considerando os recursos linguísticos, esse objetivo está marcado pelas expressões",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "adverbiais de tempo, responsáveis por indicar a progressão dos fatos no texto."
+        },
+        {
+          "letra": "B",
+          "texto": "nominais de lugar, responsáveis por situar o leitor no contexto geográfico do texto."
+        },
+        {
+          "letra": "C",
+          "texto": "numéricas, responsáveis pelas marcações exatas de tempo decorrido no texto."
+        },
+        {
+          "letra": "D",
+          "texto": "nominais de tempo, responsáveis por marcar os fatos históricos relatados no texto."
+        },
+        {
+          "letra": "E",
+          "texto": "adjetivas restritivas, responsáveis pela delimitação do tempo histórico do texto."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q02",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o fragmento da reportagem a seguir, publicada on-line. Este ano, em comemoração aos 50 anos do surgimento do Movimento Armorial, o Centro Cultural Banco do Brasil, no Rio de Janeiro, abriu ao público uma mostra da produção de vários artistas que participaram do movimento, muitos ainda em atividade, reconhecidos nacional e internacionalmente. [...] o Movimento Armorial abrangeu vários meios de expressão artística. Acesso em: 12 jun. 2023. Adaptado. LINGUAGENS E SUAS TECNOLOGIAS Questões de 01 a 23 SSA UPE – 1ª FASE 1º DIA 4 A seguir, são apresentadas manifestações artísticas e seu/s mentor/es. Qual delas tem, em sua",
+      "comando": "composição, a influência direta do Movimento Armorial?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Big Apple”, escultura em porcelana, feita à mão, de Romero Britto, pintor e escultor pernambucano radicado nos Estados Unidos."
+        },
+        {
+          "letra": "B",
+          "texto": "A Companhia de Dança Deborah Colker, no Rio de Janeiro, realizadora de uma integração entre as artes que possibilitam criar relações entre movimento e espaço."
+        },
+        {
+          "letra": "C",
+          "texto": "O Tropicalismo, formado no eixo Bahia – Rio, movimento cultural de vanguarda, que envolveu, além da música, outras formas de arte, como cinema, teatro e poesia."
+        },
+        {
+          "letra": "D",
+          "texto": "Teatro Escola Brincante, em São Paulo, idealizado por Antônio Nóbrega, multiartista, grande estudioso da música, dança e arte cênica."
+        },
+        {
+          "letra": "E",
+          "texto": "Nação Zumbi, banda nascida em Recife, liderada inicialmente por Chico Science, cantor e compositor, além de performer. Cada Estado brasileiro acaba assumindo uma relação específica com seus lugares e sua gente. Veja, por exemplo, o que se percebe no Texto 2, um infográfico, também do campo jornalístico- midiático. Texto 2 estadual.ghtml. Acesso em: 10 jun. 2023. SSA UPE – 1ª FASE 1º DIA 5"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://dasartes.com.br/agenda/mostra-movimento-armorial-50-anos-ccbb-rio/.",
+        "https://g1.globo.com/pe/pernambuco/noticia/2019/04/18/pernambuco-ganha-tres-novos-patrimonios-tombados-pelo-governo-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q03",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os Textos 1 e 2 revelam algumas funções didáticas do campo jornalístico, uma vez que permitem aos leitores o acesso a um conhecimento histórico. Isso é realizado, no entanto, a partir de recursos",
+      "comando": "semióticos distintos, diferença que se percebe no/a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autoria, já que o Texto 1 foi escrito por um historiador, enquanto o Texto 2 foi escrito por um jornalista."
+        },
+        {
+          "letra": "B",
+          "texto": "formato, já que o Texto 1 utiliza apenas linguagem verbal, enquanto o Texto 2 usa a linguagem mista."
+        },
+        {
+          "letra": "C",
+          "texto": "público, já que o Texto 1 foi escrito para o público especialista, enquanto o Texto 2, para qualquer um."
+        },
+        {
+          "letra": "D",
+          "texto": "conteúdo, já que o Texto 1 aborda os fatos do tempo passado, enquanto o Texto 2 expõe o presente."
+        },
+        {
+          "letra": "E",
+          "texto": "propósito, já que o Texto 1 atende a uma demanda prévia de leitores, enquanto o Texto 2 é mais direto."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q04",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A valorização ou desvalorização das práticas corporais está relacionada a diversos fatores sociais, culturais, econômicos e regionais. Algumas práticas, como as danças de matrizes afro-brasileiras, a capoeira, o Le Parkour e a Ginástica Rítmica, são desvalorizadas não apenas nas aulas de Educação Física, mas na sociedade de forma geral.",
+      "comando": "Em relação a esse processo de (des)valorização, é CORRETO afirmar que as questões",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de classe social têm pouco impacto na (des)valorização de determinadas práticas corporais em relação às outras."
+        },
+        {
+          "letra": "B",
+          "texto": "étnico-raciais apresentam influências na (des)valorização de determinadas práticas corporais."
+        },
+        {
+          "letra": "C",
+          "texto": "religiosas e o racismo influenciam timidamente a (des)valorização de algumas práticas corporais."
+        },
+        {
+          "letra": "D",
+          "texto": "de gênero influenciam a (des)valorização das práticas corporais, pois existem práticas para meninos e outras para meninas."
+        },
+        {
+          "letra": "E",
+          "texto": "de sexualidade determinam quais são as práticas corporais para pessoas hétero e para pessoas homossexuais. Cada região brasileira também assume alguma especificidade no que diz respeito à organização do trabalho. Sobre isso, leia o Texto 3, um texto didático, do campo das práticas de estudo e pesquisa. Texto 3 Sobre a divisão territorial do trabalho no Brasil Uma explicação convincente das transformações que permitiram a atual configuração geográfica do território brasileiro deve passar pelo processo da produção econômica, cultural e das relações sociais de trabalho. A maneira como ocorreu a valorização do território brasileiro pelo trabalho social é resultado de processos que se diferenciam através dos tempos. Cada momento, ao invés de desaparecer por completo, acabou deixando sua marca nos períodos posteriores, inserindo-se, assim, na reprodução das novas relações sociais e no novo espaço constituído. Para exemplificar, deve-se lembrar que até hoje ainda existe a prática do trabalho servil no campo e na cidade, como herança das relações sociais da época da Colônia e do Império. Também vale lembrar a presença das paisagens urbanas do tempo colonial, encontradas tanto nas antigas áreas dominadas pela sociedade da mineração como nas de cana-de-açúcar, verdadeiros patrimônios arquitetônicos nacionais e internacionais, heranças históricas que continuam vivas na nossa sociedade e que qualquer programa de desenvolvimento deverá preservar como elemento da memória e da consciência nacional brasileira. A análise das relações de trocas internacionais permite-nos identificar mecanismos econômicos que há muitos séculos se reproduzem e com eles uma tendência a se reproduzirem certos tipos de relações sociais [...]. SSA UPE – 1ª FASE 1º DIA 6 Vejamos o caso da sociedade da cana-de-açúcar implantada no Nordeste brasileiro desde os tempos coloniais. Este guarda de forma muito viva as estruturas sociais e econômicas daqueles tempos. Ainda hoje, a região vive a saga dos coronéis. A influência das velhas famílias patriarcais na vida do campo e mesmo das cidades pode ser percebida nos relatos de acontecimentos veiculados pela mídia: suas disputas para manter privilégios políticos, econômicos e sociais. A casa-grande, o engenho e a grande usina representam o símbolo das sociedades tradicionais que resistem a desaparecer nessa região. SCARLATO, Francisco Capuano. O espaço industrial brasileiro. In: ROSS, Jurandir L. Sanches (org.). Geografia do Brasil. 6. ed. São Paulo: EdUSP, 2019. p. 338-340."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q05",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 3 (texto didático) é um exemplo do que podemos chamar como divulgação do saber científico, já que tem como finalidade esclarecer aspectos da organização social do Brasil. Em seu conteúdo, ele apresenta exemplos concretos para facilitar a compreensão do leitor. Uma",
+      "comando": "exemplificação do texto que ilustra relações de trabalho no país é a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "presença de paisagens urbanas da época colonial."
+        },
+        {
+          "letra": "B",
+          "texto": "preservação de uma memória arquitetônica brasileira."
+        },
+        {
+          "letra": "C",
+          "texto": "observação das relações econômicas internacionais."
+        },
+        {
+          "letra": "D",
+          "texto": "disputa veiculada na mídia do patriarcado pelo poder."
+        },
+        {
+          "letra": "E",
+          "texto": "simbologia da casa-grande, do engenho e da usina. A relação entre o homem e a natureza, diferentemente de como é abordado nos textos anteriores, pode ser textualizada de maneira mais subjetiva. Observe, por exemplo, como é narrada a relação entre o homem e um acidente geográfico, um rio, nos dois trechos de contos que encontramos nos Textos 4 e 5, do campo artístico-literário. Texto 4 Ele, meu pai, me escutou. Ficou em pé. Manejou remo n'água, proava para cá, concordado. E eu tremi, profundo, de repente: porque, antes, ele tinha levantado o braço e feito um saudar de gesto – o primeiro, depois de tamanhos anos decorridos! E eu não podia... Por pavor, arrepiados os cabelos, corri, fugi, me tirei de lá, num procedimento desatinado. Porquanto que ele me pareceu vir: da parte de além. E estou pedindo, pedindo, pedindo um perdão. Sofri o grave frio dos medos, adoeci. Sei que ninguém soube mais dele. Sou homem, depois desse falimento? Sou o que não foi, o que vai ficar calado. Sei que agora é tarde, e temo abreviar com a vida, nos rasos do mundo. Mas, então, ao menos, que, no artigo da morte, peguem em mim, e me depositem também numa canoinha de nada, nessa água que não para, de longas beiras: e eu, rio abaixo, rio a fora, rio a dentro – o rio. ROSA, João Guimarães. A terceira margem do rio. In: ROSA, João Guimarães. Primeiras estórias. Rio de Janeiro: Nova Fronteira, 1985. p. 37. Texto 5 E o avô saltou para a margem, me roubando o peito no susto. O avô pisava os interditos territórios? Sim, frente ao meu espanto, ele seguia em passo sabido. A canoa ficou balançando, em desequilibrismo com meu peso ímpar. Presenciei o velho a alonjar-se com a discrição de uma nuvem. Até que, entre a neblina, ele se declinou em sonho, na margem da miragem. [...] Foi então que deparei na margem, do outro lado do mundo, o pano branco. Pela primeira vez, eu coincidia com meu avô na visão do pano. Enquanto ainda me duvidava foi surgindo, mesmo ao lado da aparição, o aceno do pano vermelho do meu avô. Fiquei indeciso, barafundido. Então, lentamente, tirei a camisa e agitei-a nos ares. E vi: o vermelho do pano dele se branqueando, em desmaio de cor. Meus olhos se neblinaram até que se poentaram as visões. Enquanto remava um demorado regresso, me vinham à lembrança as velhas palavras de meu velho avô: a água e o tempo são irmãos gêmeos, nascidos do mesmo ventre. E eu acabava de descobrir em mim um rio que não haveria nunca de morrer. A esse rio volto agora a conduzir meu filho, lhe ensinando a vislumbrar os brancos panos da outra margem. COUTO, Mia. Nas águas do tempo. In: COUTO, Mia. Estórias abensonhadas. Rio de Janeiro: Nova Fronteira, 1996. p. 13. SSA UPE – 1ª FASE 1º DIA 7"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q06",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Os Textos 4 e 5 estabelecem um diálogo evidente na própria construção de cada trecho.",
+      "comando": "Observando seus temas globais, eles permitem a abordagem",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da preservação do meio ambiente."
+        },
+        {
+          "letra": "B",
+          "texto": "dos conflitos nas relações familiares."
+        },
+        {
+          "letra": "C",
+          "texto": "das incertezas entre a vida e a morte."
+        },
+        {
+          "letra": "D",
+          "texto": "da importância de gestos e atitudes."
+        },
+        {
+          "letra": "E",
+          "texto": "da manutenção de valores sociais."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q07",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No Texto 5, percebem-se claramente algumas marcas estilísticas da obra de Mia Couto. Uma delas",
+      "comando": "é a criação de palavras novas, como ocorre em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“interditos”, que faz referência ao entrecruzamento de falas na narrativa."
+        },
+        {
+          "letra": "B",
+          "texto": "“desequilibrismo”, que faz referência ao estado mental do personagem."
+        },
+        {
+          "letra": "C",
+          "texto": "“alonjar-se”, que faz referência ao fato de o velho estar muito distraído."
+        },
+        {
+          "letra": "D",
+          "texto": "“barafundido”, que faz referência à decisão firme tomada pelo personagem."
+        },
+        {
+          "letra": "E",
+          "texto": "“poentaram”, que faz referência ao movimento do Sol quando ele se põe."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q08",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o trecho de uma notícia e observe a imagem que segue. A OBA DX é uma orquestra de música popular criada em 2011 pelo músico e capoeirista Dainho Xequerê, que vem desenvolvendo um trabalho para mostrar a riqueza harmônica e melódica dos berimbaus. Pensando nisso, a orquestra interpreta canções de domínio público entoadas em rodas de capoeira e composições autorais e de artistas renomados, a partir de arranjos especiais criados para o instrumento. no-mam-nesse-sabado-22-12. Acesso em: 9 jun 2023. Apresentação da OBADX - Orquestra de Berimbaus Afinados Dainho Xequerê Acesso em: 28 jul. 2023.",
+      "comando": "A partir da análise do texto e da imagem, podemos concluir que o berimbau utilizado pela orquestra",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é um instrumento de uma corda só, portanto executa um número limitado de sons."
+        },
+        {
+          "letra": "B",
+          "texto": "tem uma cabaça, e sua caixa de ressonância é responsável pela exatidão das notas."
+        },
+        {
+          "letra": "C",
+          "texto": "precisa ser auxiliado por outros instrumentos de percussão para adquirir precisão sonora."
+        },
+        {
+          "letra": "D",
+          "texto": "é confeccionado em alumínio com corda de piano e executa melodias mais extensas e tradicionais."
+        },
+        {
+          "letra": "E",
+          "texto": "é um instrumento musical improvisado, mas ainda assim é capaz de emitir várias sonoridades. SSA UPE – 1ª FASE 1º DIA 8"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.jamnomam.com.br/noticias/tem-jam-",
+        "https://br.linkedin.com/in/orquestra-berimbaus-afinados-dainho-xequer%C3%AA-4118b777"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q10",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 6 é o trecho de um documento normativo de âmbito universal que versa sobre questões",
+      "comando": "linguísticas. Como parte de um texto normativo, que função exerce o Art. 1º?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Explicitar as noções legislativas adotadas pela Declaração."
+        },
+        {
+          "letra": "B",
+          "texto": "Registrar o alcance universal de atuação da lei instituída."
+        },
+        {
+          "letra": "C",
+          "texto": "Explicar as noções teóricas empregadas no documento."
+        },
+        {
+          "letra": "D",
+          "texto": "Dispor as medidas necessárias para implementar a norma."
+        },
+        {
+          "letra": "E",
+          "texto": "Especificar os direitos instituídos pelo documento normativo."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q11",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A postagem da página Recife Ordinário (Texto 7) divulga uma classificação para os dialetos brasileiros, fruto de uma pesquisa realizada pelo grupo The Fools. Percebe-se que dois comentários feitos à postagem discordam em relação às áreas dialetais registradas no mapa. O que justifica essa",
+      "comando": "discordância?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O fato de a pesquisa divulgada apresentar alguns equívocos em seus resultados, uma vez que o dialeto sertanejo (área 10), por exemplo, diz respeito a variedades empregadas no Nordeste."
+        },
+        {
+          "letra": "B",
+          "texto": "A falta de detalhamento dos procedimentos metodológicos da pesquisa, que pode ter levado a algumas confusões nos resultados, como a divisão de dialetos número 7 e 16, que não existe."
+        },
+        {
+          "letra": "C",
+          "texto": "O processo de pesquisa científica, que produz recortes da realidade a partir de métodos específicos, o que ajudou a diferenciar, por exemplo, o falar mineiro (área 6) do baiano (área 3)."
+        },
+        {
+          "letra": "D",
+          "texto": "A falha na coleta de dados que resultou na pesquisa divulgada, já que a divisão entre as áreas 5 e 10, por exemplo, não levou em conta a produção de textos escritos nessas localidades."
+        },
+        {
+          "letra": "E",
+          "texto": "A escolha inadequada dos instrumentos da pesquisa, que deveria ter adotado a entrevista com os falantes do português para perceber, por exemplo, a inexistência do dialeto da área 14. SSA UPE – 1ª FASE 1º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q12",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Radicado nos Estados Unidos, Vik Muniz é um artista plástico brasileiro que ficou famoso por criar obras de arte com materiais inusitados, como chocolate, açúcar, ketchup, geleia, e até diamantes. Entre 2007 e 2008, Vik Muniz desenvolveu um projeto artístico com sete catadores de material reciclado do aterro sanitário do Jardim Gramacho, bairro da periferia de Duque de Caxias, no Rio de Janeiro, que se tornou um documentário, “Lixo Extraordinário” ou “Waste Land”. Coprodução brasileira e britânica, ganhou vários prêmios nacionais e internacionais. O processo de criação das obras consistiu em tirar fotografias dos catadores e depois reproduzi-las em grande escala compondo as imagens com os materiais recicláveis coletados por eles. As imagens de algumas dessas obras são reproduzidas a seguir: Ao longo da produção dessas obras, transformações acontecem na vida e nas visões de mundo dos sete catadores participantes do projeto.",
+      "comando": "Associando as imagens e analisando as informações, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a utilização do próprio lixo para compor as obras estimula outros trabalhos como esse, diminuindo a quantidade de material reciclável na natureza, além de contribuir para a preservação do meio ambiente e para a inclusão social."
+        },
+        {
+          "letra": "B",
+          "texto": "as obras retratam os catadores como personagens famosos já representados anteriormente na história da arte, dissociando os catadores do lixo, estimulando neles a reflexão sobre a função social da sua atividade e resgatando a dignidade dessas pessoas."
+        },
+        {
+          "letra": "C",
+          "texto": "os materiais valiosos utilizados por Vik Muniz nessas obras conseguiram transformar a realidade de pessoas excluídas e conscientizar sobre o problema do lixo no mundo, ao criar um contraste entre o lixo descartável e a arte."
+        },
+        {
+          "letra": "D",
+          "texto": "a reciclagem associada ao poder transformador inerente à arte pode contribuir para a preservação do meio ambiente e para a inclusão social, criando um contraste entre o lixo e a arte, entre o descartável e o valioso, entre o invisível e o visível."
+        },
+        {
+          "letra": "E",
+          "texto": "a visibilidade conseguida com o documentário tornou a atividade dos catadores mais valorizada, na medida em que eles se reconheceram como artistas, mesmo ganhando pouco e dependendo da venda dos recicláveis para viver. Cena do documentário “Lixo Extraordinário” (2011) Quatro dos trabalhos produzidos durante o documentário “Lixo Extraordinário” (2008) A Morte de Marat (releitura) – 2008 SSA UPE – 1ª FASE 1º DIA 11 Os modos como os autores do campo artístico-literário abordam os lugares do país também são bastante peculiares. Veja, por exemplo, no Texto 8, um poema, como a cidade de Salvador é retratada. Texto 8 PONDO OS OLHOS PRIMEYRAMENTE NA SUA CIDADE CONHECE, QUE OS MERCADORES SÃO O PRIMEYRO MOVEL DA RUINA, EM QUE ARDE PELAS MERCADORIAS INUTEIS, E ENGANOSAS. Triste Bahia! Ó quão dessemelhante Estás, e estou do nosso antigo estado! Pobre te vejo a ti, tu a mi empenhado, Rica te vejo eu já, tu a mi abundante. A ti trocou-te a máquina mercante, Que em tua larga barra tem entrado, A mim foi-me trocando, e tem trocado Tanto negócio, e tanto negociante. Deste em dar tanto açúcar excelente Pelas drogas inúteis, que abelhuda Simples aceitas do sagaz Brichote. Oh se quisera Deus, que de repente Um dia amanheceras tão sisuda Que fora de algodão o teu capote! MATOS, Gregório. Poesias selecionadas. 3. ed. São Paulo: FTD, 1998. p. 141."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://istoe.com.br/",
+        "https://extra0rdinarios.wordpress.com/",
+        "https://istoe.com.br/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q13",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 8 é um dos poemas de Gregório de Matos Guerra declamado no filme Gregório de Mattos (2003), da diretora Ana Carolina. Ao lado do texto, é retratada a cena do filme em que esse poema é",
+      "comando": "declamado, num momento de crítica às mudanças que tornaram a Bahia um(a)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "local mais comercial."
+        },
+        {
+          "letra": "B",
+          "texto": "cidade mais abastada."
+        },
+        {
+          "letra": "C",
+          "texto": "lugar de muito pecado."
+        },
+        {
+          "letra": "D",
+          "texto": "vila menos romântica."
+        },
+        {
+          "letra": "E",
+          "texto": "canto mais religioso."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q14",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A dança, como tema da cultura corporal, é uma forma de expressão artística que pode refletir as características de uma determinada cultura, podendo ser classificada como danças populares, danças teatrais, danças da mídia, danças de salão, entre outras formas. Em relação especificamente às danças populares pernambucanas, elas são inerentes à cultura popular do estado e, entre suas diversas características, representam os costumes, as festividades e apresentam sua classificação organizada em ciclos (carnavalesco, junino, afro e natalino).",
+      "comando": "Assim, com relação às danças populares de Pernambuco, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A dança do ventre é uma dança originária de antes da escrita, considerada um tipo de dança urbana brasileira com influências europeias."
+        },
+        {
+          "letra": "B",
+          "texto": "O xote é um exemplo de dança popular muito presente nas festas juninas e não apresenta relação com o forró."
+        },
+        {
+          "letra": "C",
+          "texto": "O frevo é uma dança popular do Brasil, originária de Pernambuco e atualmente reconhecida como patrimônio cultural imaterial da humanidade."
+        },
+        {
+          "letra": "D",
+          "texto": "O funk é uma dança teatral brasileira, historicamente de matriz indígena, nascida na época do Brasil Colônia, em Pernambuco."
+        },
+        {
+          "letra": "E",
+          "texto": "O coco de roda é uma dança do ciclo carnavalesco que representa historicamente os costumes das populações indígena e europeia. SSA UPE – 1ª FASE 1º DIA 12 Numa interface entre os campos artístico-literário, jornalístico-midiático e da vida pessoal, encontramos o exemplo do Texto 09, webstories da Página Quatro cinco um que descrevem a vida de um poeta símbolo do Recife, Miró da Muribeca (1960-2022). Texto 09 Acesso em: 10 jun. 23."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://webstories.quatrocincoum.com.br/quem-foi-miro-da-muribeca/"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q15",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 09 explica um pouco da vida de Miró da Muribeca, poeta da literatura pernambucana contemporânea, caracterizado no webstory como um poeta performático. No trecho de poema também",
+      "comando": "apresentado no texto, essa performatividade é marcada na crítica que se percebe na",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "personificação da figura de Deus."
+        },
+        {
+          "letra": "B",
+          "texto": "recorrência a elementos musicais."
+        },
+        {
+          "letra": "C",
+          "texto": "utilização do verso com rima livre."
+        },
+        {
+          "letra": "D",
+          "texto": "dúvida estabelecida na estrofe."
+        },
+        {
+          "letra": "E",
+          "texto": "presença da cultura recifense. Entrelaçando os campos de atuação na vida pessoal e o campo artístico-literário, há outras formas cômicas de retratar uma cidade e seu povo, como é feito no Texto 10, uma tira. Texto 10 SSA UPE – 1ª FASE 1º DIA 13"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://newtonfoot.com.br/cartas-chilenas-uma-historia-do-tempo-da-inconfidencia/. Acesso em: 10 jun. 23"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q16",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na tirinha (Texto 10), apresenta-se uma crítica a um costume social, o endividamento financeiro das pessoas. O texto é construído a partir de relações intertextuais explícitas com a obra Cartas Chilenas, da Tomás Antônio Gonzaga, que também tece críticas nesse estilo à sociedade mineira da época em que o poema foi escrito. Além da temática, a relação intertextual entre a tira e a obra de",
+      "comando": "Gonzaga é explicitada pelo uso",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do jogo de palavras entre o verbo ‘jurar’ e o substantivo ‘juro’."
+        },
+        {
+          "letra": "B",
+          "texto": "das diferentes expressões faciais para marcar os personagens."
+        },
+        {
+          "letra": "C",
+          "texto": "da menção ao destinatário das Cartas, o ‘amigo Doroteu’."
+        },
+        {
+          "letra": "D",
+          "texto": "da crítica expressa no trecho ‘não existe povo mais endividado’."
+        },
+        {
+          "letra": "E",
+          "texto": "do cenário que faz remissão ao tempo da literatura colonial."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q17",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "As três imagens a seguir são exemplos de arte mural, ramo/gênero de expressão artística que inicia nos primórdios da História da Arte e segue até a contemporaneidade. Imagem 1 Imagem 2 Sitio Arqueológico da Pedra Pintada – Acervo: Instituto Estrada Real Imagem 3 “Del porfirismo a la revolución”. David Alfaro Siqueiros (Mural, 1954) grafiteiros-do-recife-se-reunem-em-ultimo-mutirao-de- 2019-no-bairro-do-toto/. Acesso em: 2 abr. 2023. Observe o que se afirma das imagens e assinale a",
+      "comando": "alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pintura rupestre produzida pelos homens pré-históricos e o grafite utilizam-se de detalhes, baixos e altos relevos e irregularidades do suporte, para incorporá-los na composição das imagens e dos materiais (pigmentos e instrumentos)."
+        },
+        {
+          "letra": "B",
+          "texto": "O muralismo mexicano é uma forma de arte pública como o grafite, tendo ambos estreita relação com a arquitetura, podendo explorar o caráter plano de uma parede ou criar o efeito de uma nova área de espaço."
+        },
+        {
+          "letra": "C",
+          "texto": "A arte mural utiliza como suporte grandes espaços em duas dimensões, geralmente fixos, de grandes proporções, podendo ser paredes, pisos e tetos, de pedra, concreto, cerâmica ou outros materiais."
+        },
+        {
+          "letra": "D",
+          "texto": "A arte mural promove uma exposição permanente de obras artísticas, e essa interação com o público desperta a consciência crítica de um contingente significativo de pessoas."
+        },
+        {
+          "letra": "E",
+          "texto": "A temática social, assim como o registro do cotidiano, são temas comuns encontrados em pinturas em quadros, expostos em paredes, galerias e museus e na arte mural, o que promove uma democracia social de acesso à arte. SSA UPE – 1ª FASE 1º DIA 14 Também entrelaçando os campos de atuação na vida pessoal e o campo artístico-literário, há formas mais líricas de retratar uma cidade, como é feito no Texto 11, um guia turístico da cidade de Olinda, escrito por Gilberto Freyre. Texto 11 O Nome Diz-se que foi assim: que “hum Gallego criado de Duarte Coelho [...] andando com outros por entre o mato buscando o sítio em que se edificasse [a vila], achando este que he em hum monte alto, disse com exclamação de alegria, Olinda”. Foi esta a tradição que Frei Vicente do Salvador recolheu nas notas de História do Brasil que acabou de escrever em 1627. Outro frade, o beneditino Dom Domingos de Loreto Couto e, depois dele, o inglês Southey, afirmam, em seus escritos, que foi o próprio Duarte Coelho, primeiro donatário de Pernambuco, que exclamou diante do monte: “Ó linda situaçam para se fundar huma villa” Oh! linda teria se aquietado em Olinda. Mas veio Varnhagen, com seus cuidados de quem quer a História uma horta burguesa, limpa de toda imaginação poética e de toda tradição popular e sugeriu que o nome Olinda talvez fosse o de alguma quinta, casa ou burgo de Portugal que o primeiro senhor da Nova Lusitânia quisera perpetuar no Brasil. Olinda, lembrou ainda mestre Varnhagen, era o nome de uma das belas damas da novela Amadis de Gaula, cuja leitura estava muito em voga em Portugal nos primeiros tempos da colonização do Brasil. Alfredo de Carvalho reforçou anos depois os argumentos do mestre de Sorocaba recordando que perto de Lisboa existem lugares com os nomes de Linda-a-Pastora e Linda-a-Velha. Pesquisadores portugueses mais novos vão além: sugerem que o nome Olinda talvez seja árabe. Qualquer das origens sugeridas para o nome de Olinda me parece que tem seu quê de poético – mesmo a que oferece o prosaico Varnhagen. Afinal, dar-se ao lugar onde se vai levantar uma vila no Brasil de 1500 o velho nome de uma freguesia, de uma casa ou de uma quinta de Portugal é prova de muito bom sentimento e de apego saudoso à casa antiga ou ao sítio pequeno que se deixou em busca de fortuna ou glória nos ermos da América. FREYRE, Gilberto. Olinda: 2º guia prático, histórico e sentimental de cidade brasileira. 6. ed. São Paulo: Global, 2007. p. 23."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://balcaonews.com.br/ Acesso em: 27/04/23.",
+        "definicionesyconceptos.com/ Acesso em: 02/04/23.",
+        "https://www.anf.org.br/grafiteiras-e-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q18",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O Texto 11 apresenta algumas versões da origem do nome de Olinda, cidade vizinha da capital",
+      "comando": "pernambucana. Uma das teses registradas, de caráter literário, é a de que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o criado de Duarte Coelho teria se encantado com o local."
+        },
+        {
+          "letra": "B",
+          "texto": "o próprio Duarte Coelho teria se impressionado com a vila."
+        },
+        {
+          "letra": "C",
+          "texto": "uma quinta, casa ou burgo de Portugal já tivesse esse nome."
+        },
+        {
+          "letra": "D",
+          "texto": "uma personagem de novela teria sido a inspiração do nome."
+        },
+        {
+          "letra": "E",
+          "texto": "a descoberta mais recente é que o nome tem origem árabe."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q19",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a seguir o resumo de um trabalho de pesquisa, de título Artivismo Indígena e Indigenista. Esta pesquisa realiza uma revisão da construção cultural da imagem do “índio”, por meio tanto das Artes Visuais como dos usos e apropriações das culturas indígenas, dos processos da colonização portuguesa, até o romantismo indianista e a antropofagia modernista, que seguem vigentes na era contemporânea. Também trata de como os processos de globalização econômica e cultural trouxeram, mediante fenômenos híbridos, novas realidades interculturais que nos permitem repensar a noção de identidade dos povos e das culturas indígenas, imersas hoje em processos de afirmação identitária mediante a presença da chamada Cibercultura. Ainda defende que, em razão dos discursos pós- modernos, surge um tipo de arte que pode ser denominado Artivismo (Arte + Ativismo). Ou seja, são obras de arte que representam um questionamento político-histórico-cultural sobre o racismo, o classismo ou o sexismo. Nessas obras, os artistas utilizam-se da liberdade artística para questionar o poder e gerar novos modelos de diálogo; debatem ativismo político e reflexão crítica a favor das culturas marginais. Nesse caso, a ideia de Artivismo Indígena e Indigenista faz referência tanto às obras de arte que se envolvem politicamente com a representação indígena dentro da sociedade hegemônica brasileira como às suas lutas político-culturais em voga. QUESADA, Luis Roberto Andrade. Artivismo indígena e indigenista. Disponível em: repositorio.unesp.br/ Acesso em: 10/06/23. Adaptado. SSA UPE – 1ª FASE 1º DIA 15 Tomando como base o texto, qual das obras descritas a seguir contribui para a desconstrução da imagem e identidade de “índio” vigentes na era contemporânea e que vão ao encontro da ideia de",
+      "comando": "Artivismo Indígena?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "hackeando-a-33a-bienal-de-artes-de-sao-paulo-1-2/ “Pajé-Onça Hackeando a 33a Bienal de Artes de São Paulo”. Performance de Denilson Baniwa (2018). Em um videoperformance de 15 minutos postado nas redes sociais, o artista indígena faz um discurso-manifesto sobre a arte e a cultura indígena atual."
+        },
+        {
+          "letra": "B",
+          "texto": "descobrimento-do-brasil-candido.html “Descobrimento do Brasil”. Óleo sobre tela, 26 x 34,2 cm, de Cândido Portinari (1956). Portinari foi um pintor brasileiro, o principal tema das suas obras foram os problemas sociais, com as quais denunciava as desigualdades sociais."
+        },
+        {
+          "letra": "C",
+          "texto": "construcao-de-personagens/ “A Missão”. Filme dirigido por Roland Joffé com Robert De Niro, Jeremy Irons (1986). Um jesuíta entra em contato com os nativos da região sul do Brasil, conseguindo se aproximar deles por meio da música. Ganhou o Oscar de melhor fotografia."
+        },
+        {
+          "letra": "D",
+          "texto": "“Caboclinhos”, dança/ folguedo popular do Nordeste; o primeiro registro data de 1584. Reconhecido como Patrimônio Cultural Imaterial do Brasil pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan)."
+        },
+        {
+          "letra": "E",
+          "texto": "obra14525/danca-dos-tarairiu-tapuias “Dança dos Tapuias”. Óleo sobre tela, 168×294 cm, de Albert Eckhout, século XVII. A grande dimensão da tela para a época e os corpos nus retratados contrariaram a cultura europeia renascentista. SSA UPE – 1ª FASE 1º DIA 16 As questões de 20 a 23 avaliam o conhecimento de língua estrangeira (Inglês ou Espanhol) de acordo com a sua opção de idioma indicado no ato da inscrição. Questões de 20 a 23 (Opção Inglês) Text 12 (for question 20) A Giant Telescope Grows in Chile Photograph by Marcos Zegers. LAS CAMPANAS OBSERVATORY, Chile – To walk among the observatory domes of the Atacama Desert is to brush your hair with the stars. The Atacama, on a plateau high in the Chilean Andes, is one of the driest and darkest places in the world. During the day one can see to Bolivia, far to the east, where clouds billow into thunderstorms that will never moisten this region. At night, calm, unruffled winds off the Pacific Ocean produce some of the most incredible stargazing conditions on Earth. One evening in late January the sky was so thick with stars that the bones of the constellations blurred into the background. The Milky Way, our home galaxy, was rolling straight overhead, and the Large and Small Magellanic Clouds, satellite galaxies of our own, floated alongside like ghosts. The Southern Cross, that icon of adventure and romance, loomed unmistakably above the southern horizon. In the last half-century, astronomers from around the world have flocked to Chile and its silky skies, and now many of the largest telescopes on Earth have taken root along a sort of observatory alley that runs north-south for some 800 miles along the edge of the Atacama. By Dennis Overbye Acesso em: 15 jun. 2023. Adaptado."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.pipaprize.com/denilson-baniwa/paje-onca-",
+        "http://juarezribeiroa.blogspot.com/2018/08/o-",
+        "https://amenteemaravilhosa.com.br/a-missao-exemplo-",
+        "http://www.terrabrasileira.com.br/folclore2/e09cabocl.html",
+        "https://enciclopedia.itaucultural.org.br/",
+        "https://www.nytimes.com/2023/04/18/science/astronomy-telescopes-magellan-chile.html"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q20",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Com base nas informações do Texto 12, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os ventos fortes vindos do Oceano Pacífico produzem, no deserto do Atacama, as condições perfeitas para a observação de estrelas raras de nossa galáxia."
+        },
+        {
+          "letra": "B",
+          "texto": "Astrônomos do mundo inteiro decidiram explorar o deserto do Atacama para descobrir as melhores condições de observação até a metade deste século."
+        },
+        {
+          "letra": "C",
+          "texto": "O Atacama, situado num planalto dos Andes chilenos, é um dos lugares mais secos e escuros do mundo, mas durante o dia é possível avistar a Bolívia ao leste."
+        },
+        {
+          "letra": "D",
+          "texto": "É possível fazer observações sem uso de telescópio durante o mês de janeiro, e qualquer um pode identificar as constelações mais românticas de nossa galáxia."
+        },
+        {
+          "letra": "E",
+          "texto": "O Chile costuma receber grandes telescópios e os astrônomos mais requisitados do mundo para darem palestras e fazerem experiências sob o céu do Atacama. SSA UPE – 1ª FASE 1º DIA 17 Text 13 (for question 21)"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q21",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o cartum a seguir.",
+      "comando": "Assinale a alternativa que registra CORRETAMENTE o sentido humorístico do cartum. Nele, o autor",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ilustra a falta de entendimento de certos colegas, que querem se reunir on-line, porém em dias diferentes."
+        },
+        {
+          "letra": "B",
+          "texto": "critica as dificuldades que certas pessoas têm de usar as tecnologias quando estão no espaço doméstico."
+        },
+        {
+          "letra": "C",
+          "texto": "ironiza os usuários que não conseguem definir as coisas mais simples quando estão em reunião on-line."
+        },
+        {
+          "letra": "D",
+          "texto": "sugere que algumas pessoas assumem um comportamento antissocial e autoritário quando trabalham on-line."
+        },
+        {
+          "letra": "E",
+          "texto": "ilustra, com exagero, que os funcionários estão trabalhando on-line, mas ficam desconectados do tempo social. Text 14 (for questions 22 and 23) AA193IUQ#image=8 Acesso em: 19/05/2023. SSA UPE – 1ª FASE 1º DIA 18"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.ba-bamail.com/humor/20-hilarious-comics-filled-with-wit-humor-and-fun/ Acesso em: 14 abr. 2023.",
+        "https://www.msn.com/en-us/entertainment/comics/hagar-the-horrible-by-chris-browne/ss-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q22",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na tira cômica, o sentido humorístico é produzido pela reação de Hagar, no 2º quadrinho, deixando",
+      "comando": "transparecer que ele",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ignora os conselhos e, com sua habitual rebeldia, desafia o religioso a acompanhá-lo até a velha taverna."
+        },
+        {
+          "letra": "B",
+          "texto": "rejeita ser tratado como “irmão” pelo religioso e responde com ironia aos conselhos, agindo à moda dos vikings."
+        },
+        {
+          "letra": "C",
+          "texto": "supõe que está agindo mal e inventa algo para despistar o sacerdote, a fim de chegar logo à sua taverna favorita."
+        },
+        {
+          "letra": "D",
+          "texto": "compreende o que lhe diz o sacerdote e despede-se dele, mostrando-lhe que está bem perto de sua residência."
+        },
+        {
+          "letra": "E",
+          "texto": "entende a fala do religioso apenas no sentido denotativo e mostra que conhece bem o caminho da taverna."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q23",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No 1º quadrinho da tira, ao dizer “Hagar, my brother, I fear (...)”, o propósito comunicativo do",
+      "comando": "sacerdote é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "expressar alívio."
+        },
+        {
+          "letra": "B",
+          "texto": "exprimir satisfação."
+        },
+        {
+          "letra": "C",
+          "texto": "mostrar-se severo."
+        },
+        {
+          "letra": "D",
+          "texto": "expressar receio."
+        },
+        {
+          "letra": "E",
+          "texto": "manifestar confiança. Questões de 20 a 23 (Opção Espanhol) Texto 12 Cuando reciclar plásticos no es suficiente: ¿qué más hay por hacer? Los científicos vienen denunciando desde hace tiempo la amenaza que representa la economía de los plásticos para el planeta. Más de tres cuartas partes de los desechos marinos en los mares del mundo son de plástico y la mayoría proviene de fuentes terrestres. De continuar con el comportamiento actual, no solo los residuos de plástico que acabarán en los océanos se triplicarán para 2040, sino que será imposible afrontar de manera eficaz la triple crisis que vive el planeta: la climática, pérdida de biodiversidad por contaminación y proliferación de desechos. En síntesis, “la economía de los plásticos es fuente de una contaminación sin límites: asfixiando los ecosistemas; calentando el clima; dañando nuestra salud”, dice Inger Andersen, directora ejecutiva del Programa de las Naciones Unidas para el Medio Ambiente (Unep, por sus siglas en inglés). Para hacer frente al desafío, con repercusiones económicas, sociales y medioambientales, la Asamblea de Naciones Unidas para el Medio Ambiente, que reúne a 193 Estados, puso en marcha el año pasado un Comité Internacional de Negociación con el objetivo de diseñar un instrumento jurídicamente vinculante que aborde la contaminación plástica a través de acciones urgentes e intervenciones eficaces a lo largo de todo el ciclo de vida del material. SSA UPE – 1ª FASE 1º DIA 19 No basta con reciclar En la plenaria convocada para avanzar hacia un tratado que sea histórico, Inger Andersen fue insistente en su discurso: “Para salir de este lío no basta con reciclar. La infraestructura de reciclado es incapaz de hacer frente a los volúmenes actuales. Invertir simplemente en botes más grandes y en más personal para que lo transporten no solucionará el problema”. Andersen afirmó que eliminando con determinación el plástico innecesario, rediseñando completamente los productos que envolvemos en este material y trasformando totalmente el mercado para reducir drásticamente el flujo de plásticos vírgenes, la comunidad internacional podrá hacer frente a esta problemática. “Una transformación total que reduzca la excesiva dependencia de la sociedad del plástico. Una transformación que cree nuevos modelos de negocio y oportunidades de mercado, porque no se trata de luchar contra los beneficios, sino contra la contaminación”, subrayó Inger Andersen. Acceso en 26 de junio de 2023. Todas las preguntas a continuación se refieren al texto 12"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.eltiempo.com/vida/medio-ambiente/reciclar-plasticos-no-es-suficiente-que-mas-hacer-780339"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q20-V2",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "¿La economía de los plásticos en el ecosistema puede resultar en cuál de los problemas indicados",
+      "comando": "a continuación?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Deforestaciones."
+        },
+        {
+          "letra": "B",
+          "texto": "Contaminación del aire."
+        },
+        {
+          "letra": "C",
+          "texto": "Daños a la salud humana."
+        },
+        {
+          "letra": "D",
+          "texto": "Desaparecimiento de ríos."
+        },
+        {
+          "letra": "E",
+          "texto": "Desaparecimiento de océanos."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q21-V2",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "Indique una acción que puede contribuir para la disminución de plásticos en el ecosistema.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Consumir productos reutilizables."
+        },
+        {
+          "letra": "B",
+          "texto": "Consumir menos industrializados."
+        },
+        {
+          "letra": "C",
+          "texto": "Consumir productos artesanales."
+        },
+        {
+          "letra": "D",
+          "texto": "Evitar consumos en exceso."
+        },
+        {
+          "letra": "E",
+          "texto": "Evitar productos industrializados."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q22-V2",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "¿Por qué reciclar no es la única solución posible para frenar la contaminación plástica?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "La población no contribuye con las acciones de reciclado porque no es estimulada."
+        },
+        {
+          "letra": "B",
+          "texto": "Reciclar es una acción que todavía no está incorporada a la rutina de la población."
+        },
+        {
+          "letra": "C",
+          "texto": "Reciclar es una acción poco estimulada y por eso pocos la incluyen en su rutina."
+        },
+        {
+          "letra": "D",
+          "texto": "No hay políticas públicas adecuadas para la infraestructura de reciclado."
+        },
+        {
+          "letra": "E",
+          "texto": "La infraestructura de reciclado no es suficiente para los altos volúmenes de plástico."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q23-V2",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "En “Una transformación que cree nuevos modelos de negocio y oportunidades de mercado, porque no se trata de luchar contra los beneficios, sino contra la contaminación”, la palabra sino indica una",
+      "comando": "relación de adversidad que permite comprender que Inger Andersen",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "niega los beneficios del plástico."
+        },
+        {
+          "letra": "B",
+          "texto": "rechaza los beneficios del plástico."
+        },
+        {
+          "letra": "C",
+          "texto": "resiste en aceptar los beneficios del plástico."
+        },
+        {
+          "letra": "D",
+          "texto": "defiende la lucha contra la contaminación plástica."
+        },
+        {
+          "letra": "E",
+          "texto": "defiende la lucha por los beneficios del plástico. SSA UPE – 1ª FASE 1º DIA 20"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q24",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise as informações a seguir. Eles são construídos (e descontruídos) dentro de escalas. Podem ter um caráter permanente, mas também podem ter uma existência periódica, cíclica. Não obstante essa riqueza de situações, não apenas o senso comum, mas também a maior parte da literatura científica, tradicionalmente reduziu o território à sua forma mais grandiloquente e carregada de carga ideológica: o território nacional. SOUZA, M. J. L. O território: sobre o espaço e poder, autonomia e desenvolvimento. In: Geografia: conceitos e temas. 13. ed. Rio de Janeiro: Bertrand, 2010. Adaptado. Assinale a alternativa cuja temática demanda uma análise do suporte científico do conceito em",
+      "comando": "questão.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "De acordo com o projeto do Marco Temporal, se a comunidade indígena não estava presente no local antes de 1988, independentemente da causa, a terra não poderá ser reconhecida como tradicionalmente ocupada."
+        },
+        {
+          "letra": "B",
+          "texto": "Após uma solicitação para a abertura do processo junto ao Conselho Estadual de Preservação do Patrimônio Cultural, o reisado agora é oficialmente considerado Patrimônio Cultural Imaterial de Pernambuco."
+        },
+        {
+          "letra": "C",
+          "texto": "A triste história do desaparecimento dos Saltos de Sete Quedas para construção da Usina Hidrelétrica de Itaipu trouxe também um indesejável impacto ao aspecto cênico, afetando o cotidiano dos nativos e o turismo."
+        },
+        {
+          "letra": "D",
+          "texto": "Por reivindicação da população, durante a realização de uma série de fóruns, justificados pela pouca identidade entre os municípios (cultural, política, etc.), e, por sugestão de deputados, foi criada a 11ª RD do Sertão Central."
+        },
+        {
+          "letra": "E",
+          "texto": "Todos apontaram que é preciso conectar diversas instituições de apoio para viabilizar e fortalecer o atendimento às mulheres vítimas de violência. Um dos equipamentos integrantes dessa estrutura é a Casa da Mulher Brasileira."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q25",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No século XX, a revolução historiográfica ampliou o conceito de fonte histórica. Vejamos um trecho de um dos mais importantes livros desse século, Primavera Silenciosa, escrito pela bióloga norte-americana Rachel Carson em 1962: [Na] medida em que o ser humano avança rumo ao seu objetivo de conquistar a natureza, ele vem escrevendo uma deprimente lista de destruições, dirigidas não só contra a Terra em que ele habita como também contra os seres vivos que a compartilham com ele (p. 83).",
+      "comando": "Sobre esse texto, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "foi pioneiro em tratar da Crise Ambiental, assunto não concernente à ciência histórica."
+        },
+        {
+          "letra": "B",
+          "texto": "poderia ser uma fonte histórica, mas documentos históricos precisam ser mais antigos."
+        },
+        {
+          "letra": "C",
+          "texto": "retrata o tempo em que foi escrito, e por isso pode ser analisado como fonte histórica."
+        },
+        {
+          "letra": "D",
+          "texto": "não está devidamente qualificado para ser fonte histórica por ser um texto de biologia."
+        },
+        {
+          "letra": "E",
+          "texto": "foi escrito por alguém que não era profissional de história, por isso não convém à área. CIÊNCIAS HUMANAS E SOCIAIS APLICADAS Questões de 24 a 45 SSA UPE – 1ª FASE 1º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q26",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia os textos a seguir. O racismo é uma forma de violência simbólica que se manifesta na exclusão, na discriminação e na inferiorização de grupos humanos com base em critérios arbitrários de diferença. A filosofia, como atividade crítica e reflexiva, tem o papel de questionar e denunciar as formas de racismo presentes na sociedade, bem como de contribuir para a construção de uma cultura de respeito à diversidade e aos direitos humanos. SILVA, T. T. da. Racismo e antirracismo na educação. São Paulo: Selo Negro, 2003. p. 11. A filosofia ocidental é marcada por uma concepção eurocêntrica que tende a ignorar ou desvalorizar as contribuições de outras tradições filosóficas, especialmente as oriundas da África, da Ásia e da América Latina. Essa concepção é uma forma de racismo epistêmico que nega a pluralidade e a riqueza do pensamento humano. Para superar essa limitação, é preciso reconhecer e valorizar a diversidade filosófica como um patrimônio da humanidade. SANTOS, B. S. Epistemologias do Sul. São Paulo: Cortez, 2010. p. 15. Com base nos textos, assinale a alternativa que apresenta uma relação correta entre filosofia e",
+      "comando": "racismo.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A filosofia é uma forma de racismo, pois impõe uma visão eurocêntrica e elitista do conhecimento."
+        },
+        {
+          "letra": "B",
+          "texto": "A filosofia é indiferente ao racismo, pois se ocupa apenas de questões abstratas e universais."
+        },
+        {
+          "letra": "C",
+          "texto": "A filosofia é uma aliada do racismo, pois justifica teoricamente as diferenças biológicas e sociais entre as raças."
+        },
+        {
+          "letra": "D",
+          "texto": "A filosofia é uma opositora do racismo, pois denuncia as contradições e as injustiças que ele produz."
+        },
+        {
+          "letra": "E",
+          "texto": "A filosofia é uma vítima do racismo, pois sofre com a censura e a perseguição dos grupos dominantes."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q27",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a notícia a seguir. ainda-afeta-os eua/. Acesso em: 15 de junho de 2023.",
+      "comando": "Assinale a alternativa CORRETA em relação ao fenômeno a que esse fato está associado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Maritimidade, que direciona o movimento das massas de ar."
+        },
+        {
+          "letra": "B",
+          "texto": "Movimento de rotação, que exerce influência na direção dos ventos."
+        },
+        {
+          "letra": "C",
+          "texto": "Ondas de leste, que amenizam a temperatura e a umidade do oceano."
+        },
+        {
+          "letra": "D",
+          "texto": "Pressão atmosférica, que intensifica a amplitude térmica local."
+        },
+        {
+          "letra": "E",
+          "texto": "Efeito estufa, que amplia a concentração da fumaça das queimadas. SSA UPE – 1ª FASE 1º DIA 22"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.estadao.com.br/internacional/fumaca-de-incendios-florestais-no-canada-atinge-a-noruega-e-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q29",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. O machismo é uma forma de opressão que afeta as mulheres e também os homens, pois impõe padrões de comportamento e de identidade que limitam a liberdade e a diversidade de todos. O machismo se manifesta em diversas esferas da vida social, como na família, na escola, no trabalho, na política, na cultura e na religião. O machismo também está relacionado com outras formas de discriminação, como o racismo, a homofobia, a transfobia e a xenofobia. Ruth Manus, Guia Prático Antimachismo, p. 15.",
+      "comando": "Sobre a relação entre machismo, política e ética, é correto afirmar que o machismo é um problema",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exclusivamente privado e não tem relação com a política ou a ética."
+        },
+        {
+          "letra": "B",
+          "texto": "cultural, que pode ser combatido por meio de políticas públicas que promovam a igualdade de gênero e a educação ética."
+        },
+        {
+          "letra": "C",
+          "texto": "natural, que não pode ser mudado por meio de políticas públicas ou de educação ética."
+        },
+        {
+          "letra": "D",
+          "texto": "político, que pode ser resolvido por meio de leis que punam os agressores e protejam as vítimas."
+        },
+        {
+          "letra": "E",
+          "texto": "ético, que pode ser superado por meio de uma mudança de valores e atitudes individuais. A postura de Cebolinha, criticada por Mônica, representa uma visão de mundo muito presente"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q30",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "",
+      "comando": "em certas correntes historiográficas, que é a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "monogenia humana."
+        },
+        {
+          "letra": "B",
+          "texto": "superioridade étnico-cultural."
+        },
+        {
+          "letra": "C",
+          "texto": "nobreza hereditária."
+        },
+        {
+          "letra": "D",
+          "texto": "dominação dos meios de produção."
+        },
+        {
+          "letra": "E",
+          "texto": "sociedade estamental. SSA UPE – 1ª FASE 1º DIA 23"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q30-V2",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a figura a seguir. Sismos ocorridos no Brasil de 1767 a 2006 TESSINARI, C. C. G.; DIAS NETO, C. M. Tectônica global. In: TEIXEIRA, W.; FAIRCHILD, TOLEDO.; M. C. T.; TAIOLI, F. (orgs).Decifrando a Terra. 2. ed. São Paulo: Companhia Editora Nacional, 2009.",
+      "comando": "Interpretando as informações da figura, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Norte concentra a maior porção de atividade sísmica, principalmente no Acre, devido ao limite convergente das placas."
+        },
+        {
+          "letra": "B",
+          "texto": "A colisão da placa oceânica com a placa continental americana é o que provoca os abalos no litoral do Sudeste."
+        },
+        {
+          "letra": "C",
+          "texto": "Os eventos registrados no Nordeste são antigos, intraplaca e têm sua origem na ativação de falhas geológicas."
+        },
+        {
+          "letra": "D",
+          "texto": "As movimentações das placas, originadas pela reativação tectônica, são registradas com menor profundidade no Centro-Oeste."
+        },
+        {
+          "letra": "E",
+          "texto": "O contato frontal estabelecido entre os limites conservativos das placas operam em todo país, com menor magnitude no Sul."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q31",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Pesquisas arqueológicas realizadas na comunidade São Bento, na cidade do Crato, Ceará, têm revelado muitos fatos sobre a presença indígena na região. Restos de fogueiras apontam para essa presença há cerca de 2.400 anos. Nas escavações, foi encontrada uma importante diversidade de fragmentos e vasilhas em cerâmica, ricamente decoradas. Entre outros artefatos, também foram encontradas peças que compunham a estrutura de fusos, evidenciando a prática da tecelagem.",
+      "comando": "Nesse texto, temos registrada a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "presença indígena concentrada nas zonas litorâneas, mais úmidas."
+        },
+        {
+          "letra": "B",
+          "texto": "guerra como uma ocorrência constante entre essas populações."
+        },
+        {
+          "letra": "C",
+          "texto": "pecuária de gado miúdo que ocorria de forma limitada."
+        },
+        {
+          "letra": "D",
+          "texto": "ocupação territorial que se deu com o advento dos colonizadores."
+        },
+        {
+          "letra": "E",
+          "texto": "invenção de tecnologias de sobrevivência apropriadas ao ambiente. SSA UPE – 1ª FASE 1º DIA 24"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.blognegronicolau.com.br/2021/10/. Acesso em: 17/04/23."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q32",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem e trecho a seguir. Surtsey, na Islândia, formou-se em três anos e meio",
+      "comando": "Acerca desse contexto, pode-se afirmar CORRETAMENTE que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o magma expelido do interior da Terra é responsável pela formação de morfoesculturas sedimentares nas ilhas."
+        },
+        {
+          "letra": "B",
+          "texto": "as erupções vulcânicas, originadas nas cadeias meso-oceânicas, são a causa da formação desse tipo de morfoestrutura."
+        },
+        {
+          "letra": "C",
+          "texto": "os arcos de ilhas são resultados de ações das dinâmicas exógenas da Terra, desde os processos do manto terrestre."
+        },
+        {
+          "letra": "D",
+          "texto": "os ejetólitos vulcânicos predominam no solo das ilhas, uma vez que são base da formação do seu processo orgânico."
+        },
+        {
+          "letra": "E",
+          "texto": "os fluxos piroclásticos são processos endógenos da Terra de mais impacto na formação das ilhas vulcânicas."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://surtsey.is/. Acesso em: 15 jun. 2023."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q33",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na música Reconvexo (1989), o compositor Caetano Veloso escreveu: Eu sou a chuva que lança a areia do Saara Sobre os automóveis de Roma Eu sou a sereia que dança, a destemida Iara Água e folha da Amazônia Eu sou a sombra da voz da matriarca da Roma Negra Você não me pega, você nem chega a me ver Meu som te cega, careta, quem é você?",
+      "comando": "A \"Roma Negra\" mencionada refere-se a Salvador. Essa comparação entre as duas cidades evoca",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a presença abundante de pessoas negras em Roma."
+        },
+        {
+          "letra": "B",
+          "texto": "os ritmos musicais soteropolitanos, de origem latina."
+        },
+        {
+          "letra": "C",
+          "texto": "o duplo expansionismo, conquista da Itália e do Recôncavo."
+        },
+        {
+          "letra": "D",
+          "texto": "o passado escravocrata compartilhado por ambas."
+        },
+        {
+          "letra": "E",
+          "texto": "a significativa influência cultural exercida por ambas. Formada entre 1963 e 1967, ela tem servido como um laboratório natural para estudos geológicos, geomorfológicos, da flora e da fauna. SSA UPE – 1ª FASE 1º DIA 25"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q34",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Analise os dados a seguir. Proporção de área desmatada no Brasil em 2022 Relatório anual de desmatamento no Brasil 2022 – São Paulo, Brasil. MapBiomas, 2023. 125 páginas. Os gráficos trazem informações de grande impacto de ordem ambiental, com repercussões significativas para a sociedade brasileira em todo território nacional. A análise dos dados e o",
+      "comando": "conhecimento do assunto permitem responder CORRETAMENTE que,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na Caatinga, ocorrem desmatamentos em maior proporção nas formações campestres, cuja madeira é usada na indústria madeireira e em carvoarias do Sertão."
+        },
+        {
+          "letra": "B",
+          "texto": "no Brasil, predominam os desmatamentos nas formações florestais, seguidos da formação savânica, sendo a Mata dos Cocais um exemplo recorrente."
+        },
+        {
+          "letra": "C",
+          "texto": "nos biomas da Caatinga e Cerrado, localizados no mesmo domínio morfoclimático, ocorre alta proporção de desmatamento na sua formação savânica."
+        },
+        {
+          "letra": "D",
+          "texto": "nos biomas do Pantanal e Pampa, ocorre desmatamento semelhante ao da formação campestre, o que é causado pelo impacto da extração mineral."
+        },
+        {
+          "letra": "E",
+          "texto": "nos biomas Amazônia, Mata Atlântica e Pampa, predomina o desmatamento em formações florestais, como é o caso da Mata de Araucárias na Região Sul."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://alerta.mapbiomas.org/relatorio. Acesso em: 16 jun. 2023. (Adaptado)"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q35",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir. [Interseccionalidade é] uma conceituação do problema que busca capturar as consequências estruturais e dinâmicas da interação entre dois ou mais eixos da subordinação. Ela trata especificamente da forma pela qual o racismo, o patriarcalismo, a opressão de classe e outros sistemas discriminatórios criam desigualdades básicas que estruturam as posições relativas de mulheres, raças, etnias, classes e outras. CRENSHAW, Kimberlé. A interseccionalidade na discriminação de raça e gênero. In: CRENSHAW et al. (orgs.). Interseccionalidade: uma abordagem essencial para a igualdade de gênero. Brasília: ONU Mulheres Brasil, 2019. SSA UPE – 1ª FASE 1º DIA 26 O que é interseccionalidade e qual é a importância dela para a compreensão das desigualdades",
+      "comando": "sociais?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A análise das diferentes formas de discriminação que afetam as minorias sociais, considerando os aspectos de raça, gênero, classe, entre outros que se cruzam e se potencializam. É importante para reconhecer a diversidade das experiências sociais e propor políticas públicas mais efetivas."
+        },
+        {
+          "letra": "B",
+          "texto": "A união das diferentes lutas sociais contra as opressões de raça, gênero, classe, entre outras que atingem as minorias sociais, buscando uma transformação radical da sociedade. É importante para fortalecer os movimentos sociais e criar alianças entre os grupos marginalizados."
+        },
+        {
+          "letra": "C",
+          "texto": "A superação das diferenças entre as minorias sociais, que devem se unir em torno de uma identidade comum baseada na humanidade. É importante para promover a paz social e a tolerância entre os diferentes grupos."
+        },
+        {
+          "letra": "D",
+          "texto": "A negação das categorias de raça, gênero, classe, entre outras que dividem as minorias sociais, defendendo que todos são iguais perante a lei e a sociedade. É importante para evitar o vitimismo e o ressentimento entre os diferentes grupos."
+        },
+        {
+          "letra": "E",
+          "texto": "A valorização das diferenças culturais entre as minorias sociais, que devem preservar suas tradições e costumes diante da homogeneização da sociedade. É importante para garantir o direito à diversidade e à autonomia dos diferentes grupos."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q36",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia a definição de meme elaborada por Ton Torres (2016): [...] no contexto da internet [...] é uma mensagem quase sempre de tom jocoso ou irônico que pode ou não ser acompanhada por uma imagem ou vídeo e que é intensamente compartilhada por usuários nas mídias sociais. Disponíveis em: https://web.facebook.com/. Acesso em: 17/04/23.",
+      "comando": "Conforme a definição, os memes reproduzidos satirizam a(s)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "imposição do monoteísmo no Egito."
+        },
+        {
+          "letra": "B",
+          "texto": "práticas comerciais fenícias no Mediterrâneo."
+        },
+        {
+          "letra": "C",
+          "texto": "expansão egípcia na região do Mar Vermelho."
+        },
+        {
+          "letra": "D",
+          "texto": "introdução da moeda pelos gregos no Egito."
+        },
+        {
+          "letra": "E",
+          "texto": "presença núbia no Egito durante a XXV Dinastia. SSA UPE – 1ª FASE 1º DIA 27"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "http://cienciaecultura.bvs.br/. Acesso em: 17/04/23."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q37",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a fotografia a seguir. Mulheres buscam roupas usadas em meio a descarte no deserto do Atacama, em Alto Hospicio — Foto: Martin Bernetti/AFP roupa-usada-no-deserto-do-atacama.ghtml. Acesso em 14 de junho de 2023.",
+      "comando": "Sobre a problemática apresentada na fotografia, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O deserto do Atacama é o local mais apropriado para o descarte de roupas por ser o maior deserto frio do planeta, com cerca de 1000 km de extensão."
+        },
+        {
+          "letra": "B",
+          "texto": "O descarte de roupas seminovas pelas empresas multinacionais nos lixões legalizados no Chile tem contribuído para a redução da desigualdade de renda no país."
+        },
+        {
+          "letra": "C",
+          "texto": "O Chile é o maior exportador de roupa usada na América do Sul, recebendo 90% desse tipo de mercadoria na região, e a maior parte é alocada no Alto Hospício."
+        },
+        {
+          "letra": "D",
+          "texto": "O clima seco e alta incidência de radiação no Chile contribuem para prática sustentável de reciclagem, pois favorece uma rápida decomposição dos tecidos."
+        },
+        {
+          "letra": "E",
+          "texto": "O depósito de expressiva quantidade de roupas no deserto do Atacama, todos os anos, tem provocado a contaminação do solo por microplástico do poliéster."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://g1.globo.com/pop-arte/moda-e-beleza/noticia/2022/01/28/lixo-do-mundo-o-gigantesco-cemiterio-de-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q38",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. É uma imagem de Nossa Senhora do Paraíso (sécs. XIII-XIV), da Catedral de Évora, em Portugal. Essa imagem representa um importante elemento do Cristianismo medieval, bastante criticado pela Reforma",
+      "comando": "Protestante na Idade Moderna,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a infalibilidade papal."
+        },
+        {
+          "letra": "B",
+          "texto": "o politeísmo."
+        },
+        {
+          "letra": "C",
+          "texto": "a transubstanciação."
+        },
+        {
+          "letra": "D",
+          "texto": "a mariolatria."
+        },
+        {
+          "letra": "E",
+          "texto": "o centralismo papal. SSA UPE – 1ª FASE 1º DIA 28"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "http://gothicivories.courtauld.ac.uk/. Acesso em: 17/04/23."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q39",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem, que corresponde à área referente ao projeto da transposição do Rio São Francisco. do_rio_sao_francisco.html Acesso em: 22 jun. 2023.",
+      "comando": "Acerca da transposição do Rio São Francisco, é CORRETO afirmar que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as barragens de Sobradinho e Itaparica representam juntas os maiores investimentos em toda obra."
+        },
+        {
+          "letra": "B",
+          "texto": "o eixo leste da transposição atende municípios de Alagoas, de Pernambuco e da Paraíba."
+        },
+        {
+          "letra": "C",
+          "texto": "as adutoras correspondem aos leitos dos rios secundários receptores das águas da transposição."
+        },
+        {
+          "letra": "D",
+          "texto": "a transposição do Rio São Francisco abrange, em sua totalidade o território correspondente ao sertão nordestino."
+        },
+        {
+          "letra": "E",
+          "texto": "o eixo norte é o maior em extensão, o que abrange mais estados e o que foi necessário construir mais adutoras."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://ambientes.ambientebrasil.com.br/agua/artigos_agua_doce/transposicao_e_revitalizacao_"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q40",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia os textos a seguir. A ética é a teoria ou ciência do comportamento moral dos homens em sociedade. Ou seja, é ciência de uma forma específica de comportamento humano. [...] A moral é o comportamento concreto, real, do homem; é o conjunto de normas que ele segue em sua vida cotidiana. [...] A moral é um fato; a ética é uma reflexão sobre esse fato. VÁSQUEZ, Adolfo Sánchez. Ética. Rio de Janeiro: Civilização Brasileira, 2002. A política é a arte de conquistar, manter e exercer o poder, o governo. [...] O poder político é o poder do homem sobre outro homem. [...] A política é uma atividade necessária à convivência humana. [...] A política é uma atividade essencialmente ética. BOBBIO, Norberto. Dicionário de política. Brasília: Editora da Universidade de Brasília, 1998. SSA UPE – 1ª FASE 1º DIA 29",
+      "comando": "Comparando os textos, é CORRETO dizer que eles apresentam conceitos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "distintos de ética e política, mas ambos reconhecem a importância dessas áreas para a organização da sociedade."
+        },
+        {
+          "letra": "B",
+          "texto": "semelhantes de ética e política, pois ambos defendem que o comportamento humano deve ser guiado por normas morais universais."
+        },
+        {
+          "letra": "C",
+          "texto": "opostos de ética e política, pois o primeiro afirma que a ética é uma ciência, e o segundo afirma que a política é uma arte."
+        },
+        {
+          "letra": "D",
+          "texto": "complementares de ética e política, pois o primeiro explica o que é a moral, e o segundo explica o que é o poder."
+        },
+        {
+          "letra": "E",
+          "texto": "contraditórios de ética e política, pois o primeiro nega que a moral seja um fato, e o segundo nega que a política seja uma atividade ética."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q41",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na peça As Troianas, apresentada em 415 a.C., o dramaturgo Eurípides pôs na boca de Hécuba, rainha deposta de Troia, o seguinte texto: Quantas razões eu tenho — ai de mim! — para chorar nesta calamidade a perda de meus filhos, meu marido, minha querida pátria… Ai de mim!… Dourado fausto antigo em que vivi, meu fim me faz saber que nada eras! Convém calar? Talvez falar… Chorar… Um peso imenso oprime os meus cansados, sofridos membros nesta posição, caída aqui no chão desconfortável. (As Troianas, 140-149). Muito embora esteja situada no passado mitológico grego, essa peça retrata uma situação bastante",
+      "comando": "presente para os atenienses que a assistiram pela primeira vez:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a ascensão do Império Persa na Grécia Oriental."
+        },
+        {
+          "letra": "B",
+          "texto": "as chacinas atenienses durante da Guerra do Peloponeso."
+        },
+        {
+          "letra": "C",
+          "texto": "a tirania de Dionísio I na ilha de Siracusa."
+        },
+        {
+          "letra": "D",
+          "texto": "as duras legislações de Drácon e Sólon."
+        },
+        {
+          "letra": "E",
+          "texto": "o governo do primeiro tirano ateniense, Pisístrato."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q42",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o cartoon e o trecho da obra de Marx a seguir. O trabalhador se empobrece cada vez mais à medida que produz mais riqueza, à medida que sua produção aumenta em poder e extensão. O trabalhador se torna uma mercadoria ainda mais barata à medida que cria mais mercadorias. Com a valorização do mundo das coisas aumenta em proporção direta a desvalorização do mundo dos homens. O trabalho não produz somente mercadorias; ele produz a si mesmo e ao trabalhador como uma mercadoria – e isto na proporção em que produz mercadorias em geral. MARX, Karl. Manuscritos econômico-filosóficos. São Paulo: Boitempo, 2004. SSA UPE – 1ª FASE 1º DIA 30",
+      "comando": "A alienação é CORRETAMENTE compreendida como um(a)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fenômeno exclusivo do modo de produção capitalista, que impede os trabalhadores de reconhecerem sua condição de explorados e de se organizarem politicamente para transformar a sociedade."
+        },
+        {
+          "letra": "B",
+          "texto": "processo histórico que afeta todas as esferas da vida humana, desde o trabalho até a cultura, e que se manifesta como uma perda de autonomia, criatividade e consciência crítica dos indivíduos."
+        },
+        {
+          "letra": "C",
+          "texto": "característica inerente à natureza humana, que faz com que os homens busquem sempre se adaptar às condições materiais impostas pela sociedade e pela história."
+        },
+        {
+          "letra": "D",
+          "texto": "forma de libertação dos homens das amarras da tradição e da religião, que permite o desenvolvimento das forças produtivas e da ciência."
+        },
+        {
+          "letra": "E",
+          "texto": "consequência inevitável do progresso técnico e científico, que torna os homens cada vez mais dependentes das máquinas e dos meios de comunicação."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q43",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe a imagem a seguir. Temperatura da Superfície do Mar para junho-julho-agosto/2023.",
+      "comando": "Assinale a alternativa que indica CORRETAMENTE as consequências do fenômeno registrado.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Aumento da temperatura da água do Oceano Pacífico."
+        },
+        {
+          "letra": "B",
+          "texto": "Aumento do nível médio do Oceano Índico."
+        },
+        {
+          "letra": "C",
+          "texto": "Aumento da seca no semiárido brasileiro."
+        },
+        {
+          "letra": "D",
+          "texto": "Aumento da pluviosidade na Região Norte do Brasil."
+        },
+        {
+          "letra": "E",
+          "texto": "Aumento do número de geadas na Região Sul do Brasil."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://portal.inmet.gov.br/. Acesso em: 16 de junho de 2023."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q44",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Sobre as populações ciganas no Oriente Médio islâmico, o autor Jacob Schimoni escreveu: Eles se vestem como os árabes das aldeias e os beduínos, mas suas esposas usam ainda mais joias e enfeites do que as mulheres árabes. Em seus ofícios [...] são funileiros, latoeiros, gravadores. Mas entre os árabes eles são considerados ladrões. Alguns são dançarinos e cantores; eles oferecem entretenimentos como shows de animais nas ruas das cidades e nas proximidades das aldeias, principalmente durante festividades como casamentos e outras ocasiões de “fantasia”. De resto, muitos deles são mendigos que andam de porta em porta. Suas tendas são pobres e miseráveis. Que aspectos da comunidade cigana descritos no texto são semelhantes aos das comunidades",
+      "comando": "ciganas historicamente presentes no Brasil?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "São perfeitamente integradas, sem problemas de assimilação."
+        },
+        {
+          "letra": "B",
+          "texto": "Ambas usam vestes árabes e beduínas."
+        },
+        {
+          "letra": "C",
+          "texto": "A religião predominante das comunidades é o Islam."
+        },
+        {
+          "letra": "D",
+          "texto": "São caracterizadas pela riqueza dos seus membros."
+        },
+        {
+          "letra": "E",
+          "texto": "O estigma de ladrões os acompanha nas duas sociedades. SSA UPE – 1ª FASE 1º DIA 31"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://oldwebsite.palestine-studies.org/jq/fulltext/77986 Acesso em: 17/04/23."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D1-Q45",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia os seguintes trechos. O homem é por natureza um animal político. E aquele que por natureza e não por mero acidente é sem cidade, é um ser vil ou superior ao homem; é como aquele personagem infame que Homero condena por levar uma vida isolada, sem lei e sem lar. Aristóteles, Política. A política é a arte de conquistar, manter e exercer o poder, o governo. O poder político é o poder do homem sobre o homem. [...] A política é uma atividade necessária à convivência humana. [...] A política é uma atividade permanente. Não há sociedade sem política. Marilena Chauí, Convite à filosofia. Com base nos trechos, é CORRETO afirmar que a pólis grega e o Estado moderno são formas de",
+      "comando": "organização política",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "semelhantes, pois ambos se baseiam na ideia de cidadania e democracia."
+        },
+        {
+          "letra": "B",
+          "texto": "opostas, pois o primeiro valoriza a participação direta dos cidadãos e o segundo, a representação por meio de partidos políticos."
+        },
+        {
+          "letra": "C",
+          "texto": "distintas, pois o primeiro se refere a uma cidade-Estado autônoma e o segundo, a um Estado- nação soberano."
+        },
+        {
+          "letra": "D",
+          "texto": "complementares, pois o primeiro se inspira na tradição filosófica grega e o segundo, na racionalidade científica moderna."
+        },
+        {
+          "letra": "E",
+          "texto": "equivalentes, pois ambos se originam de processos históricos de unificação territorial e cultural. SSA UPE – 1ª FASE 1º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q01",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A galáxia de Andrômeda é uma galáxia espiral localizada a cerca de 2,54 milhões de anos-luz de distância da Terra, na direção da constelação de Andrômeda. É a galáxia espiral mais próxima da Via Láctea, e seu nome é derivado da constelação onde está situada, que, por sua vez, tem o nome derivado da princesa mitológica Andrômeda. Sendo o ano-luz a medida da distância percorrida pela luz, no vácuo, em um ano, cujo valor é de aproximadamente 9,5 × 1012 km, qual é o valor que mais se aproxima da distância da",
+      "comando": "galáxia de Andrômeda até a Terra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,41 × 1019 km"
+        },
+        {
+          "letra": "B",
+          "texto": "2,01 × 1018 km"
+        },
+        {
+          "letra": "C",
+          "texto": "2,50 × 1019 km"
+        },
+        {
+          "letra": "D",
+          "texto": "2,24 × 1018 km"
+        },
+        {
+          "letra": "E",
+          "texto": "2,31 × 1019 km"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Info-Escola"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q02",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O filme Querida, encolhi as crianças, do diretor Joe Johnston e lançado em 1989, apresenta a história fictícia de um cientista que cria uma máquina capaz de comprimir as dimensões de objetos e, acidentalmente, encolhe os próprios filhos. Em uma cena na qual seus filhos, já encolhidos, estão no quintal da residência tentando voltar para casa, o personagem Nick faz a seguinte observação: “[...] estamos a 20 metros de casa, é o equivalente a 5 quilômetros e 100 metros. É um longo caminho, mesmo para um homem da ciência”. Querida, encolhi as crianças. Direção: Joe Johnston. Walt Disney Pictures. Estados Unidos, 1989 (93 min). Disponível no Disney +. Supondo estarem corretas as estimativas realizadas por Nick, qual escala foi adotada pelo",
+      "comando": "personagem?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1:350"
+        },
+        {
+          "letra": "B",
+          "texto": "1:255"
+        },
+        {
+          "letra": "C",
+          "texto": "1:300"
+        },
+        {
+          "letra": "D",
+          "texto": "1:20"
+        },
+        {
+          "letra": "E",
+          "texto": "1:5 MATEMÁTICA E SUAS TECNOLOGIAS Questões de 01 a 22 SSA UPE – 1ª FASE 2º DIA 4"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q03",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O gerente de uma loja verificou que o gasto mensal com energia elétrica tem sido mais irregular do que o esperado. Por essa razão, consultou, na conta de energia elétrica, o consumo mensal, em kWh, dos últimos 12 meses, conforme a figura a seguir. Histórico de Consumo Em seguida, calculou o consumo médio nesses últimos 12 meses, registrando os meses cujo consumo de energia elétrica foi superior à média, para investigar as possíveis causas desse alto consumo.",
+      "comando": "Quais foram os meses registrados pelo gerente?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "janeiro/2023, abril/2023."
+        },
+        {
+          "letra": "B",
+          "texto": "dezembro/2022, junho/2023, setembro/2023."
+        },
+        {
+          "letra": "C",
+          "texto": "dezembro/2022, fevereiro/2023, junho/2023, setembro/2023."
+        },
+        {
+          "letra": "D",
+          "texto": "dezembro/2022, fevereiro/2023, maio/2023, junho/2023, setembro/2023."
+        },
+        {
+          "letra": "E",
+          "texto": "dezembro/2022, janeiro/2023, fevereiro/2023, abril/2023, maio/2023, junho/2023, setembro/2023."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Dados fictícios."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q04",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Brincando com números e operações matemáticas básicas, Gabriele, aluna do 9º Ano do Ensino Fundamental, elaborou a seguinte situação de lógica para desafiar seus colegas de sala na aula de Matemática. Veja a explicação de Gabriele sobre o desafio: “Em cada número da primeira coluna da tabela abaixo, são efetuadas horizontalmente três operações matemáticas até chegar ao resultado na quarta coluna.” Número Resultado 2 8 24 12 4 16 48 24 3 12 36 18 6 24 72 36 5 20 60 30 n ? ? 96 Analisem cuidadosamente a tabela e descubram qual é o valor do número n que levou ao resultado 96. SSA UPE – 1ª FASE 2º DIA 5 Os colegas de Gabriele que responderam corretamente ao desafio encontraram um número n cuja",
+      "comando": "soma dos seus dígitos é igual a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12"
+        },
+        {
+          "letra": "B",
+          "texto": "10"
+        },
+        {
+          "letra": "C",
+          "texto": "9"
+        },
+        {
+          "letra": "D",
+          "texto": "8"
+        },
+        {
+          "letra": "E",
+          "texto": "7"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q05",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Segundo o site MelhorPlano.net, para fazer adesão a um plano de telefonia móvel, o usuário deve entender seu padrão de consumo, devendo separar suas 3 últimas contas de celular e anotar as recargas dos últimos 3 meses. Observando os dados de consumo anteriores, é possível ter uma média do quanto se usa de internet e ligações. Analise a situação a seguir. A empresa Conecta de telefonia oferta dois tipos de planos para uso de celular: Plano Liga Bem: Ligações ilimitadas para qualquer telefone e região do país mais 5 GB de internet. Plano Ligue Quando Precisa: 45 minutos de ligações para qualquer telefone e região do país mais 5 GB de internet. O Plano Liga Bem tem um custo de R$64,20 por mês, e o Plano Ligue Quando Precisa custa por mês R$9,60, sendo cobrado R$1,20 a cada minuto que o cliente exceder o tempo de ligação do seu pacote. Com base nas duas propostas de plano de telefonia, o Plano Liga Bem passa a ser mais econômico",
+      "comando": "que o Plano Ligue Quando Precisa a partir de quantos minutos de ligações mensais?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "46 minutos"
+        },
+        {
+          "letra": "B",
+          "texto": "55 minutos"
+        },
+        {
+          "letra": "C",
+          "texto": "78 minutos"
+        },
+        {
+          "letra": "D",
+          "texto": "83 minutos"
+        },
+        {
+          "letra": "E",
+          "texto": "91 minutos SSA UPE – 1ª FASE 2º DIA 6"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://melhorplano.net/planos-de-celular/como-escolher-plano-de-celular/ Acesso em: 24 jul. 2023."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q06",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A Escola São Paulo irá promover um campeonato de Futsal no final do segundo semestre de 2023 e, portanto, contratou um carpinteiro para construir um pódio de madeira, como o da figura a seguir, para fazer a premiação das três primeiras equipes classificadas. Ele é formado por três blocos retangulares independentes, cada um com seis faces, incluindo o fundo. Qual é a medida de capacidade, em metros cúbicos, do bloco central em que se apresentará o",
+      "comando": "representante da equipe classificada em primeiro lugar?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,08 m3"
+        },
+        {
+          "letra": "B",
+          "texto": "0,09 m3"
+        },
+        {
+          "letra": "C",
+          "texto": "0,04 m3"
+        },
+        {
+          "letra": "D",
+          "texto": "0,06 m3"
+        },
+        {
+          "letra": "E",
+          "texto": "0,03 m3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q07",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Roberto pratica caminhada diariamente. Ele instalou no seu celular um aplicativo que registra o horário da caminhada, o percurso e o tempo gasto. O aplicativo dispõe de um sistema de notificações que acessa os registros com os horários do início das caminhadas nos últimos 10 dias, determina a moda desses valores e programa uma notificação 20 minutos antes desse horário, para lembrar o usuário de realizar a caminhada. A tabela a seguir indica os horários de acesso ao aplicativo nos últimos 10 dias anteriores ao dia de hoje. Dia Dia 1 Dia 2 Dia 3 Dia 4 Dia 5 Dia 6 Dia 7 Dia 8 Dia 9 Dia 10 Horário 7h50 7h35 7h40 7h30 7h50 7h30 7h15 7h50 7h40 7h20",
+      "comando": "Que horas o aplicativo notificará o usuário, hoje, lembrando-o de sua caminhada?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7h20"
+        },
+        {
+          "letra": "B",
+          "texto": "7h25"
+        },
+        {
+          "letra": "C",
+          "texto": "7h30"
+        },
+        {
+          "letra": "D",
+          "texto": "7h40"
+        },
+        {
+          "letra": "E",
+          "texto": "7h50 SSA UPE – 1ª FASE 2º DIA 7"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q08",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Uma sinuosidade infinita foi construída da seguinte forma: a partir de uma semicircunferência AB, construiu-se a semicircunferência BC, cujo diâmetro mede 80% da medida do diâmetro de AB. Em seguida, a partir da semicircunferência BC, construiu-se a semicircunferência CD, cujo diâmetro mede 80% da medida do diâmetro de BC. O mesmo processo se repetiu infinitamente, obtendo infinitas semicircunferências, conforme a figura a seguir.",
+      "comando": "Qual foi a medida do comprimento total da sinuosidade infinita assim obtida?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O comprimento total da sinuosidade não pode ser calculado, uma vez que ela é infinita."
+        },
+        {
+          "letra": "B",
+          "texto": "O comprimento total da sinuosidade é 6 vezes o comprimento da semicircunferência AB."
+        },
+        {
+          "letra": "C",
+          "texto": "O comprimento total da sinuosidade é 5 vezes o comprimento da semicircunferência AB."
+        },
+        {
+          "letra": "D",
+          "texto": "O comprimento total da sinuosidade é 4 vezes o comprimento da semicircunferência AB."
+        },
+        {
+          "letra": "E",
+          "texto": "O comprimento total da sinuosidade é 3 vezes o comprimento da semicircunferência AB."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q09",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O número de diagonais radiais (que passam pelo centro) de um polígono regular pode ser expresso pela seguinte função, na qual é o número de lados do polígono, com e , e é o número de diagonais radiais.",
+      "comando": "Qual é o valor de ?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "134"
+        },
+        {
+          "letra": "B",
+          "texto": "104"
+        },
+        {
+          "letra": "C",
+          "texto": "1340"
+        },
+        {
+          "letra": "D",
+          "texto": "1300"
+        },
+        {
+          "letra": "E",
+          "texto": "1274 SSA UPE – 1ª FASE 2º DIA 8"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q10",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O supermercado Pague e Leve está com a seguinte promoção na compra dos chocolates Cacau Intense: OFERTA Chocolate Cacau Intense R$7,73 cada Leve 4 e Pague 3 Nessa promoção, cada unidade sai por: R$5, 80 Sofia gostou da promoção e comprou quatro chocolates Cacau Intense de sabor Mix de Nuts. Quanto",
+      "comando": "ela economizou nessa compra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$9,81"
+        },
+        {
+          "letra": "B",
+          "texto": "R$9,70"
+        },
+        {
+          "letra": "C",
+          "texto": "R$8,56"
+        },
+        {
+          "letra": "D",
+          "texto": "R$7,93"
+        },
+        {
+          "letra": "E",
+          "texto": "R$7,72"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q11",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A família Sousa gasta 30% de sua renda mensal com aluguel, 10% com despesas educacionais e 20% com alimentos e materiais de limpeza, restando R$1.800,00 para outras despesas do mês. Qual é",
+      "comando": "a renda mensal da família Sousa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$3.820,00"
+        },
+        {
+          "letra": "B",
+          "texto": "R$4.500,00"
+        },
+        {
+          "letra": "C",
+          "texto": "R$4.700,00"
+        },
+        {
+          "letra": "D",
+          "texto": "R$5.200,00"
+        },
+        {
+          "letra": "E",
+          "texto": "R$5.400,00"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q13",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na construção das casas de um bairro, foram construídos dois tipos de reservatórios de água, e cada casa só tem um dos tipos. A razão entre os volumes internos do primeiro tipo de reservatório e do segundo é de 3 para 5, e a soma desses volumes é 16 m³. Qual é o valor absoluto obtido da diferença",
+      "comando": "entre as capacidades desses dois reservatórios, em litros?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.000"
+        },
+        {
+          "letra": "B",
+          "texto": "4.000"
+        },
+        {
+          "letra": "C",
+          "texto": "6.000"
+        },
+        {
+          "letra": "D",
+          "texto": "8.000"
+        },
+        {
+          "letra": "E",
+          "texto": "10.000"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q14",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "As Microempresas podem ser definidas segundo o seu faturamento, que não pode passar de R$360 mil por ano, segundo o Portal da Indústria. Uma microempresa faturou R$148.000 no primeiro ano, R$146.000 no segundo ano, R$144.000 no",
+      "comando": "terceiro ano, e assim por diante. Mantendo esse padrão, quanto deverá faturar durante uma década?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 1.280.000"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 1.390.000"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 1.410.000"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 1.500.000"
+        },
+        {
+          "letra": "E",
+          "texto": "R$1.670.000"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.portaldaindustria.com.br/ Acesso em: 24 jul. 2023."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q15",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um grupo de acadêmicos de um curso de Física, em atividades experimentais, criou um pequeno foguete F e o lançou de um ponto O do solo. O foguete descreveu uma trajetória parabólica cuja equação foi y = - x2 + 80x e retornou ao solo a 80 metros do ponto O, após alguns segundos. Qual foi a",
+      "comando": "altura máxima alcançada pelo foguete F?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 400 m"
+        },
+        {
+          "letra": "B",
+          "texto": "4 800 m"
+        },
+        {
+          "letra": "C",
+          "texto": "1 800 m"
+        },
+        {
+          "letra": "D",
+          "texto": "1 600 m"
+        },
+        {
+          "letra": "E",
+          "texto": "400 m SSA UPE – 1ª FASE 2º DIA 10"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q16",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O texto a seguir traz uma curiosa história sobre o matemático francês De Moivre. Há uma lenda interessante envolvendo a morte de De Moivre. Segundo ela, De Moivre teria revelado, certa ocasião, que daí para a frente teria que dormir, em cada dia, quinze minutos mais do que no dia precedente. E quando essa progressão aritmética atingiu 24 horas ele de fato teria morrido. EVES, Howard. Introdução à história da matemática. Tradução: Hygino H. Domingues. Campinas, SP: Editora da UNICAMP, 2004. Supondo que, após a revelação de De Moivre, tenham-se passado x dias até a sua morte, quantas",
+      "comando": "horas ele havia dormido no dia em que fez tal revelação?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": ""
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q17",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Roman Opalka Artista francês de origem polaca, num dia de 1965 iniciou uma série de pinturas de números. Escreveu o número 1 no canto superior esquerdo do quadro, depois o 2, etc, obstinado a escrever todos os números até o infinito, ou até onde conseguisse chegar em sua vida. Pintou 233 quadros, usando sempre telas de mesmo tamanho, e números em traços idênticos. Cada quadro continuava onde o anterior tinha terminado. Começou a pronunciar os números pintados e gravar, em 1972, e sempre tirava uma foto em frente ao quadro pintado, para registrar o contraste entre o crescente dos números e o envelhecimento do artista. O número final que ele pintou foi o 5.607.249, segundo a Wikipedia. GUNZI, Arnaldo. Os segredos do infinito. Ideias esquecidas, 2022. Disponível em: < https://ideiasesquecidas.com/2022/07/10/os-segredos-do-infinito/>. Acesso em: 09 jun. 2023. De acordo com as informações do texto, qual foi o número total de algarismos pintados por Roman",
+      "comando": "Opalka nos 233 quadros do projeto em questão?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "38.139.619"
+        },
+        {
+          "letra": "B",
+          "texto": "38.139.639"
+        },
+        {
+          "letra": "C",
+          "texto": "38.255.739"
+        },
+        {
+          "letra": "D",
+          "texto": "39.455.549"
+        },
+        {
+          "letra": "E",
+          "texto": "39.455.679"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q18",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Partículas elementares e as forças da natureza. [...] a força eletromagnética entre dois elétrons é cerca de um milhão de milhões de milhões de milhões de milhões de milhões de milhões de vezes maior do que a força gravitacional. HAWKING, Stephen. Uma breve história do tempo. Tradução Cássio de Arantes Leite. Rio de Janeiro: Intrínseca, 2015 (p. 96). A partir do exposto, a razão entre a força eletromagnética entre dois elétrons e a força gravitacional é",
+      "comando": "cerca de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ""
+        },
+        {
+          "letra": "B",
+          "texto": ""
+        },
+        {
+          "letra": "C",
+          "texto": ""
+        },
+        {
+          "letra": "D",
+          "texto": ""
+        },
+        {
+          "letra": "E",
+          "texto": "SSA UPE – 1ª FASE 2º DIA 11"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q19",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na entrada do parque de uma cidade, foi posto um imenso portal em formato de parábola. Com incríveis 18 m de altura e 6 m de base, o portal recebeu uma placa com 4 m de base, na qual estava escrito “Bem-vindo”, a uma altura h. A figura a seguir apresenta um esquema do portal, assim como a sua representação em um plano cartesiano.",
+      "comando": "A que altura h, em metros, foi colocada a placa de “Bem-vindo” no portal?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9,5"
+        },
+        {
+          "letra": "B",
+          "texto": "9,6"
+        },
+        {
+          "letra": "C",
+          "texto": "9,8"
+        },
+        {
+          "letra": "D",
+          "texto": "10,0"
+        },
+        {
+          "letra": "E",
+          "texto": "10,3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q20",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O “peso” P de um objeto, a uma altura h acima do nível do mar, satisfaz a seguinte equação: em que P0 é o “peso” do objeto ao nível do mar e R é o raio da Terra. Se um objeto com “peso” P está",
+      "comando": "a uma altura h cujo valor é 3 vezes o raio da Terra, qual é o valor da razão P/Po?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/4"
+        },
+        {
+          "letra": "B",
+          "texto": "1/6"
+        },
+        {
+          "letra": "C",
+          "texto": "1/8"
+        },
+        {
+          "letra": "D",
+          "texto": "1/10"
+        },
+        {
+          "letra": "E",
+          "texto": "1/16 - - - - SSA UPE – 1ª FASE 2º DIA 12"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q21",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Lucas tirou nota 2,0 na primeira prova de Matemática da primeira unidade. Mas ele sabe que, se tirar 10,0 em cada uma das outras provas dessa unidade, conseguirá obter média 8,0.",
+      "comando": "Quantas provas de Matemática foram realizadas na unidade?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7"
+        },
+        {
+          "letra": "B",
+          "texto": "6"
+        },
+        {
+          "letra": "C",
+          "texto": "5"
+        },
+        {
+          "letra": "D",
+          "texto": "4"
+        },
+        {
+          "letra": "E",
+          "texto": "3"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q22",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na Escola São Pedro, as turmas têm entre 20 e 35 alunos. Para o trabalho de construções de sólidos geométricos com uma de suas turmas, Marcelo resolveu montar grupos com os alunos. No entanto, o professor encontrou um problema: “Se ele formar grupos de 2 alunos sobra um aluno sem grupo; se ele formar grupos de 3 alunos também sobra um e, inacreditável, se ele formar grupos de 4 também sobra um aluno”.",
+      "comando": "Afinal, quantos alunos tem essa turma?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20"
+        },
+        {
+          "letra": "B",
+          "texto": "25"
+        },
+        {
+          "letra": "C",
+          "texto": "24"
+        },
+        {
+          "letra": "D",
+          "texto": "30"
+        },
+        {
+          "letra": "E",
+          "texto": "35 SSA UPE – 1ª FASE 2º DIA 13 Nas questões com respostas numéricas, considere o módulo da aceleração da gravidade como g = 10,0 m/s2, densidade da água ρ = 1,0 g/cm3, a constante da gravitação universal como G = 6,7 x 10 − 11 m3kg− 1s−2, massa da Terra MT = 6,0 x 1024 kg, raio da Terra RT = 6,4 x 106 m, utilize π = 3 e 1 pé = 0,30 metros. 1 kcal = 4200 J. sen(30º) = 0,5 e cos(30º) = 0,87."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q23",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na peça Oxigênio, de Roald Hoffmann, o comitê do Prêmio Nobel decide dar um prêmio retroativo ao descobridor do elemento que batiza a obra, reunindo Lavoisier, Priestley e Scheele, visando determinar quem é o autor oficial da façanha. Vamos supor que tal comitê tenha uma ideia semelhante e decida homenagear alguns propositores de modelos atômicos, que chegam à festa na ordem apresentada na figura a seguir, sendo o cientista mais à esquerda o primeiro a chegar e o cientista mais à direita, o último. Como cada um levou a representação da sua proposta para a festa, podemos determinar que a ordem",
+      "comando": "de chegada dos convidados foi:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Dalton, Thomson, Rutherford, Böhr e Schrödinger."
+        },
+        {
+          "letra": "B",
+          "texto": "Thomson, Dalton, Rutherford, Böhr e Schrödinger."
+        },
+        {
+          "letra": "C",
+          "texto": "Thomson, Schrödinger, Böhr, Dalton e Rutherford."
+        },
+        {
+          "letra": "D",
+          "texto": "Rutherford, Dalton, Schrödinger, Thomson e Böhr."
+        },
+        {
+          "letra": "E",
+          "texto": "Schrödinger, Böhr, Dalton, Rutherford e Thomson."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "www.japaquimica.com.br. Adaptado."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q24",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Quando engolimos algo sólido ou líquido, a epiglote se fecha para que o alimento escorregue direto e não vá parar nos pulmões. Mas se comermos muito rápido, a epiglote pode falhar e o alimento desvia para a laringe, bloqueando a passagem de ar para os pulmões. Como reflexo, o corpo ativa uma tentativa de desobstrução, sendo liberado um jato de ar ocasionando o engasgo. Se a obstrução for total, a pessoa pode sentir um desconforto respiratório, tossir, restringir a fala ou até mesmo evoluir para uma parada cardiorrespiratória. A primeira reação do observador é ligar para o SAMU, mas na ausência de um pronto atendimento médico, se a vítima estiver consciente ainda, o procedimento",
+      "comando": "CORRETO é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ficar por trás da vítima, colocar uma mão fechada um pouco acima da cicatriz umbilical, colocar a outra mão aberta por cima da fechada, realizar compressões para dentro e para cima. Repetir esse movimento até a vítima expelir o objeto."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar a vítima de barriga para cima, com as pernas dobradas. Empurrar o joelho em direção aos pulmões, repetindo até que a vítima consiga tossir. Abrir a boca da vítima e introduzir dois dedos na garganta para pinçar o objeto."
+        },
+        {
+          "letra": "C",
+          "texto": "deitar a vítima no chão de barriga para baixo e posicionar os braços na lateral do corpo. Com as duas mãos juntas, com as palmas abertas, pressionar o tórax e segurar até 10 segundos. Repetir por três vezes até o objeto ser expelido."
+        },
+        {
+          "letra": "D",
+          "texto": "ficar em frente da vítima. Levantar seus braços, e enquanto levantado, pressionar o abdômen por 10 vezes. Baixar os braços e repetir a operação por três vezes até o objeto ser expelido."
+        },
+        {
+          "letra": "E",
+          "texto": "Colocar a vítima ajoelhada e introduzir um dedo em sua boca, fazendo uma ligeira pressão na parte de trás da língua, na região onde começa a garganta, até provocar vômito. Após expelir o objeto, levantá-la devagar para recuperar a respiração. CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS Questões de 23 a 45 SSA UPE – 1ª FASE 2º DIA 14"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q25",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em junho de 2023, o submersível Titan sofreu uma falha grave em uma expedição ao fundo do mar, implodindo violentamente devido à pressão em grandes profundidades. O submersível, pertencente à OceanGate Expeditions, utilizado para visitar o local dos destroços do Titanic, poderia ter \"vulnerabilidades\", disse o ex-comandante de submarino, David Marquet, capitão aposentado da Marinha dos Estados Unidos, que comandou o submarino nuclear Santa Fe. Ele disse, destacando o projeto do submarino Titan e os materiais usados para construí-lo: \"tem uma grande janela, e isso é uma vulnerabilidade. Não há janelas em submarinos militares, por uma razão”. De acordo com a investigação, o submersível foi projetado para atingir profundidades de 4000 metros, mas David Lochridge, ex-diretor de operações marítimas da OceanGate, disse que o ponto de vista do passageiro (janela), com aproximadamente 50 cm de diâmetro, só foi certificado para profundidades de até 1300 metros. Ele alegou que a OceanGate não pagaria ao fabricante para construir uma janela de observação que suportasse a pressão em 13300 pés de profundidade. Esse é um fator crítico, diz Marquet, devido à pressão no submersível naquela expedição. commander-1.6451582. Adaptado. Acesso em: 24 de junho de 2023. Com base nas informações do texto e em conceitos fundamentais da hidrostática, assinale a",
+      "comando": "alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A janela utilizada no submersível Titan era capaz de suportar 380 vezes a pressão atmosférica."
+        },
+        {
+          "letra": "B",
+          "texto": "A pressão em uma profundidade de 13300 pés é aproximadamente igual a 400 Pa."
+        },
+        {
+          "letra": "C",
+          "texto": "A janela deveria ter suportado a pressão uma vez que 1300 metros são equivalentes a 400 pés de profundidade."
+        },
+        {
+          "letra": "D",
+          "texto": "A força média da pressão exterior sobre a janela em 13300 pés de profundidade é de aproximadamente 300 x 105 N."
+        },
+        {
+          "letra": "E",
+          "texto": "Se a área de observação fosse aumentada, seria possível diminuir a força média externa exercida sobre a janela em grandes profundidades."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.ctvnews.ca/world/titan-could-have-vulnerabilities-due-to-large-window-materials-former-sub-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q26",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "A amônia (NH3), também chamada de gás amoníaco, tem importância industrial considerável, sendo um exemplo de aplicação à síntese do ácido nítrico (HNO3), uma das substâncias químicas mais produzidas e comercializadas no mundo, utilizado na fabricação de fertilizantes. O processo ocorre em várias etapas, sendo simplificado na equação global a seguir: NH3 (g) + O2 (g) → HNO3(g) + H2O(g) Dados: Massas Atômicas – H = 1u; N = 14u; O = 16u. Volume Molar (considerando CNTP = 22,4L) Qual é a massa aproximada de ácido nítrico obtida, em um processo industrial, que parte de um",
+      "comando": "volume inicial de 8960 m3 do gás amoníaco, em abundância de oxigênio?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,0 toneladas"
+        },
+        {
+          "letra": "B",
+          "texto": "8,2 toneladas"
+        },
+        {
+          "letra": "C",
+          "texto": "9,5 toneladas"
+        },
+        {
+          "letra": "D",
+          "texto": "2,5 toneladas"
+        },
+        {
+          "letra": "E",
+          "texto": "5,0 toneladas SSA UPE – 1ª FASE 2º DIA 15"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q27",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Ressaca e a biologia do corpo humano: Churrasco, diversão, bares, cerveja, paquera, balada, vodka e cachaça...depois dor de cabeça, enjoo, tontura... Nos hepatócitos, células do fígado, principal órgão responsável em metabolizar as substâncias tóxicas que são lançadas na corrente sanguínea, são ricas em organelas especializadas em promover a quebra do álcool em substâncias menos nocivas à nossa saúde. Nessa condição, uma certa organela sofre hipertrofia e passa a sintetizar em grande quantidade enzimas, como a álcool desidrogenase, que transformam o álcool em acetaldeído e a aldeído desidrogenase, que transforma o acetaldeído em acetato, evento que aumenta a tolerância ao álcool. Assinale a alternativa que apresenta a organela responsável pela maior parte da degradação do álcool",
+      "comando": "na desintoxicação e pela síntese de enzimas citadas no texto.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mitocôndrias"
+        },
+        {
+          "letra": "B",
+          "texto": "Lisossomos"
+        },
+        {
+          "letra": "C",
+          "texto": "Retículo endoplasmático não granuloso"
+        },
+        {
+          "letra": "D",
+          "texto": "Ribossomos"
+        },
+        {
+          "letra": "E",
+          "texto": "Complexo de Golgi"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Ressaca e a biologia do corpo humano - Estado de Minas. 08 de junho de 2023. Adaptada."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q28",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O gráfico ao lado ilustra a dependência da aceleração com o tempo de um pequeno drone que se move ao longo de um trajeto linear horizontal. Sabendo que o veículo parte do repouso em t = 0, obtenha uma",
+      "comando": "estimativa para sua velocidade em t = 30 s.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 m/s"
+        },
+        {
+          "letra": "B",
+          "texto": "20 m/s"
+        },
+        {
+          "letra": "C",
+          "texto": "30 m/s"
+        },
+        {
+          "letra": "D",
+          "texto": "60 m/s"
+        },
+        {
+          "letra": "E",
+          "texto": "90 m/s"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q29",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em uma aula de História da Química, a professora realiza um interessante experimento, colocando dois pratos de mesma massa, presos, por um cordão de mesmo comprimento e mesmo material, às extremidades de um cabide, criando uma balança rudimentar. Ao colocar no prato da esquerda 30g de carvão mineral (C, Z=6) e, no prato da direita, a mesma massa de magnésio (Mg, Z=12), a balança estabelece um equilíbrio. Posteriormente, a professora queima a amostra presente no prato da direita e pede atenção aos estudantes para explicar o que aconteceu. Usando seus conhecimentos de Química, é possível afirmar que, após a combustão da amostra no",
+      "comando": "prato da direita, a balança",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pende para o lado esquerdo, uma vez que a queima do magnésio diminui a massa da amostra, pela liberação de um gás."
+        },
+        {
+          "letra": "B",
+          "texto": "permanece em perfeito equilíbrio, uma vez que, em uma reação de combustão, a massa se conserva."
+        },
+        {
+          "letra": "C",
+          "texto": "pende para o lado direito, uma vez que a queima do magnésio aumenta a massa da amostra, devido à formação de um sal inorgânico."
+        },
+        {
+          "letra": "D",
+          "texto": "pende para o lado direito, uma vez que a queima do magnésio aumenta a massa da amostra, devido à formação de um óxido."
+        },
+        {
+          "letra": "E",
+          "texto": "pende para o lado esquerdo, uma vez que a queima do magnésio diminui a massa da amostra, pela incorporação do flogisto ao sistema. SSA UPE – 1ª FASE 2º DIA 16"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q30",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Leia o texto a seguir sobre ISTs. A Organização Mundial da Saúde (OMS) estimou a ocorrência de mais de um milhão de casos de Infecções Sexualmente Transmissíveis (IST) por dia no planeta, tais como HPV, gonorreia, sífilis e tricomoníase. Dados do Ministério da Saúde mostram que a população entre 25 e 39 anos é a mais suscetível a contrair as enfermidades transmitidas pelo sexo. A despeito das campanhas e dos alertas dos médicos, um pouco mais da metade dos jovens entre 15 e 24 anos usa preservativo na relação com parceiros eventuais. Os outros partem para o risco e podem ser infectados pelo HIV e papilomavírus. Quanto à Aids, o índice de contágio dobrou entre jovens de 15 a 19 anos e houve aumento significativo dos casos de sífilis adquirida e congênita, além dos casos de Hepatite C. Acesso em: 03 de junho de 2023. Adaptado.",
+      "comando": "Sobre as ISTs e formas de prevenção e tratamento, assinale a alternativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Entre as ISTs apresentadas no texto, apenas a Aids, a Hepatite C e o HPV são as preveníveis com o uso de preservativos ou camisinhas durante o ato sexual."
+        },
+        {
+          "letra": "B",
+          "texto": "Quando os jovens se vacinam contra tricomoníase, sífilis e HPV é eliminado o risco de contrair a doença, uma vez que, com as vacinas, adquirem-se anticorpos contra essas doenças."
+        },
+        {
+          "letra": "C",
+          "texto": "A sífilis e a hepatite C são reconhecidas há séculos, no entanto os métodos de diagnóstico atuais e as medidas de prevenção provocaram redução do número de casos, pois a população jovem e ativa sexualmente está mais cautelosa."
+        },
+        {
+          "letra": "D",
+          "texto": "Uma jovem gestante, caso vacinada contra a gonorreia, não oferece risco ao feto se adquirir a doença, enquanto grávidas não vacinadas podem transmiti-la ao feto, que desenvolverá a doença congênita."
+        },
+        {
+          "letra": "E",
+          "texto": "O acesso ao serviço público de saúde, o atendimento multiprofissional, a indicação de profilaxias, a indicação e manejo de terapia antirretroviral, além do respeito, aos pacientes, são medidas importantes no trato das ISTs."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Número de Infecções Sexualmente Transmissíveis (IST) aumenta (febrasgo.org.br)."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q31",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Enquanto se move com velocidade constante em uma pista plana, um ciclista hábil lança uma bola verticalmente para cima. Se a bicicleta continuar se movendo em velocidade constante, a bola volta para o ciclista. Quando o ciclista aciona o freio da bicicleta, essa bola cai à frente dele. Suponha que a resistência do ar atuando na bola seja desprezível. Assinale a alternativa CORRETA, acerca do princípio físico a que",
+      "comando": "o texto acima se refere.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Princípio da velocidade média"
+        },
+        {
+          "letra": "B",
+          "texto": "Primeira lei de Newton"
+        },
+        {
+          "letra": "C",
+          "texto": "Princípio da conservação da energia"
+        },
+        {
+          "letra": "D",
+          "texto": "Segunda lei de Newton"
+        },
+        {
+          "letra": "E",
+          "texto": "Princípio da estabilidade da bicicleta Bola SSA UPE – 1ª FASE 2º DIA 17"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q32",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "O dia 23 de outubro é importante para os químicos, pois é o dia do mol. A data foi escolhida em referência ao número de Avogadro, 6,02x1023, pois, em inglês, a data é apresentada na forma 10/23. A palavra é originária do latim mole, que significa quantidade, e foi proposta pelo químico alemão Wilherm Ostwald. Visando à comemoração da data, uma sociedade científica brasileira propôs um concurso entre estudantes, que deveriam criar frases associadas ao conceito em destaque. Assim, em uma turma do Primeiro Ano do Ensino Médio de uma escola pernambucana, a professora recebeu cinco contribuições para a disputa.",
+      "comando": "Vamos ajudá-la, escolhendo a frase que apresenta, de forma CORRETA, o conceito de mol.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É um número fixo, chamado número de Avogadro (6,02x1023), utilizado pelos químicos, de forma eficiente, para realizar operações matemáticas em reações químicas."
+        },
+        {
+          "letra": "B",
+          "texto": "É uma unidade básica de medida na Química, que corresponde a 6,02x1023 entidades elementares, sendo este número escolhido de forma arbitrária no Congresso Internacional de Karlsruhe, na Alemanha."
+        },
+        {
+          "letra": "C",
+          "texto": "É a quantidade de matéria presente em exatamente um quilograma de qualquer substância química, em qualquer estado físico, que corresponde a exatamente 6,02x1023 entidades elementares, de acordo com o número de Avogadro."
+        },
+        {
+          "letra": "D",
+          "texto": "É a massa de um determinado volume de um gás que é necessariamente igual para todos os gases, 6,02x1023 kg, quando não existe variação de temperatura."
+        },
+        {
+          "letra": "E",
+          "texto": "É a grandeza associada à quantidade de matéria, representando 6,02x1023 entidades elementares, número fixado a partir da Lei de Avogadro."
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q33",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "As figuras a seguir representam tipos de junções celulares. Observe-as. Figura 1 Figura 2 Figura 3 Figura 4 SSA UPE – 1ª FASE 2º DIA 18",
+      "comando": "Assinale a alternativa que descreve CORRETAMENTE o tipo de junção representada e sua função.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A figura 1 corresponde à zona de oclusão, frequente em células dos tecidos epitelial e muscular. Organiza-se como um cinturão de actina e miosina na face interna desses tipos de células."
+        },
+        {
+          "letra": "B",
+          "texto": "A figura 2 representa um desmossomo, junção constituída por duas placas circulares de proteínas, entre membranas de células vizinhas, de onde partem filamentos proteicos, conferindo forte adesão mantendo as células firmemente unidas."
+        },
+        {
+          "letra": "C",
+          "texto": "A figura 3 representa uma junção Gap, rede de proteínas que une fortemente células vizinhas impedindo o fluxo de moléculas mesmo de pequeno tamanho, muito comum entre células epiteliais do intestino delgado."
+        },
+        {
+          "letra": "D",
+          "texto": "A figura 4 representa um plasmodesmo, junção especialmente encontrada em células de vegetais e algas, no qual as membranas ficam muito próximas por pontes de conexina, que impedem fluxo de moléculas e íons."
+        },
+        {
+          "letra": "E",
+          "texto": "As figuras 1, 2 e 4 constituem o citoesqueleto celular, são constituídas por queratina por isso conferem forte adesão mecânica entre células epiteliais e conjuntivas, além de permitirem livre trânsito de íons e pequenas moléculas."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.pinterest.co.uk/pin/337558934570892853/. Acesso em 15/08/2023."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q34",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Em um ensaio de resistência veicular, um carro de testes de massa 1000 kg se move com velocidade constante em linha reta de 24 m/s até colidir inelasticamente com um objeto de massa M desconhecida, inicialmente em repouso em sua trajetória. Se a colisão ocorrer em t = 0, o módulo da velocidade do sistema após a colisão pode ser aproximado pela relação temporal v = 8/(1 + 3t), em",
+      "comando": "que t é o tempo em segundos. Então, a massa M desconhecida é, em quilogramas, igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "800"
+        },
+        {
+          "letra": "B",
+          "texto": "1500"
+        },
+        {
+          "letra": "C",
+          "texto": "2000"
+        },
+        {
+          "letra": "D",
+          "texto": "3800"
+        },
+        {
+          "letra": "E",
+          "texto": "4400"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q35",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Nem todas as propriedades das substâncias químicas são fixas. A água, por exemplo, entra em ebulição em temperaturas diferentes, dependendo de parâmetros como a pressão, que varia com a temperatura. Isso explica porque a água ferve, em La Paz, capital de Bolívia, em temperatura menor, 87º C. Uma outra propriedade que varia é o comportamento como ácido ou base, que depende do meio reacional. Sobre tal comportamento, considere as seguintes equações químicas: (Equação 1) (Equação 2) (Equação 3)",
+      "comando": "Sobre essas equações, assinale a alternativa que apresenta a afirmativa CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na equação química 1, a água se comporta como uma base de Lewis, pois atua como doadora de prótons."
+        },
+        {
+          "letra": "B",
+          "texto": "Nas equações químicas 2 e 3, a água se comporta como um ácido de Brönsted-Lowry, pois atua como doadora de prótons."
+        },
+        {
+          "letra": "C",
+          "texto": "Nas equações químicas 1 e 3, a água se comporta como um ácido de Brönsted-Lowry, pois atua como doadora de par eletrônico."
+        },
+        {
+          "letra": "D",
+          "texto": "Nas equações químicas 1 e 3, a água se comporta como uma base de Brönsted-Lowry, pois atua como doadora de prótons."
+        },
+        {
+          "letra": "E",
+          "texto": "Na equação química 2, a água se comporta como um ácido de Lewis, pois atua como receptora de prótons. SSA UPE – 1ª FASE 2º DIA 19"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q36",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Sempre é bom aprender Ciência de forma lúdica. Uma professora da rede pública propôs uma atividade aos alunos com o tema “Origem da Vida” a partir de uma peça de teatro em que o ator principal era o cientista que desenvolveu uma teoria ou hipótese, e o roteiro baseava-se na sua experimentação. Sugeriu aos grupos alguns nomes e experimentos, registrados na tabela a seguir. Cientista Teoria/hipótese Experimento A - Aristóteles I - Biogênese a – Caldo nutritivo exposto a micro-organismos suspensos no ar sofre fermentação. B - Pasteur II - Abiogênese b – Ratos produzidos a partir de uma camisa suada e suja, colocada com grãos de trigo. C - Redi III - Biogênese c – Pedaços de carne em dois potes, um aberto e outro fechado. D - Helmont IV - Abiogênese d – Observações de seres vivos originando-se espontaneamente da matéria bruta. Observando o enredo dos grupos, assinale a alternativa em que houve uma correspondência",
+      "comando": "CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Grupo 1 - A, IV, c; Grupo 2 - B, II, a; Grupo 3 - D, I, b; Grupo 4 - C, IV, d"
+        },
+        {
+          "letra": "B",
+          "texto": "Grupo 1 - A, II, d; Grupo 2 - B, III, a; Grupo 3 - C, I, c; Grupo 4 - D, IV, b"
+        },
+        {
+          "letra": "C",
+          "texto": "Grupo 1 - B, II, c; Grupo 2 - A, III, b; Grupo 3 - C, IV, d; Grupo 4 - D, I, a"
+        },
+        {
+          "letra": "D",
+          "texto": "Grupo 1 - D, I, d; Grupo 2 - C, II, b; Grupo 3 - A, III, d; Grupo 4 - B, IV, c"
+        },
+        {
+          "letra": "E",
+          "texto": "Grupo 1 - C, III, a; Grupo 2 - B, IV, d; Grupo 3 - D, II, b; Grupo 4 - A, I, c"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q37",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Rayssa Leal, a fadinha do skate, se notabilizou aos 13 anos de idade na modalidade skate de rua nos Jogos Olímpicos de 2020 de Tóquio, no Japão, em 2021, ganhando a medalha de prata. Foi também medalhista de ouro nos X-Games e campeã mundial em 2022 nessa modalidade. Uma manobra consiste em deslizar o skate se equilibrando sobre um corrimão de 4,0 m de comprimento e inclinação de 30º com a horizontal. O movimento começa na parte superior do corrimão com velocidade inicial de 2,5 m/s, e o arrasto do skate sobre o corrimão produz um coeficiente de atrito cinético de 0,3.",
+      "comando": "Quanto tempo, aproximadamente, em segundos, Rayssa gastou nessa manobra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,1"
+        },
+        {
+          "letra": "B",
+          "texto": "0,3"
+        },
+        {
+          "letra": "C",
+          "texto": "0,5"
+        },
+        {
+          "letra": "D",
+          "texto": "0,8"
+        },
+        {
+          "letra": "E",
+          "texto": "1,0 SSA UPE – 1ª FASE 2º DIA 20"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q38",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Entre as opções atuais de dieta para redução do peso corporal, que deve sempre ser acompanhada por um profissional nutricionista responsável, muitas pessoas têm recorrido às chamadas dietas low carb, que, como o nome já aponta, consiste em um plano alimentar em que se reduz o consumo de carboidratos, principalmente os simples, fazendo com o que o corpo busque outro tipo de fonte de energia para seu funcionamento. Pensando no funcionamento do corpo humano nesse regime alimentar, assinale a alternativa",
+      "comando": "CORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em uma dieta low carb, não devem ser consumidos, em grande quantidade, carboidratos simples, como amido e glicogênio, que são de fácil absorção pelo corpo, por isso engordam."
+        },
+        {
+          "letra": "B",
+          "texto": "A diminuição de carboidratos simples no organismo de um adepto de dieta low carb faz o corpo buscar energia na queima dos lipídios, presentes no tecido adiposo."
+        },
+        {
+          "letra": "C",
+          "texto": "A diminuição de carboidratos simples no organismo de um adepto de dieta low carb faz o corpo buscar energia no amido, reserva energética principal dos animais."
+        },
+        {
+          "letra": "D",
+          "texto": "A ingestão de carboidratos complexos em um adepto de dieta low carb é recomendada em qualquer quantidade, pois o corpo humano não consegue absorver tais substâncias."
+        },
+        {
+          "letra": "E",
+          "texto": "A ingestão de óleos e gorduras não é recomendada para adeptos de dieta low carb, pois, a partir da ação de enzimas, se transformam em diferentes carboidratos simples, principalmente a glicose."
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Folha de São Paulo (2021)"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q39",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Todas as células do organismo têm que construir um ambiente favorável e apto para sobreviver e praticar suas atividades orgânicas. Para tal, existem mecanismos intrínsecos capazes de controlar o ambiente interno das células em relação ao meio externo (plasma). Transporte pelas Membranas - Racha Cuca",
+      "comando": "A figura ilustra um tipo de transporte. Assinale a alternativa que o define CORRETAMENTE.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Transporte ativo, pois as moléculas se movem contra o gradiente de concentração, o que não requer gasto de ATP."
+        },
+        {
+          "letra": "B",
+          "texto": "Osmose, uma vez que as moléculas estão se movendo do meio mais concentrado para o meio menos concentrado, e ela requer ATP e proteínas permeases."
+        },
+        {
+          "letra": "C",
+          "texto": "Difusão simples, pois ocorre da região menos concentrada para a de maior concentração, com gasto energético, pois as membranas são permeáveis."
+        },
+        {
+          "letra": "D",
+          "texto": "Difusão facilitada, pois ocorre a favor do gradiente de concentração, mas utiliza proteínas carreadoras."
+        },
+        {
+          "letra": "E",
+          "texto": "Exocitose, pois as moléculas estão sendo eliminadas por meio dos lipídios. SSA UPE – 1ª FASE 2º DIA 21"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q40",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um estudante com boa habilidade manual construiu um “roi roi”, que é um brinquedo sonoro composto de um copo acústico de papelão, com um cordão de sisal ou barbante de tamanho 20 cm de massa desprezível e um pedaço de madeira com a ponta coberta por uma resina conhecida por breu. O atrito do nó frouxo do barbante com o breu na ponta da madeira, quando colocado para girar, produz o som “roi roi”, que ressoa no copo acústico, o qual funciona como amplificador. Se ele girar o “roi roi”, num ângulo  de 30o com o plano horizontal, qual é a velocidade angular do copo acústico,",
+      "comando": "em rad/s?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,0"
+        },
+        {
+          "letra": "B",
+          "texto": "5,0"
+        },
+        {
+          "letra": "C",
+          "texto": "10,0"
+        },
+        {
+          "letra": "D",
+          "texto": "50,0"
+        },
+        {
+          "letra": "E",
+          "texto": "100,0"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q41",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Um explorador está tentando vender, para um colecionador, um papiro egípcio que contém algumas informações coerentes sobre a Ciência em Kemet (nome original do país africano) e, segundo o vendedor, tem a mesma idade do papiro de Ahmes, ou seja, datada de por volta de 1700, antes da Era Cristã. O colecionador resolve testar a veracidade do artefato, obtendo do laboratório um resultado informando que a percentagem, em massa, de Carbono-14 do material inicial havia decaído 3%. (Dados: Tempo de meia-vida do Carbono-14 = 5730 anos)",
+      "comando": "Com base na informação, o colecionador pode atestar que o artefato é potencialmente",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "verdadeiro, pois o resultado comprova que o artefato tem a mesma idade do papiro de Ahmes."
+        },
+        {
+          "letra": "B",
+          "texto": "verdadeiro, pois o resultado comprova que o artefato é consideravelmente mais antigo que o papiro de Ahmes."
+        },
+        {
+          "letra": "C",
+          "texto": "falso, pois o resultado comprova que o artefato é mais recente que o papiro de Ahmes, estando situado entre os anos 300 e 400 depois da Era Cristã."
+        },
+        {
+          "letra": "D",
+          "texto": "falso, pois o resultado comprova que o artefato é mais recente que o papiro de Ahmes, estando situado entre os anos 1400 e 1500 depois da Era Cristã."
+        },
+        {
+          "letra": "E",
+          "texto": "verdadeiro ou falso, sendo necessário realizar testes adicionais, uma vez que o teste de Carbono- 14 é efetivo apenas para matéria orgânica, o que não é o caso do material analisado. SSA UPE – 1ª FASE 2º DIA 22"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q42",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Santa Catarina tem maior apreensão de barbatanas no mundo com 10 mil tubarões mortos. O Ibama apreendeu quase 30 toneladas de barbatanas de tubarão em Santa Catarina e São Paulo que seriam exportadas de forma ilegal para a Ásia, na maior apreensão em origem já registrada no mundo, afirmou o órgão ambiental nesta segunda-feira. As barbatanas são de tubarões das espécies Azul e Anequim, também conhecidos como Mako, segundo o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). A autarquia estima a morte de pelo menos 10 mil tubarões, sendo 4.400 tubarões Azul e 5.600 Anequim. tubarao-10-mil-animais-foram-mortos.htm?cmpid=copiaecola. Acesso em: 10/08/2023. Adaptado. Acesso em: 10/08/2023 Essa notícia assustou a comunidade científica e os ambientalistas, pelo fato de que tubarões são importantes para a manutenção dos ecossistemas costeiros e marinhos e para o equilíbrio do oceano.",
+      "comando": "Sobre sua importância é CORRETO afirmar que os tubarões",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "flutuam nos diferentes níveis tróficos e são controlados por espécies de topo de cadeia, equilibrando os fluxos de energia e matéria no oceano."
+        },
+        {
+          "letra": "B",
+          "texto": "ocupam o topo da cadeia alimentar, controlando populações de diferentes níveis tróficos, equilibrando a transferência de matéria e energia nos ecossistemas."
+        },
+        {
+          "letra": "C",
+          "texto": "dominam diferentes níveis tróficos e quanto menos tubarões, mais decompositores e produtores, impactando o balanço de oxigênio e gás carbônico no oceano."
+        },
+        {
+          "letra": "D",
+          "texto": "ocupam a base da cadeia alimentar, a diminuição da população afeta drasticamente os níveis tróficos superiores, desencadeando um desequilíbrio nos ecossistemas."
+        },
+        {
+          "letra": "E",
+          "texto": "consomem espécies que ocupam os níveis tróficos secundários ou quaternários, e a diminuição da população afeta o aumento de produtores, causando acidificação do oceano. SSA UPE – 1ª FASE 2º DIA 23"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://noticias.uol.com.br/ultimas-noticias/reuters/2023/06/19/ibama-apreende-quase-30-toneladas-de-barbatanas-de-",
+        "https://www.metropoles.com/brasil/sc-maior-apreensao-mundial-de-barbatanas-revela-morte-de-10-mil-tubaroes."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q43",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Na canoagem de velocidade individual, modalidade C1-1000, o atleta fica agachado com um dos joelhos no barco usando um remo e impulsiona a canoa para frente usando apenas a força muscular para cobrir uma distância de 1.000 m. O primeiro colocado nessa modalidade foi o brasileiro Isaquias Queiroz, que conquistou o ouro olímpico em Tóquio em 2021 com o tempo aproximado de 4 minutos e 4 segundos. A força média de impulsão exercida pelo atleta se dá essencialmente para vencer a resistência produzida pela água, que é de 240 N. Considere que a canoa atinja rapidamente uma velocidade constante. Qual foi a potência muscular média aproximada, em watts, desenvolvida pelo",
+      "comando": "atleta para sua conquista olímpica?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "540"
+        },
+        {
+          "letra": "B",
+          "texto": "984"
+        },
+        {
+          "letra": "C",
+          "texto": "1200"
+        },
+        {
+          "letra": "D",
+          "texto": "1454"
+        },
+        {
+          "letra": "E",
+          "texto": "2064"
+        }
+      ],
+      "imagens": [],
+      "fontes": [],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q44",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "No romance Ahsoka, de E. K. Johnson, parte integrante do universo Star Wars, a padawan encontra-se em uma pequena lua na Orla Exterior, escondida do império galáctico. Prezando pela sua segurança, decide criar um esconderijo nas cavernas que circundam os campos de plantação e encontra um espaço adequado para esconder seus pertences da época em que seguia os preceitos Jedi. A caverna é repleta de estalactites e estalagmites, e, no seu interior, existe um espaço adequado para esconder os materiais, mas ele precisa ser planificado. Qual das substâncias a seguir é a mais recomendada para que Ahsoka consiga eliminar formações",
+      "comando": "que impedem o uso do esconderijo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Água (H2O), pois as estalactites e estalagmites são formadas por um sal inorgânico polar e, portanto, solúvel em água."
+        },
+        {
+          "letra": "B",
+          "texto": "Ácido Sulfúrico (H2SO4), pois as estalactites e estalagmites são formadas por uma base, que reage com ácidos formando sal e água."
+        },
+        {
+          "letra": "C",
+          "texto": "Hidróxido de Sódio (NaOH), pois as estalactites e estalagmites são formadas por um ácido, que reage com a base formando sal e água."
+        },
+        {
+          "letra": "D",
+          "texto": "Água (H2O), pois as estalactites e estalagmites são formadas por um sal inorgânico apolar e, portanto, solúvel em água."
+        },
+        {
+          "letra": "E",
+          "texto": "Ácido Sulfúrico (H2SO4), pois as estalactites e estalagmites são formadas por um sal inorgânico polar, que reage com ácidos formando sal e água. SSA UPE – 1ª FASE 2º DIA 24"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "Amazon Books (2022)."
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    },
+    {
+      "item_id": "SSA1-2024-D2-Q45",
+      "fase": "SSA1",
+      "disciplina": null,
+      "assunto": null,
+      "subassunto": null,
+      "modalidade": "multipla_escolha",
+      "texto_motivador": "Observe as figuras e o texto a seguir. Pin em Enfermagem Ilustrada (pinterest.com) A traqueostomia é um dos procedimentos cirúrgicos mais antigos e foi documentada em artefatos egípcios já em 3600 a.C. É um procedimento delicado, o paciente precisa estar sob anestesia geral, um corte irá expor os anéis de cartilagem da traqueia, onde a cânula será introduzida, de maneira que a parte externa e o meio se comuniquem, que ajuda a respirar. este-procedimento.htm. Acesso em: 22 de junho de 2023. O tecido cartilaginoso e seus constituintes estão numerados de 1 a 4 na figura B.",
+      "comando": "Assinale a correspondência CORRETA entre o constituinte do tecido, sua função ou característica.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É um tipo especializado de tecido conjuntivo, rico em células como fibroblastos e fibrócitos (1 e 2 ), importantes na regeneração do tecido."
+        },
+        {
+          "letra": "B",
+          "texto": "É um tecido rico em vasos sanguíneos (4), assim se regenera bem de lesões, independentemente da idade."
+        },
+        {
+          "letra": "C",
+          "texto": "É um tecido rígido, constituído por colágeno e elastina (4), o que lhe confere propriedades de extensão, elasticidade e resistência à tração."
+        },
+        {
+          "letra": "D",
+          "texto": "É um tecido cuja matriz cartilaginosa (3) é rica em nervos, o que justifica as dores causadas pelas lesões."
+        },
+        {
+          "letra": "E",
+          "texto": "É constituído por condroblastos e condrócitos (1 e 2). Os condrócitos têm baixa atividade metabólica, o que justifica a lentidão ou dificuldade de regeneração. Figura A Figura B 1 4 2 3 SSA UPE – 1ª FASE 2º DIA 25 RASCUNHO SSA UPE – 1ª FASE 2º DIA 26 RASCUNHO SSA UPE – 1ª FASE 2º DIA 27 RASCUNHO SSA UPE – 1ª FASE 2º DIA 28 RASCUNHO SSA UPE – 1ª FASE 2º DIA 29 RASCUNHO SSA UPE – 1ª FASE 2º DIA 30 RASCUNHO SSA UPE – 1ª FASE 2º DIA 31 SSA UPE – 1ª FASE 2º DIA 32 ATENÇÃO!"
+        }
+      ],
+      "imagens": [],
+      "fontes": [
+        "https://www.megacurioso.com.br/saude-bem-estar/121491-traqueostomia-6-fatos-essenciais-sobre-"
+      ],
+      "gabarito": null,
+      "arquivo_origem": null,
+      "pagina": null,
+      "origem": "oficial",
+      "ano": 2024,
+      "prova_id": "SSA1-2024",
+      "corpus_split": "oficial_teste_oculto",
+      "status_extracao": "automatica_pendente_revisao"
+    }
+  ]
+}

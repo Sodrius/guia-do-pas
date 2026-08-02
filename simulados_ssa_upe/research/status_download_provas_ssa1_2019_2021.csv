@@ -1,5 +1,0 @@
-﻿"ano_processo","url","arquivo_local","status","bytes","sha256","data_acesso","confiabilidade"
-"2020","https://processodeingresso.upe.pe.gov.br/processo2020/arquivos/ssa1/PROVA-SSA1-1DIA.pdf","corpus/raw/ssa_upe/ssa1/processo_2020/PROVA-SSA1-1DIA.pdf","parcial","4407296","","2026-07-20","oficial"
-"2020","https://processodeingresso.upe.pe.gov.br/processo2020/arquivos/ssa1/PROVA-SSA-1-FASE-2-DIA.pdf","corpus/raw/ssa_upe/ssa1/processo_2020/PROVA-SSA-1-FASE-2-DIA.pdf","parcial","5603328","","2026-07-20","oficial"
-"2021","https://processodeingresso.upe.pe.gov.br/processo2021/arquivos/ssa1/CADERNO-DE-PROVAS-1FASE-1dia.pdf","corpus/raw/ssa_upe/ssa1/processo_2021/CADERNO-DE-PROVAS-1FASE-1dia.pdf","parcial","3293184","","2026-07-20","oficial"
-"2021","https://processodeingresso.upe.pe.gov.br/processo2021/arquivos/ssa1/CADERNO-DE-PROVAS-1FASE-2dia.pdf","corpus/raw/ssa_upe/ssa1/processo_2021/CADERNO-DE-PROVAS-1FASE-2dia.pdf","parcial","5750784","","2026-07-20","oficial"

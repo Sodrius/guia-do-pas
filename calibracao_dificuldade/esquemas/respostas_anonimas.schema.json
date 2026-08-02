@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resposta anônima em formato longo",
+  "type": "object",
+  "required": ["aplicacao_id", "usuario_anonimo_id", "item_id", "resposta", "status"],
+  "properties": {
+    "aplicacao_id": {"type": "string", "minLength": 1},
+    "usuario_anonimo_id": {"type": "string", "minLength": 1},
+    "item_id": {"type": "string", "minLength": 1},
+    "resposta": {"type": "string"},
+    "status": {"enum": ["respondida", "omitida", "ausente", "anulada"]}
+  },
+  "additionalProperties": false
+}

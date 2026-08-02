@@ -1,0 +1,97 @@
+linha,id,item_espelho,print,materia,conteudo_planejado
+98,SSA2V2-Q01,1,01_portugues_ssa2_2026.png,Português,Leitura e análise de textos do campo jornalístico-midiático
+99,SSA2V2-Q02,2,02_portugues_ssa2_2026.png,Português,Estética romântica (foco do 2º ano)
+100,SSA2V2-Q03,3,03_portugues_ssa2_2026.png,Português,Estéticas parnasiana e simbolista (foco do 2º ano)
+101,SSA2V2-Q04,4,04_portugues_ssa2_2026.png,Português,"Literaturas indígena, africana, afro-brasileira e latino-americana"
+102,SSA2V2-Q05,5,05_portugues_ssa2_2026.png,Português,Leitura e análise de textos do campo de atuação na vida pública
+103,SSA2V2-Q06,6,06_educacao_fisica_ssa2_2026.png,Educação Física,"Esporte individual e coletivo: fundamentos, regras e temas sociais"
+104,SSA2V2-Q07,7,07_portugues_ssa2_2026.png,Português,"Relações lógico-semânticas: marcadores discursivos, coesão e coerência"
+105,SSA2V2-Q08,8,08_portugues_ssa2_2026.png,Português,Estética real-naturalista (foco do 2º ano)
+106,SSA2V2-Q09,9,09_portugues_ssa2_2026.png,Português,Obra indicada: Memórias Póstumas de Brás Cubas (Machado de Assis)
+107,SSA2V2-Q10,10,10_educacao_fisica_ssa2_2026.png,Educação Física,Jogos populares e eletrônicos
+108,SSA2V2-Q11,11,11_portugues_ssa2_2026.png,Português,Leitura e análise de textos do campo das práticas de estudo e pesquisa
+109,SSA2V2-Q12,12,12_portugues_ssa2_2026.png,Português,Leitura e análise de textos do campo da vida pessoal (gêneros da cultura digital)
+110,SSA2V2-Q13,13,13_geografia_ssa2_2026.png,Geografia,"Planejamento urbano, desigualdade socioespacial e aspectos ambientais"
+111,SSA2V2-Q14,14,14_portugues_ssa2_2026.png,Português,"Especificidades do texto argumentativo: tese, argumentos e contra-argumentos"
+112,SSA2V2-Q15,15,15_portugues_ssa2_2026.png,Português,Leitura e análise de textos do campo jornalístico-midiático
+113,SSA2V2-Q16,16,16_portugues_ssa2_2026.png,Português,Estética romântica (foco do 2º ano)
+114,SSA2V2-Q17,17,17_portugues_ssa2_2026.png,Português,Estéticas parnasiana e simbolista (foco do 2º ano)
+115,SSA2V2-Q18,18,18_lingua_estrangeira_ssa2_2026.png,Inglês,"Leitura, compreensão e interpretação de textos em Língua Inglesa"
+116,SSA2V2-Q19,19,19_lingua_estrangeira_ssa2_2026.png,Inglês,"Análise linguística: recursos lexicais, verbos e tempos verbais nos gêneros digitais"
+117,SSA2V2-Q20,20,20_lingua_estrangeira_ssa2_2026.png,Inglês,"Textos do universo jornalístico-midiático: pontos de vista, wh-questions e linking words"
+118,SSA2V2-Q21,21,21_lingua_estrangeira_ssa2_2026.png,Inglês,"Leitura, compreensão e interpretação de textos em Língua Inglesa"
+119,SSA2V2-Q22,22,22_lingua_estrangeira_ssa2_2026.png,Inglês,"Leitura, compreensão e interpretação de textos em Língua Inglesa"
+120,SSA2V2-Q23,23,23_lingua_estrangeira_ssa2_2026.png,Inglês,"Leitura, compreensão e interpretação de textos em Língua Inglesa"
+121,SSA2V2-Q18,18,18_lingua_estrangeira_ssa2_2026.png,Espanhol,Compreensão de textos escritos e multissemióticos em língua espanhola
+122,SSA2V2-Q19,19,19_lingua_estrangeira_ssa2_2026.png,Espanhol,Marcadores e conectores discursivos e relações sintático-semânticas
+123,SSA2V2-Q20,20,20_lingua_estrangeira_ssa2_2026.png,Espanhol,"Língua espanhola como fenômeno (geo)político, social e cultural; variação linguística"
+124,SSA2V2-Q21,21,21_lingua_estrangeira_ssa2_2026.png,Espanhol,Compreensão de textos escritos e multissemióticos em língua espanhola
+125,SSA2V2-Q22,22,22_lingua_estrangeira_ssa2_2026.png,Espanhol,Compreensão de textos escritos e multissemióticos em língua espanhola
+126,SSA2V2-Q23,23,23_lingua_estrangeira_ssa2_2026.png,Espanhol,Compreensão de textos escritos e multissemióticos em língua espanhola
+127,SSA2V2-Q24,24,24_geografia_ssa2_2026.png,Geografia,Estrutura da população mundial: indicadores demográficos e teorias populacionais
+128,SSA2V2-Q25,25,25_sociologia_ssa2_2026.png,Sociologia,"Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+129,SSA2V2-Q26,26,26_sociologia_ssa2_2026.png,Sociologia,"Cultura: origens, definições, evolucionismo, etnocentrismo e relativismo cultural"
+130,SSA2V2-Q27,27,27_historia_ssa2_2026.png,História,Política e economia no Primeiro e no Segundo Reinado
+131,SSA2V2-Q28,28,28_geografia_ssa2_2026.png,Geografia,"A Nova Ordem Mundial: unipolaridade, organizações internacionais e reclassificação dos Estados"
+132,SSA2V2-Q29,29,29_sociologia_ssa2_2026.png,Sociologia,"Desigualdades no Brasil e no mundo: socioeconômicas, de gênero e étnico-raciais"
+133,SSA2V2-Q30,30,30_historia_ssa2_2026.png,História,Formas de trabalho e escravidão da colônia ao império; resistências
+134,SSA2V2-Q31,31,31_historia_ssa2_2026.png,História,"Nacionalismos, romantismo, socialismo e anarquismo no século XIX"
+135,SSA2V2-Q32,32,32_geografia_ssa2_2026.png,Geografia,Desenvolvimento do capitalismo e suas fases
+136,SSA2V2-Q33,33,33_sociologia_ssa2_2026.png,Sociologia,"Movimentos sociais: indígenas, ambientalistas, do campo e urbanos"
+137,SSA2V2-Q34,34,34_historia_ssa2_2026.png,História,Resistências contra europeus e independências das colônias americanas
+138,SSA2V2-Q35,35,35_geografia_ssa2_2026.png,Geografia,"Ásia e Europa: constituição sociocultural, conflitos e produção econômica"
+139,SSA2V2-Q36,36,36_sociologia_ssa2_2026.png,Sociologia,"Estrutura econômica, estratificação social e o mundo do trabalho"
+140,SSA2V2-Q37,37,37_historia_ssa2_2026.png,História,Movimentos sociais ao longo do período imperial
+141,SSA2V2-Q38,38,38_sociologia_ssa2_2026.png,Sociologia,"Poder, Estado e governo; representações políticas e ideologias"
+142,SSA2V2-Q39,39,39_geografia_ssa2_2026.png,Geografia,Aspectos populacionais no campo e na cidade; mobilidade e migrações
+143,SSA2V2-Q40,40,40_historia_ssa2_2026.png,História,"Revolução Industrial e seus impactos sociais, econômicos e políticos"
+144,SSA2V2-Q41,41,41_sociologia_ssa2_2026.png,Sociologia,Estrutura patriarcal e movimentos das mulheres e LGBTQIA+
+145,SSA2V2-Q42,42,42_geografia_ssa2_2026.png,Geografia,"Estrutura da população brasileira: formação, indicadores e características regionais"
+146,SSA2V2-Q43,43,43_geografia_ssa2_2026.png,Geografia,A integração da população afrodescendente e o racismo estrutural no Brasil
+147,SSA2V2-Q44,44,44_sociologia_ssa2_2026.png,Sociologia,"Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+148,SSA2V2-Q45,45,45_historia_ssa2_2026.png,História,"África entre os séculos XV e XVIII: povos, expansão islâmica e escravidão moderna"
+149,SSA2V2-Q46,46,46_matematica_ssa2_2026.png,Matemática,"Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+150,SSA2V2-Q47,47,47_matematica_ssa2_2026.png,Matemática,"Princípios de contagem: permutação, arranjo e combinação simples"
+151,SSA2V2-Q48,48,48_matematica_ssa2_2026.png,Matemática,"Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+152,SSA2V2-Q49,49,49_matematica_ssa2_2026.png,Matemática,"Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+153,SSA2V2-Q50,50,50_matematica_ssa2_2026.png,Matemática,"Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+154,SSA2V2-Q51,51,51_matematica_ssa2_2026.png,Matemática,"Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+155,SSA2V2-Q52,52,52_matematica_ssa2_2026.png,Matemática,"Polígonos regulares: apótema, inscrição, circunscrição, área e perímetro"
+156,SSA2V2-Q53,53,53_matematica_ssa2_2026.png,Matemática,"Planilhas financeiras: orçamento, juros simples e compostos"
+157,SSA2V2-Q54,54,54_matematica_ssa2_2026.png,Matemática,"Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+158,SSA2V2-Q55,55,55_matematica_ssa2_2026.png,Matemática,"Princípios de contagem: permutação, arranjo e combinação simples"
+159,SSA2V2-Q56,56,56_matematica_ssa2_2026.png,Matemática,"Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+160,SSA2V2-Q57,57,57_matematica_ssa2_2026.png,Matemática,"Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+161,SSA2V2-Q58,58,58_matematica_ssa2_2026.png,Matemática,"Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+162,SSA2V2-Q59,59,59_matematica_ssa2_2026.png,Matemática,"Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+163,SSA2V2-Q60,60,60_matematica_ssa2_2026.png,Matemática,"Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+164,SSA2V2-Q61,61,61_matematica_ssa2_2026.png,Matemática,"Princípios de contagem: permutação, arranjo e combinação simples"
+165,SSA2V2-Q62,62,62_matematica_ssa2_2026.png,Matemática,"Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+166,SSA2V2-Q63,63,63_matematica_ssa2_2026.png,Matemática,"Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+167,SSA2V2-Q64,64,64_matematica_ssa2_2026.png,Matemática,"Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+168,SSA2V2-Q65,65,65_matematica_ssa2_2026.png,Matemática,"Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+169,SSA2V2-Q66,66,66_matematica_ssa2_2026.png,Matemática,"Princípios de contagem: permutação, arranjo e combinação simples"
+170,SSA2V2-Q67,67,67_matematica_ssa2_2026.png,Matemática,"Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+171,SSA2V2-Q68,68,68_fisica_ssa2_2026.png,Física,"Calorimetria: calor sensível, calor latente, capacidade térmica e mudanças de estado"
+172,SSA2V2-Q69,69,69_biologia_ssa2_2026.png,Biologia,"Aspectos sociais da biologia: biossegurança, resíduos, reciclagem e consumo consciente"
+173,SSA2V2-Q70,70,70_fisica_ssa2_2026.png,Física,"Máquinas térmicas, frigoríficas e o Ciclo de Carnot"
+174,SSA2V2-Q71,71,71_quimica_ssa2_2026.png,Química,Concentração das soluções e cálculos envolvendo soluções
+175,SSA2V2-Q72,72,72_fisica_ssa2_2026.png,Física,"Transformações gasosas, equação de Clapeyron e lei dos gases perfeitos"
+176,SSA2V2-Q73,73,73_fisica_ssa2_2026.png,Física,"Princípios da óptica geométrica, reflexão e espelhos planos e esféricos"
+177,SSA2V2-Q74,74,74_biologia_ssa2_2026.png,Biologia,Botânica: características gerais dos grandes grupos e evolução da reprodução vegetal
+178,SSA2V2-Q75,75,75_biologia_ssa2_2026.png,Biologia,"Vírus, bactérias, protozoários e fungos: morfologia, reprodução e importância"
+179,SSA2V2-Q76,76,76_quimica_ssa2_2026.png,Química,"Termoquímica: entalpia, equações termoquímicas, Lei de Hess e energia livre de Gibbs"
+180,SSA2V2-Q77,77,77_fisica_ssa2_2026.png,Física,"Refração da luz, lâminas de faces paralelas e prismas"
+181,SSA2V2-Q78,78,78_biologia_ssa2_2026.png,Biologia,"Zoologia: principais filos animais, características e importância ambiental e econômica"
+182,SSA2V2-Q79,79,79_biologia_ssa2_2026.png,Biologia,"Higiene e Saúde I: imunidade, mecanismos de defesa e programas de imunização"
+183,SSA2V2-Q80,80,80_quimica_ssa2_2026.png,Química,"Cinética química: velocidade de reação, teoria das colisões e energia de ativação"
+184,SSA2V2-Q81,81,81_fisica_ssa2_2026.png,Física,"Leis da termodinâmica, transformações cíclicas e entropia"
+185,SSA2V2-Q82,82,82_fisica_ssa2_2026.png,Física,"Lentes delgadas: classificação, comportamento óptico e equação dos pontos conjugados"
+186,SSA2V2-Q83,83,83_quimica_ssa2_2026.png,Química,"Equilíbrio ácido-base, pH, hidrólise de sais e solução tampão"
+187,SSA2V2-Q84,84,84_biologia_ssa2_2026.png,Biologia,Funções vitais: nutrição e digestão
+188,SSA2V2-Q85,85,85_biologia_ssa2_2026.png,Biologia,Morfologia e fisiologia vegetal; importância econômica e usos tradicionais das plantas
+189,SSA2V2-Q86,86,86_fisica_ssa2_2026.png,Física,Conceitos de temperatura e calor; termômetros e escalas termométricas
+190,SSA2V2-Q87,87,87_fisica_ssa2_2026.png,Física,"Calorimetria: calor sensível, calor latente, capacidade térmica e mudanças de estado"
+191,SSA2V2-Q88,88,88_quimica_ssa2_2026.png,Química,Equilíbrio químico: constante de equilíbrio e fatores que deslocam o equilíbrio
+192,SSA2V2-Q89,89,89_biologia_ssa2_2026.png,Biologia,"Sistemática: classificação biológica, nomenclatura, reinos e árvores filogenéticas"
+193,SSA2V2-Q90,90,90_quimica_ssa2_2026.png,Química,"Propriedades coligativas: tonoscopia, ebulioscopia, crioscopia e osmose"

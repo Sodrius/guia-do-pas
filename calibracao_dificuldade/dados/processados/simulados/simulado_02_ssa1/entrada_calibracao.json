@@ -1,0 +1,1355 @@
+{
+  "prova_id": "SIM2-SSA1",
+  "itens": [
+    {
+      "item_id": "SIM2-D1-Q01",
+      "localizacao": "SIM2 dia 1 questão 1",
+      "fase": "SSA 1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Arte: Função social da arte — patrimônio material e imaterial de Pernambuco (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q02",
+      "localizacao": "SIM2 dia 1 questão 2",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Compreensão e interpretação textual (campo artístico-literário) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q03",
+      "localizacao": "SIM2 dia 1 questão 3",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Português: Leitura crítica de mídia — checagem de fatos e desinformação (fake news) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q04",
+      "localizacao": "SIM2 dia 1 questão 4",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Interpretação de imagens, charges e tirinhas (multimodalidade) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q05",
+      "localizacao": "SIM2 dia 1 questão 5",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Educação Física: Ginástica — condicionamento físico, benefícios e saúde (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q06",
+      "localizacao": "SIM2 dia 1 questão 6",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Coesão textual — conectivos e sequenciação (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q07",
+      "localizacao": "SIM2 dia 1 questão 7",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Variação linguística — português brasileiro regional e social (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q08",
+      "localizacao": "SIM2 dia 1 questão 8",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Educação Física: Lutas do Brasil — capoeira (Angola/Regional); luta x briga (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q09",
+      "localizacao": "SIM2 dia 1 questão 9",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Semântica — campo semântico e efeitos de sentido lexicais (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q10",
+      "localizacao": "SIM2 dia 1 questão 10",
+      "fase": "SSA 1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Arte: Elementos formais das linguagens visuais — análise de obra (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q11",
+      "localizacao": "SIM2 dia 1 questão 11",
+      "fase": "SSA 1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Arte: Formas expressivas — danças e gêneros musicais pernambucanos (frevo/maracatu) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q12",
+      "localizacao": "SIM2 dia 1 questão 12",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Gêneros de divulgação científica — leitura de dados/gráfico e confiabilidade (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q13",
+      "localizacao": "SIM2 dia 1 questão 13",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Argumentação — tese e tipos de argumento (campo da vida pública / texto legal) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q14",
+      "localizacao": "SIM2 dia 1 questão 14",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Concordância verbal e nominal (análise linguística) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q15",
+      "localizacao": "SIM2 dia 1 questão 15",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Português: Literatura — teatro e intertextualidade (humanismo) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q16",
+      "localizacao": "SIM2 dia 1 questão 16",
+      "fase": "SSA 1",
+      "area": "arte",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Arte: História da arte — arte moderna e contemporânea no Brasil e em Pernambuco (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q17",
+      "localizacao": "SIM2 dia 1 questão 17",
+      "fase": "SSA 1",
+      "area": "educacao_fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Educação Física: Práticas corporais de aventura urbana — risco, segurança e espaços públicos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q18",
+      "localizacao": "SIM2 dia 1 questão 18",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Português: Literatura — Arcadismo e lírica (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q19",
+      "localizacao": "SIM2 dia 1 questão 19",
+      "fase": "SSA 1",
+      "area": "lingua_portuguesa",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Português: Literatura — literatura indígena e macrossistema em língua portuguesa (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q20",
+      "localizacao": "SIM2 dia 1 questão 20",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Língua estrangeira: Leitura e compreensão — ideia principal e inferência lexical (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q21",
+      "localizacao": "SIM2 dia 1 questão 21",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Língua estrangeira: Leitura e compreensão — posição do enunciador e argumentação (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q22",
+      "localizacao": "SIM2 dia 1 questão 22",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Língua estrangeira: Conhecimento gramatical em contexto — tempos verbais e conectores (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q23",
+      "localizacao": "SIM2 dia 1 questão 23",
+      "fase": "SSA 1",
+      "area": "lingua_estrangeira",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Língua estrangeira: Leitura — gênero multimodal e aspectos socioculturais (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q24",
+      "localizacao": "SIM2 dia 1 questão 24",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Geografia: Introdução à Geografia — paisagem, conceitos e objeto de estudo (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q25",
+      "localizacao": "SIM2 dia 1 questão 25",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Geografia: Cartografia — coordenadas, escala e projeções (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q26",
+      "localizacao": "SIM2 dia 1 questão 26",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "História: Introdução aos estudos históricos — fontes e trabalho do historiador (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q27",
+      "localizacao": "SIM2 dia 1 questão 27",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Filosofia: Origens da Filosofia — mito, senso comum e pré-socráticos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q28",
+      "localizacao": "SIM2 dia 1 questão 28",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Geografia: Relações Terra-Sol — movimentos e suas consequências (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q29",
+      "localizacao": "SIM2 dia 1 questão 29",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Filosofia: Sócrates, Platão e Aristóteles — ética e política (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q30",
+      "localizacao": "SIM2 dia 1 questão 30",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Surgimento da humanidade — povoamento das Américas e povos indígenas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q31",
+      "localizacao": "SIM2 dia 1 questão 31",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Geografia: Geologia, relevo e solos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q32",
+      "localizacao": "SIM2 dia 1 questão 32",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Antigo Oriente — Egito e Oriente Médio (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q33",
+      "localizacao": "SIM2 dia 1 questão 33",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Civilização Grega — política e pensamento no Mediterrâneo (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q34",
+      "localizacao": "SIM2 dia 1 questão 34",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Geografia: Climatologia — tempo, clima e poluição atmosférica (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q35",
+      "localizacao": "SIM2 dia 1 questão 35",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Geografia: Recursos hídricos e bacias hidrográficas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q36",
+      "localizacao": "SIM2 dia 1 questão 36",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Filosofia: Filosofias modernas — racionalismo e empirismo (Descartes/Locke) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q37",
+      "localizacao": "SIM2 dia 1 questão 37",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Civilização Romana — sociedade e religiosidades; romanos na África (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q38",
+      "localizacao": "SIM2 dia 1 questão 38",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Europa medieval — sociedades, poder e religiosidades (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q39",
+      "localizacao": "SIM2 dia 1 questão 39",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Geografia: Biosfera, biomas e vegetação (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q40",
+      "localizacao": "SIM2 dia 1 questão 40",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "História: Cidades e comércio na Europa e Afro-Ásia (séc. IV–XV) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q41",
+      "localizacao": "SIM2 dia 1 questão 41",
+      "fase": "SSA 1",
+      "area": "geografia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Geografia: Questão ambiental, gestão e sustentabilidade — saneamento (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q42",
+      "localizacao": "SIM2 dia 1 questão 42",
+      "fase": "SSA 1",
+      "area": "sociologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Sociologia: Introdução à Sociologia — o olhar sociológico e o estranhamento (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q43",
+      "localizacao": "SIM2 dia 1 questão 43",
+      "fase": "SSA 1",
+      "area": "filosofia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Filosofia: Filosofia e questões contemporâneas — mídias, fake news e ideologia (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q44",
+      "localizacao": "SIM2 dia 1 questão 44",
+      "fase": "SSA 1",
+      "area": "historia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "História: Império Muçulmano — sociedades islâmicas, viajantes e relações interculturais (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D1-Q45",
+      "localizacao": "SIM2 dia 1 questão 45",
+      "fase": "SSA 1",
+      "area": "sociologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Sociologia: Cultura, diversidade e identidade (antropologia) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q01",
+      "localizacao": "SIM2 dia 2 questão 1",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Razão, proporção e regra de três (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q02",
+      "localizacao": "SIM2 dia 2 questão 2",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Porcentagem e variação percentual (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q03",
+      "localizacao": "SIM2 dia 2 questão 3",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Matemática financeira — juros e descontos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q04",
+      "localizacao": "SIM2 dia 2 questão 4",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Expressões algébricas e produtos notáveis (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q05",
+      "localizacao": "SIM2 dia 2 questão 5",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Equações e sistemas do 1º grau (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q06",
+      "localizacao": "SIM2 dia 2 questão 6",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Equação do 2º grau — situação-problema (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q07",
+      "localizacao": "SIM2 dia 2 questão 7",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Função afim — modelagem (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q08",
+      "localizacao": "SIM2 dia 2 questão 8",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Função afim — leitura e construção de gráfico (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q09",
+      "localizacao": "SIM2 dia 2 questão 9",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Função quadrática — máximos e mínimos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q10",
+      "localizacao": "SIM2 dia 2 questão 10",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Função quadrática — raízes e gráfico (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q11",
+      "localizacao": "SIM2 dia 2 questão 11",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Função exponencial — crescimento e decaimento (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q12",
+      "localizacao": "SIM2 dia 2 questão 12",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Progressão aritmética (PA) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q13",
+      "localizacao": "SIM2 dia 2 questão 13",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Progressão geométrica (PG) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q14",
+      "localizacao": "SIM2 dia 2 questão 14",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Grandezas e medidas — conversões, SI e notação científica (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q15",
+      "localizacao": "SIM2 dia 2 questão 15",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Área e perímetro de figuras planas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q16",
+      "localizacao": "SIM2 dia 2 questão 16",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Volume do paralelepípedo retângulo (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q17",
+      "localizacao": "SIM2 dia 2 questão 17",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Grandezas proporcionais — regra de três composta (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q18",
+      "localizacao": "SIM2 dia 2 questão 18",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Estatística — média, moda e mediana (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q19",
+      "localizacao": "SIM2 dia 2 questão 19",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Estatística — interpretação de gráficos e tabelas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q20",
+      "localizacao": "SIM2 dia 2 questão 20",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Estatística — amplitude, variância e desvio padrão (dispersão) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q21",
+      "localizacao": "SIM2 dia 2 questão 21",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Probabilidade — espaço amostral e eventos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q22",
+      "localizacao": "SIM2 dia 2 questão 22",
+      "fase": "SSA 1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Matemática: Modelagem com funções (situação-problema interdisciplinar) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q23",
+      "localizacao": "SIM2 dia 2 questão 23",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Conhecimentos básicos — grandezas, vetores e notação científica (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q24",
+      "localizacao": "SIM2 dia 2 questão 24",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Bioquímica — água, sais, carboidratos, lipídios e proteínas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q25",
+      "localizacao": "SIM2 dia 2 questão 25",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Propriedades da matéria — estados e separação de misturas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q26",
+      "localizacao": "SIM2 dia 2 questão 26",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Citologia — organelas e membranas (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q27",
+      "localizacao": "SIM2 dia 2 questão 27",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Metabolismo energético — respiração e fotossíntese (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q28",
+      "localizacao": "SIM2 dia 2 questão 28",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Cinemática — MU e MUV (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q29",
+      "localizacao": "SIM2 dia 2 questão 29",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Cinemática — lançamentos e movimento circular (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q30",
+      "localizacao": "SIM2 dia 2 questão 30",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Origem da vida — hipóteses, experimentos e método científico (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q31",
+      "localizacao": "SIM2 dia 2 questão 31",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Reprodução e embriologia animal (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q32",
+      "localizacao": "SIM2 dia 2 questão 32",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Dinâmica — Leis de Newton e forças (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q33",
+      "localizacao": "SIM2 dia 2 questão 33",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Modelos atômicos e periodicidade (tabela periódica) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q34",
+      "localizacao": "SIM2 dia 2 questão 34",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Ligações químicas, geometria molecular e polaridade (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q35",
+      "localizacao": "SIM2 dia 2 questão 35",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Matéria e energia — trabalho, potência e conservação (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q36",
+      "localizacao": "SIM2 dia 2 questão 36",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Funções inorgânicas — ácidos, bases, sais e óxidos (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q37",
+      "localizacao": "SIM2 dia 2 questão 37",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Ecologia — relações ecológicas e cadeias alimentares (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q38",
+      "localizacao": "SIM2 dia 2 questão 38",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Transformações químicas — reações, balanceamento e estequiometria (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q39",
+      "localizacao": "SIM2 dia 2 questão 39",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Hidrostática — pressão, Stevin e empuxo (Arquimedes) (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q40",
+      "localizacao": "SIM2 dia 2 questão 40",
+      "fase": "SSA 1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Química: Radioatividade e carbono-14 (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q41",
+      "localizacao": "SIM2 dia 2 questão 41",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Biologia: Ecologia e meio ambiente — ciclos, ação antrópica e sustentabilidade (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q42",
+      "localizacao": "SIM2 dia 2 questão 42",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Gravitação universal — Leis de Kepler (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q43",
+      "localizacao": "SIM2 dia 2 questão 43",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Divisão celular — mitose e meiose (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q44",
+      "localizacao": "SIM2 dia 2 questão 44",
+      "fase": "SSA 1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Física: Matéria e energia — quantidade de movimento, impulso e colisões (alvo de planejamento; recalibrar no item real)."
+    },
+    {
+      "item_id": "SIM2-D2-Q45",
+      "localizacao": "SIM2 dia 2 questão 45",
+      "fase": "SSA 1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Biologia: Aspectos sociais da Biologia — ISTs, saúde e primeiros socorros (alvo de planejamento; recalibrar no item real)."
+    }
+  ]
+}

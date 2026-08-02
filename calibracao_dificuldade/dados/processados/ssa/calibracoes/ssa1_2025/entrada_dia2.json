@@ -1,0 +1,1771 @@
+{
+  "prova_id": "SSA1_2025_DIA2",
+  "itens": [
+    {
+      "item_id": "SSA1-2025-D2-Q01",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/46_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Lê gráfico com onze valores e calcula, em sequência, média, mediana e moda.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q01",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q02",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/47_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Faz substituição direta na expressão dos honorários e uma operação aritmética.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q02",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q03",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/48_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": false,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Questão anulada no gabarito definitivo.",
+      "ruidos": [
+        "imprecisão linguística",
+        "referência de área inconsistente"
+      ],
+      "motivos_invalidade": [
+        "A resposta oficial aos recursos reconhece imprecisões linguísticas e nos dados quanto à referência da área."
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q04",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/49_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Modela a soma de progressão aritmética e resolve a equação resultante.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q04",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q05",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/50_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Traduz o enunciado para um sistema e resolve duas relações dependentes.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q05",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q06",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/51_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Modela repartição de perímetro, obtém uma quadrática e seleciona a raiz admissível.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q06",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q07",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/52_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Aplica semelhança espacial e razão cúbica de volumes.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q07",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q08",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/53_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Classifica números e aplica o princípio da casa dos pombos a √2 e π.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q08",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q09",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/54_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Determina o vértice de função quadrática no contexto apresentado.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q09",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q10",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/55_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Reconhece padrão recursivo em figura e acumula áreas em etapas.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q10",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q11",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/56_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Obtém base e altura pelas coordenadas e calcula a área do triângulo.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q11",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q12",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/57_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Calcula a taxa constante de vazamento e retrocede no calendário conforme a indexação adotada pela banca.",
+      "ruidos": [
+        "convenção temporal implícita: a banca trata 1º de janeiro como índice inicial zero"
+      ],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q12",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q13",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/58_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 0
+      },
+      "justificativa": "Conta subdivisões na reta e converte a distância AB=2n para a abscissa de Q.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q13",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q14",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/59_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": false,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Questão anulada no gabarito definitivo.",
+      "ruidos": [
+        "ausência da resposta correta nas alternativas"
+      ],
+      "motivos_invalidade": [
+        "A contagem correta dos triângulos da figura 5 não aparece entre as alternativas, conforme a resposta oficial aos recursos."
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q15",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/60_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Aplica proporcionalidade inversa entre pessoas e duração dos alimentos.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q15",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q16",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/61_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Enumera pares de primos cuja soma é 24 sem cálculos extensos.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q16",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q17",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/62_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Converte microssegundos por dia, estima o período e converte o resultado para segundos.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q17",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q18",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/63_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": false,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Questão anulada no gabarito definitivo.",
+      "ruidos": [
+        "conteúdo fora do programa oficial"
+      ],
+      "motivos_invalidade": [
+        "A banca reconheceu que coeficiente de variação não constava no conteúdo programático do SSA 1."
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q19",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/64_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": false,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Questão anulada no gabarito definitivo.",
+      "ruidos": [
+        "ausência da resposta correta nas alternativas"
+      ],
+      "motivos_invalidade": [
+        "A divisão do desperdício anual pelo volume de uma piscina produz valor ausente das alternativas."
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q20",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/65_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Fatora a função horária da altura e identifica a raiz positiva.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q20",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q21",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/66_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Multiplica as dimensões da imagem e converte pixels para megapixels.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q21",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q22",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/67_matematica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "matematica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Interpreta a redução do diâmetro e calcula a área de uma coroa circular.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q22",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q23",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/68_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Relaciona prato colorido à diversidade de vitaminas e minerais.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q23",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q24",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/69_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Associa distribuição do vitelo ao grupo animal usando uma tabela com fotografias.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q43",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q24",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q25",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/70_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Distingue o princípio da equivalência de outros enunciados de gravitação e relatividade.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q44",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q25",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q26",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/71_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": false,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "O gabarito B omite o fator 2π na quantização do momento angular e usa unidade incorreta para h; a alternativa A também descreve parte do modelo.",
+      "ruidos": [
+        "erro conceitual",
+        "erro dimensional",
+        "mais de uma alternativa defensável"
+      ],
+      "motivos_invalidade": [
+        "No modelo de Bohr, L = n·h/(2π), e a constante de Planck tem unidade J·s.",
+        "A alternativa B impressa afirma L=n·h e registra h em J·s⁻¹.",
+        "A resposta da banca aos recursos apenas exclui a alternativa sobre radiação beta e não corrige esses erros."
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q34",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q27",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/72_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Associa tecido conjuntivo, mastócito e histamina no processo alérgico.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q27",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q28",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/73_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Reconhece o custo energético da eletrólise e sua dependência da matriz elétrica.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q38",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q28",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q29",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/74_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Aplica conservação do centro de massa ao movimento relativo jovem–tábua.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q44",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q29",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q30",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/75_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Constrói o diagrama do sistema homem–plataforma com dois ramos de tensão e aceleração.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q30",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q31",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/76_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Reconhece nas imagens as formas alotrópicas branca, vermelha e negra do fósforo.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q34",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q38",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q31",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q32",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/77_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Analisa controles e variável no experimento de fototropismo de Darwin.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q24",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q43",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q32",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q33",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/78_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Identifica transcrição como primeira etapa da expressão gênica.",
+      "ruidos": [
+        "alternativa “Tradução” aparece duplicada em B e E, sem afetar a resposta A"
+      ],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q33",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q34",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/79_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Classifica dois sais e prevê hidrólise básica do bicarbonato e ácida do dihidrogenofosfato.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q38",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q34",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q35",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/80_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Converte Wh em joules, calcula 18 m de autonomia e toma o resto após voltas de 2,4 m.",
+      "ruidos": [
+        "o enunciado deixa implícito que o robô repete o circuito"
+      ],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q37",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q35",
+        "nota_editorial": 8,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q36",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/81_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Avalia efeitos fisiológicos da baixa gordura corporal na adolescência.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q24",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q36",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q37",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/82_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Simula ciclos sucessivos de subida de 5 m e descida de 3 m até atingir 15 m.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q37",
+        "nota_editorial": 8,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q38",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/83_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Classifica o aço como mistura e calcula 98,5% e 1,5% de 58 g.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q38",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q39",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/84_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Reconhece efeitos de esteroides anabolizantes no corpo feminino.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q39",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q40",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/85_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Identifica o bronze como liga e a interação metálica predominante.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q38",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q40",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q41",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/86_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Decompõe a sustentação em curva inclinada e obtém a gravidade efetiva S/m.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q41",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q42",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/87_quimica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "quimica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Classifica CaO/MgO como óxidos e Ca(OH)₂/Mg(OH)₂ como bases.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q38",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q42",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q43",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/88_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "justificativa": "Classifica exemplos visuais em órgão, organismo, população, comunidade e ecossistema.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q24",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q43",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q44",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/89_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "fisica",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Calcula pressão hidrostática a 10 km e converte 1 cm² para obter a força.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q44",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    },
+    {
+      "item_id": "SSA1-2025-D2-Q45",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/90_biologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "biologia",
+      "valido": true,
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "justificativa": "Avalia afirmações sobre biodiversidade e seleciona a política de conservação correta.",
+      "ruidos": [],
+      "motivos_invalidade": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q45",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      }
+    }
+  ]
+}

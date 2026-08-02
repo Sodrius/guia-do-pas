@@ -1,0 +1,29 @@
+{
+  "item_id": "FIXO-Q01",
+  "localizacao": "fixture, posição 1",
+  "fase": "SSA1",
+  "area": "linguagens",
+  "valido": true,
+  "dimensoes": {
+    "dominio_conteudo": 1,
+    "operacao_cognitiva": 1,
+    "etapas_dependentes": 0,
+    "informacao_representacao": 1,
+    "discriminacao_distratores": 1
+  },
+  "ruidos": [],
+  "comparadores": [
+    {
+      "id": "FIXTURE-COMP-01",
+      "nota_editorial": 4,
+      "fonte": "sintética de teste",
+      "motivo_semelhanca": "fixture de contrato; não é dado oficial nem de calibração"
+    }
+  ],
+  "espelho": {
+    "id": "FIXTURE-ESPELHO-01",
+    "nota_editorial": 4,
+    "fonte": "sintética de teste"
+  },
+  "justificativa": "Fixture sintética para verificar o contrato e a execução determinística."
+}

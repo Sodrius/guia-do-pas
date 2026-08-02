@@ -1,0 +1,6 @@
+versao,tipo,status,data,descricao
+0.1.0-proxy-ssa,modelo,provisorio,2026-07-23,"Curva heurística monotônica; ainda não treinada nem validada com itens ENEM comparáveis"
+1.0,esquemas,ativo,2026-07-23,"Contratos de item, respostas anônimas, fontes e saída"
+1.0,faixas,ativo,2026-07-23,"Muito fácil >=80%; fácil 65-79%; média 40-64%; difícil 20-39%; muito difícil <20%"
+1.0,banco_afericao_enem,ativo,2026-07-25,"ENEM 2024 ingerido dos microdados oficiais: 187 itens com n>=1000, 12,3 mi de respostas; gabarito reconstruído confere com o oficial em 1928 posições e a taxa de acerto correlaciona -0,86 com o tri_b do Inep"
+1.1,corpus_afericao_enem,ativo,2026-07-26,"Enunciados dos PDFs oficiais vinculados por casamento de gabarito: 184 itens com texto, dificuldade e TRI; 28 marcados como dependentes de imagem, dos quais 17 têm as alternativas em figura"

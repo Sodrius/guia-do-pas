@@ -1,0 +1,175 @@
+{
+  "n_itens": 187,
+  "n_respostas_total": 552293872,
+  "taxa_acerto_geral": {
+    "n": 187,
+    "media": 0.3773,
+    "desvio_padrao": 0.1633,
+    "minimo": 0.0872,
+    "p10": 0.1968,
+    "mediana": 0.3521,
+    "p90": 0.6134,
+    "maximo": 0.8936
+  },
+  "por_area": {
+    "humanas": {
+      "n": 45,
+      "media": 0.4276,
+      "desvio_padrao": 0.1452,
+      "minimo": 0.1146,
+      "p10": 0.2546,
+      "mediana": 0.419,
+      "p90": 0.6144,
+      "maximo": 0.7459,
+      "mae_de_prever_a_media": 0.1134,
+      "omissao_media": 0.0087
+    },
+    "linguagens": {
+      "n": 51,
+      "media": 0.4819,
+      "desvio_padrao": 0.1849,
+      "minimo": 0.1745,
+      "p10": 0.2726,
+      "mediana": 0.4656,
+      "p90": 0.7465,
+      "maximo": 0.8936,
+      "mae_de_prever_a_media": 0.1577,
+      "omissao_media": 0.0056
+    },
+    "matematica": {
+      "n": 45,
+      "media": 0.2874,
+      "desvio_padrao": 0.0908,
+      "minimo": 0.1322,
+      "p10": 0.1846,
+      "mediana": 0.2936,
+      "p90": 0.3956,
+      "maximo": 0.5159,
+      "mae_de_prever_a_media": 0.0755,
+      "omissao_media": 0.0043
+    },
+    "natureza": {
+      "n": 46,
+      "media": 0.3002,
+      "desvio_padrao": 0.1154,
+      "minimo": 0.0872,
+      "p10": 0.1565,
+      "mediana": 0.2887,
+      "p90": 0.4437,
+      "maximo": 0.6802,
+      "mae_de_prever_a_media": 0.0898,
+      "omissao_media": 0.0031
+    }
+  },
+  "coerencia_com_tri_oficial": {
+    "itens_com_parametro_b": 187,
+    "spearman_taxa_acerto_x_tri_b": -0.8604,
+    "pearson_taxa_acerto_x_tri_b": -0.6616,
+    "leitura": "esperado fortemente negativo; valor fraco ou positivo indica desalinhamento entre posição, item e gabarito",
+    "coerente": true
+  },
+  "itens_mais_faceis": [
+    {
+      "item_id": "87876",
+      "area": "linguagens",
+      "taxa_acerto": 0.8936
+    },
+    {
+      "item_id": "141206",
+      "area": "linguagens",
+      "taxa_acerto": 0.8275
+    },
+    {
+      "item_id": "150588",
+      "area": "linguagens",
+      "taxa_acerto": 0.8044
+    },
+    {
+      "item_id": "150675",
+      "area": "linguagens",
+      "taxa_acerto": 0.7905
+    },
+    {
+      "item_id": "118254",
+      "area": "linguagens",
+      "taxa_acerto": 0.7524
+    },
+    {
+      "item_id": "141244",
+      "area": "linguagens",
+      "taxa_acerto": 0.7465
+    },
+    {
+      "item_id": "141374",
+      "area": "humanas",
+      "taxa_acerto": 0.7459
+    },
+    {
+      "item_id": "125794",
+      "area": "humanas",
+      "taxa_acerto": 0.7448
+    },
+    {
+      "item_id": "150627",
+      "area": "linguagens",
+      "taxa_acerto": 0.7358
+    },
+    {
+      "item_id": "150621",
+      "area": "linguagens",
+      "taxa_acerto": 0.716
+    }
+  ],
+  "itens_mais_dificeis": [
+    {
+      "item_id": "111650",
+      "area": "natureza",
+      "taxa_acerto": 0.0872
+    },
+    {
+      "item_id": "111658",
+      "area": "natureza",
+      "taxa_acerto": 0.1119
+    },
+    {
+      "item_id": "140684",
+      "area": "humanas",
+      "taxa_acerto": 0.1146
+    },
+    {
+      "item_id": "15394",
+      "area": "matematica",
+      "taxa_acerto": 0.1322
+    },
+    {
+      "item_id": "76197",
+      "area": "natureza",
+      "taxa_acerto": 0.1336
+    },
+    {
+      "item_id": "17572",
+      "area": "natureza",
+      "taxa_acerto": 0.1371
+    },
+    {
+      "item_id": "60335",
+      "area": "matematica",
+      "taxa_acerto": 0.1407
+    },
+    {
+      "item_id": "125949",
+      "area": "matematica",
+      "taxa_acerto": 0.1531
+    },
+    {
+      "item_id": "140159",
+      "area": "humanas",
+      "taxa_acerto": 0.1535
+    },
+    {
+      "item_id": "141594",
+      "area": "natureza",
+      "taxa_acerto": 0.1547
+    }
+  ]
+}

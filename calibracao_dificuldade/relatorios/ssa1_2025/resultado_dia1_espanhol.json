@@ -1,0 +1,2891 @@
+{
+  "prova_id": "SSA1_2025_DIA1_ESPANHOL",
+  "selo": "proxy SSA",
+  "rotulo_acerto": "estimativa provisória",
+  "versao_modelo": "0.1.0-proxy-ssa",
+  "versao_fontes": "fontes-2026-07-23",
+  "perfil_geral": {
+    "n_itens": 45,
+    "n_validos": 44,
+    "media_nota_editorial": 4.704545,
+    "mediana_nota_editorial": 4.0,
+    "media_acerto_previsto": 0.547273,
+    "distribuicao_faixas": {
+      "dificil": 5,
+      "facil": 10,
+      "media": 24,
+      "muito dificil": 3,
+      "muito facil": 2
+    }
+  },
+  "perfil_por_area": {
+    "arte": {
+      "n_itens": 3,
+      "n_validos": 3,
+      "media_nota_editorial": 3.666667,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.64,
+      "distribuicao_faixas": {
+        "facil": 1,
+        "media": 2
+      }
+    },
+    "educacao_fisica": {
+      "n_itens": 5,
+      "n_validos": 5,
+      "media_nota_editorial": 4.2,
+      "mediana_nota_editorial": 3,
+      "media_acerto_previsto": 0.576,
+      "distribuicao_faixas": {
+        "dificil": 2,
+        "facil": 1,
+        "muito facil": 2
+      }
+    },
+    "filosofia": {
+      "n_itens": 3,
+      "n_validos": 3,
+      "media_nota_editorial": 3.666667,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.64,
+      "distribuicao_faixas": {
+        "facil": 1,
+        "media": 2
+      }
+    },
+    "geografia": {
+      "n_itens": 9,
+      "n_validos": 8,
+      "media_nota_editorial": 5.75,
+      "mediana_nota_editorial": 6.0,
+      "media_acerto_previsto": 0.455,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 1,
+        "media": 5,
+        "muito dificil": 1
+      }
+    },
+    "historia": {
+      "n_itens": 8,
+      "n_validos": 8,
+      "media_nota_editorial": 5.0,
+      "mediana_nota_editorial": 4.5,
+      "media_acerto_previsto": 0.525,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "media": 7
+      }
+    },
+    "lingua_espanhol": {
+      "n_itens": 4,
+      "n_validos": 4,
+      "media_nota_editorial": 3.25,
+      "mediana_nota_editorial": 3.5,
+      "media_acerto_previsto": 0.68,
+      "distribuicao_faixas": {
+        "facil": 2,
+        "media": 2
+      }
+    },
+    "lingua_portuguesa": {
+      "n_itens": 11,
+      "n_validos": 11,
+      "media_nota_editorial": 5.0,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.522727,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 4,
+        "media": 4,
+        "muito dificil": 2
+      }
+    },
+    "sociologia": {
+      "n_itens": 2,
+      "n_validos": 2,
+      "media_nota_editorial": 5.0,
+      "mediana_nota_editorial": 5.0,
+      "media_acerto_previsto": 0.525,
+      "distribuicao_faixas": {
+        "media": 2
+      }
+    }
+  },
+  "ajustes_ssa": [],
+  "diagnostico_resultado_geral": null,
+  "sequencias_de_tres_ou_mais": [
+    {
+      "faixa": "facil",
+      "inicio": "SSA1-2025-D1-Q03",
+      "fim": "SSA1-2025-D1-Q05",
+      "comprimento": 3
+    },
+    {
+      "faixa": "media",
+      "inicio": "SSA1-2025-D1-Q25",
+      "fim": "SSA1-2025-D1-Q27",
+      "comprimento": 3
+    },
+    {
+      "faixa": "media",
+      "inicio": "SSA1-2025-D1-Q29",
+      "fim": "SSA1-2025-D1-Q32",
+      "comprimento": 4
+    },
+    {
+      "faixa": "media",
+      "inicio": "SSA1-2025-D1-Q34",
+      "fim": "SSA1-2025-D1-Q37",
+      "comprimento": 4
+    }
+  ],
+  "itens": [
+    {
+      "item_id": "SSA1-2025-D1-Q01",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/01_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Localiza informações e sintetiza a tese do texto de divulgação sobre amor e saúde."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q01",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 1,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q02",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/02_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Infere o posicionamento ideológico global, distinguindo alternativas plausíveis por nuances do texto."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q02",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 2,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q03",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/03_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Reconhece a articulação argumentativa de trecho explícito com apoio do contexto imediato."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q03",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 3,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q04",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/04_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Identifica o propósito comunicativo dominante do texto, sem cadeia inferencial longa."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q04",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 4,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q05",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/05_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Relaciona informação sobre a Lei Maria da Penha ao argumento central do texto."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q07",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q05",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 5,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q06",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/06_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 9,
+        "evidencia": "Compara dois poemas, mobiliza leitura literária e separa distratores interpretativos muito próximos."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q06",
+        "nota_editorial": 9,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 9,
+      "acerto_previsto": 0.17,
+      "intervalo_acerto": [
+        0.0,
+        0.5161
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 6,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q07",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/07_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Localiza, em dois poemas, versos que comprovam a condição enunciada."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q07",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 7,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q08",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/08_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Integra poema e postagem multimodal para inferir o efeito de sentido."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q08",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 8,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q09",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/09_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Reconhece marcas de diálogo entre estilos literários e discrimina relações históricas próximas."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q09",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 9,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q10",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/10_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 9,
+        "evidencia": "Integra dois textos literários extensos, compara desfechos e exige inferência global."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q10",
+        "nota_editorial": 9,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 9,
+      "acerto_previsto": 0.17,
+      "intervalo_acerto": [
+        0.0,
+        0.5161
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 10,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q11",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/11_portugues_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Compara o tratamento do amor em dois textos e coordena evidências de ambos."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q11",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 11,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q12",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/12_arte_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Reconhece linguagem de instalação artística em duas imagens com distratores conceituais."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q22-INGLES",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q26",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q12",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 12,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q13",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/13_arte_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Exige conhecimento factual direto sobre frevo e sua caracterização."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q41",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q13",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 13,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q14",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/14_arte_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Interpreta obra contemporânea de Adriana Varejão e reconhece sua linguagem visual."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q20-INGLES",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q14",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 14,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q15",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/15_educacao_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 1,
+        "evidencia": "Recupera uma característica social explícita do futebol como esporte de invasão."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q15",
+        "nota_editorial": 1,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 1,
+      "acerto_previsto": 0.84,
+      "intervalo_acerto": [
+        0.4939,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 15,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q16",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/16_educacao_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Cruza definição, meme e uso linguístico; os distratores exploram forma, origem e função."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q16",
+        "nota_editorial": 8,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 16,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q17",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/17_educacao_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 0
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 1,
+        "evidencia": "Aplica recomendação básica de condicionamento físico em situação cotidiana."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q17",
+        "nota_editorial": 1,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 1,
+      "acerto_previsto": 0.84,
+      "intervalo_acerto": [
+        0.4939,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 17,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q18",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/18_educacao_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Compara registros visuais de pichação e identifica sua função comunicativa."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q18",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 18,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q19",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/19_educacao_fisica_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Integra duas imagens e texto sobre carnaval, exigindo classificação e comparação cultural."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q19",
+        "nota_editorial": 8,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 19,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q20-ESPANHOL",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/20_lingua_estrangeira_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Compreende a sinopse em espanhol e identifica a informação compatível."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q20-ESPANHOL",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 20,
+      "variante": "espanhol",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/21_lingua_estrangeira_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Reconhece o significado contextual da locução espanhola “a sueldo”."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 21,
+      "variante": "espanhol",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q22-ESPANHOL",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/22_lingua_estrangeira_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Localiza a explicação do sabor das medialunas e evita inferências não sustentadas."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q23-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q22-ESPANHOL",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 22,
+      "variante": "espanhol",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q23-ESPANHOL",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/23_lingua_estrangeira_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "lingua_espanhol",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Interpreta a função do pronome “lo” no contexto, com distratores gramaticais próximos."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q22-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q20-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q23-ESPANHOL",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 23,
+      "variante": "espanhol",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q24",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/24_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 9,
+        "evidencia": "Interpreta representação de Josué de Castro e mobiliza conceito geográfico de fome em escala mundial."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q24",
+        "nota_editorial": 9,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 9,
+      "acerto_previsto": 0.17,
+      "intervalo_acerto": [
+        0.0,
+        0.5161
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 24,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q25",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/25_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Compara imagens sobre aquecimento e relaciona fenômeno, causa e escala."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q25",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 25,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q26",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/26_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Interpreta cartum e reconhece a crítica como elemento da construção do conhecimento histórico."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q26",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 26,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q27",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/27_sociologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "sociologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Relaciona o poema “Eu, Etiqueta” ao consumo e à formação social da identidade."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q27",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 27,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q28",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/28_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Lê perfil de brejo de altitude e articula relevo, umidade e vegetação."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q28",
+        "nota_editorial": 7,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 28,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q29",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/29_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Interpreta chamada jornalística e distingue crítica historiográfica de teoria conspiratória."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q26",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q29",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 29,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q30",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/30_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Usa o naufrágio de Uluburun como evidência de circulação e trocas no Mediterrâneo antigo."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q34",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q30",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 30,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q31",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/31_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Integra letra de música e notícia para analisar poluição e uso de bacia hidrográfica."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q31",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 31,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q32",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/32_filosofia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Reconhece características da atividade filosófica a partir de passagem sobre Heidegger."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q32",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 32,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q33",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/33_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Lê convenções do mapa-múndi do G20 e identifica a afirmação correspondente."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q33",
+        "nota_editorial": 3,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 33,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q34",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/34_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Interpreta ironia de meme sobre povoamento americano e cronologia histórica."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q34",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 34,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q35",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/35_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Reconhece feição geográfica em imagem de satélite com alternativas visualmente plausíveis."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q35",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 35,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q36",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/36_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Interpreta fonte iconográfica medieval e relaciona ferimentos, medicina e contexto histórico."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q26",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q36",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 36,
+      "variante": "unica",
+      "gabarito_definitivo": "C",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q37",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/37_sociologia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "sociologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Aplica conceito sociológico de pós-verdade a argumento teórico denso."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q37",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 37,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q38",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/38_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Lê mapa de Ibn Battuta, articula rotas e mundo islâmico e elimina generalizações históricas."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q29",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q26",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q38",
+        "nota_editorial": 8,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 38,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q39",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/39_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Interpreta crítica visual à cadeia produtiva do smartphone e seus impactos socioambientais."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q39",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 39,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q40",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/40_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Relaciona paródia épica grega ao contexto cultural antigo."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q34",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q45",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q40",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 40,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q41",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/41_filosofia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Reconhece referência filosófica direta ao antropocentrismo moderno."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q21-ESPANHOL",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q41",
+        "nota_editorial": 2,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 41,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q42",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/42_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Identifica grande obra hídrica e pondera efeitos territoriais e controvérsias regionais."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q42",
+        "nota_editorial": 6,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 42,
+      "variante": "unica",
+      "gabarito_definitivo": "D",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q43",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/43_geografia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "nao_classificavel",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "O gabarito atribui as enchentes de Dubai à semeadura de nuvens, nexo causal não sustentado pelas evidências do evento."
+      },
+      "ruidos": [
+        "erro factual",
+        "ambiguidade entre alternativas"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6
+        }
+      ],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "motivos_invalidade": [
+        "A alternativa oficial A afirma causalidade por semeadura de nuvens.",
+        "O órgão meteorológico dos EAU informou que não houve operação de semeadura durante o evento de abril de 2024.",
+        "As alternativas sobre chuva excepcional e impermeabilização urbana também contêm explicações defensáveis."
+      ],
+      "nota_editorial": null,
+      "acerto_previsto": null,
+      "intervalo_acerto": null,
+      "rotulo_acerto": null,
+      "faixa": null,
+      "confianca": "nao_aplicavel",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": null,
+      "dia": 1,
+      "questao": 43,
+      "variante": "unica",
+      "gabarito_definitivo": "A",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": null
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q44",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/44_filosofia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "filosofia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Interpreta metáfora pré-socrática da lareira e relaciona-a ao devir de Heráclito."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q22-INGLES",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q44",
+        "nota_editorial": 5,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 44,
+      "variante": "unica",
+      "gabarito_definitivo": "B",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    },
+    {
+      "item_id": "SSA1-2025-D1-Q45",
+      "localizacao": "simulados_ssa_upe/corpus/processed/ssa_upe/ssa1/processo_2025/itens/45_historia_ssa1_2025.png",
+      "fase": "SSA1",
+      "area": "historia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Relaciona gênero profético a tensões sociopolíticas da passagem do primeiro milênio."
+      },
+      "ruidos": [],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q30",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q34",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q40",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q45",
+        "nota_editorial": 4,
+        "observacao": "O item analisado é o próprio espelho oficial SSA 1 2025."
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "dia": 1,
+      "questao": 45,
+      "variante": "unica",
+      "gabarito_definitivo": "E",
+      "fonte_pdf": "simulados_ssa_upe/corpus/provas_oficiais/SSA1/2025/SSA1_2025_Prova_Dia1.pdf",
+      "diferenca_para_espelho": "0 — é o próprio espelho oficial"
+    }
+  ]
+}

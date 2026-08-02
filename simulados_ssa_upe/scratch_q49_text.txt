@@ -1,0 +1,16 @@
+--- start idx 585
+Em um experimento de termologia realizado por um engenheiro, a temperatura T(t), em graus Celsius, de um componente metálico colocado em uma câmara de resfriamento varia em função do tempo t, em minutos, de acordo com o modelo matemático representado pela função exponencial: <<m:>>
+T(t) = T₀ · (½)ᵗᐟᵏ <<m:>>
+em que T₀ (em graus Celsius) é a temperatura inicial do componente no instante t = 0 e k é uma constante real positiva. <<m:>>
+ <<m:>>
+​Sabendo que após 2 minutos de observação a temperatura do componente reduziu-se à quarta parte da sua temperatura inicial  T₀, após quantos minutos a temperatura desse componente atingirá exatamente ¹/₃₂ da sua temperatura inicial? <<m:>>
+​a) 5 (c) <<m:>>
+b) 6 <<m:>>
+c) 7 <<m:>>
+d) 8 <<m:>>
+e) 9 <<m:>>
+54. <<m:>>
+Lucas e Luana desejam encher completamente suas jarras com um suco vendido em caixinhas, sem derramar o conteúdo de seus recipientes. A jarra de Lucas tem o formato de um cilindro circular reto, com raio de 14 cm e altura de 32 cm. Já a de Luana possui capacidade de 27 dm3. O suco é vendido em caixinhas de 2×10-4 m3 cada.  <<m:>>
+Qual é o número máximo de caixinhas de suco que Lucas e Luana conseguem despejar em suas jarras, respectivamente? <<m:>>
+a) 99 e 135 <<m:>>
+b) 98 e 135 (c) <<m:>>

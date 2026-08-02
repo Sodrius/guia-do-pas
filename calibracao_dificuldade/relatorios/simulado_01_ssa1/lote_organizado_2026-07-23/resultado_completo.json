@@ -1,0 +1,1643 @@
+{
+  "prova_id": "SIMULADO_01_SSA1_LOTE_ORGANIZADO_2026-07-23",
+  "selo": "proxy SSA",
+  "rotulo_acerto": "estimativa provisória",
+  "versao_modelo": "0.1.0-proxy-ssa",
+  "versao_fontes": "fontes-2026-07-23",
+  "perfil_geral": {
+    "n_itens": 22,
+    "n_validos": 22,
+    "media_nota_editorial": 5.318182,
+    "mediana_nota_editorial": 5.5,
+    "media_acerto_previsto": 0.493182,
+    "distribuicao_faixas": {
+      "dificil": 7,
+      "facil": 6,
+      "media": 8,
+      "muito dificil": 1
+    }
+  },
+  "perfil_por_area": {
+    "arte": {
+      "n_itens": 2,
+      "n_validos": 2,
+      "media_nota_editorial": 3.5,
+      "mediana_nota_editorial": 3.5,
+      "media_acerto_previsto": 0.66,
+      "distribuicao_faixas": {
+        "facil": 1,
+        "media": 1
+      }
+    },
+    "biologia": {
+      "n_itens": 3,
+      "n_validos": 3,
+      "media_nota_editorial": 4.333333,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.58,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 1,
+        "media": 1
+      }
+    },
+    "educacao_fisica": {
+      "n_itens": 2,
+      "n_validos": 2,
+      "media_nota_editorial": 5.0,
+      "mediana_nota_editorial": 5.0,
+      "media_acerto_previsto": 0.52,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 1
+      }
+    },
+    "geografia": {
+      "n_itens": 3,
+      "n_validos": 3,
+      "media_nota_editorial": 4.666667,
+      "mediana_nota_editorial": 4,
+      "media_acerto_previsto": 0.553333,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "facil": 1,
+        "media": 1
+      }
+    },
+    "lingua_portuguesa": {
+      "n_itens": 6,
+      "n_validos": 6,
+      "media_nota_editorial": 5.666667,
+      "mediana_nota_editorial": 6.0,
+      "media_acerto_previsto": 0.46,
+      "distribuicao_faixas": {
+        "dificil": 3,
+        "facil": 2,
+        "media": 1
+      }
+    },
+    "matematica": {
+      "n_itens": 6,
+      "n_validos": 6,
+      "media_nota_editorial": 6.5,
+      "mediana_nota_editorial": 6.0,
+      "media_acerto_previsto": 0.388333,
+      "distribuicao_faixas": {
+        "dificil": 1,
+        "media": 4,
+        "muito dificil": 1
+      }
+    }
+  },
+  "ajustes_ssa": [],
+  "diagnostico_resultado_geral": null,
+  "sequencias_de_tres_ou_mais": [
+    {
+      "faixa": "media",
+      "inicio": "SIM1-Q49",
+      "fim": "SIM1-Q59",
+      "comprimento": 4
+    }
+  ],
+  "itens": [
+    {
+      "item_id": "SIM1-Q01",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 1",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 5,
+        "evidencia": "Distingue variação diatópica e diastrática na construção da voz do narrador, com distratores conceitualmente próximos."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q01",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 5,
+      "acerto_previsto": 0.52,
+      "intervalo_acerto": [
+        0.1739,
+        0.8661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 1,
+      "alinhamento_espelho": "alinhada",
+      "posicao": 1,
+      "dia": 1,
+      "posicao_no_dia": 1,
+      "gabarito_declarado": "D",
+      "gabarito_resolvido": "D",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q01",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q02",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 2",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Aplica o conceito de preconceito linguístico a uma afirmação explicitamente normativa."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q02",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": -4,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 2,
+      "dia": 1,
+      "posicao_no_dia": 2,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q02",
+      "espelho_validade": "valido",
+      "espelho_nota": 7
+    },
+    {
+      "item_id": "SIM1-Q03",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 3",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Integra o soneto, reconhece o raciocínio paradoxal conceptista e discrimina sínteses interpretativas próximas."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q03",
+        "nota_editorial": 3,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 5,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 3,
+      "dia": 1,
+      "posicao_no_dia": 3,
+      "gabarito_declarado": "C",
+      "gabarito_resolvido": "C",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q03",
+      "espelho_validade": "valido",
+      "espelho_nota": 3
+    },
+    {
+      "item_id": "SIM1-Q04",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 4",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Compara dois textos literários longos e articula concepções opostas de imaginação e existência."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q06",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q04",
+        "nota_editorial": 2,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 6,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 4,
+      "dia": 1,
+      "posicao_no_dia": 4,
+      "gabarito_declarado": "E",
+      "gabarito_resolvido": "E",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q04",
+      "espelho_validade": "valido",
+      "espelho_nota": 2
+    },
+    {
+      "item_id": "SIM1-Q05",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 5",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Interpreta o deslocamento semântico de “indicador” pela relação entre fala e gesto na tirinha."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q08",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q05",
+        "nota_editorial": 3,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "posicao": 5,
+      "dia": 1,
+      "posicao_no_dia": 5,
+      "gabarito_declarado": "C",
+      "gabarito_resolvido": "C",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q05",
+      "espelho_validade": "valido",
+      "espelho_nota": 3
+    },
+    {
+      "item_id": "SIM1-Q06",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 6",
+      "fase": "SSA1",
+      "area": "lingua_portuguesa",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Rastreia referentes pronominais e conectores em dois textos quinhentistas."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q03",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q06",
+        "nota_editorial": 9,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": -2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 6,
+      "dia": 1,
+      "posicao_no_dia": 6,
+      "gabarito_declarado": "E",
+      "gabarito_resolvido": "E",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q06",
+      "espelho_validade": "valido",
+      "espelho_nota": 9
+    },
+    {
+      "item_id": "SIM1-Q12",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 12",
+      "fase": "SSA1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Relaciona arte e território; o próprio texto oferece quase integralmente as duas relações exigidas."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q12",
+        "nota_editorial": 5,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": -2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 12,
+      "dia": 1,
+      "posicao_no_dia": 12,
+      "gabarito_declarado": "A",
+      "gabarito_resolvido": "A",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q12",
+      "espelho_validade": "valido",
+      "espelho_nota": 5
+    },
+    {
+      "item_id": "SIM1-Q13",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 13",
+      "fase": "SSA1",
+      "area": "arte",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Infere o caráter popular do TEP a partir da circulação e do palco ambulante descritos."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q14",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q36",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q13",
+        "nota_editorial": 2,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 13,
+      "dia": 1,
+      "posicao_no_dia": 13,
+      "gabarito_declarado": "D",
+      "gabarito_resolvido": "D",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q13",
+      "espelho_validade": "valido",
+      "espelho_nota": 2
+    },
+    {
+      "item_id": "SIM1-Q15",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 15",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Integra capoeira e huka-huka e exige conhecimento específico sobre ritual, preparação corporal e regras."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "rótulo do slot (“Esporte e benefícios para a saúde”) não corresponde ao foco em lutas e ritualidade",
+        "fonte citada no item cobre capoeira, mas não documenta os detalhes de huka-huka"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q17",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q19",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q15",
+        "nota_editorial": 1,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 6,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 15,
+      "dia": 1,
+      "posicao_no_dia": 15,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q15",
+      "espelho_validade": "valido",
+      "espelho_nota": 1
+    },
+    {
+      "item_id": "SIM1-Q17",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 17",
+      "fase": "SSA1",
+      "area": "educacao_fisica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Distingue finalidade escolar e rendimento competitivo com a resposta praticamente explicitada no texto."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 1,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q16",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 8,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q18",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q17",
+        "nota_editorial": 1,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": 2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 17,
+      "dia": 1,
+      "posicao_no_dia": 17,
+      "gabarito_declarado": "A",
+      "gabarito_resolvido": "A",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q17",
+      "espelho_validade": "valido",
+      "espelho_nota": 1
+    },
+    {
+      "item_id": "SIM1-Q24",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 24",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 0,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 3,
+        "evidencia": "Reconhece a paisagem como interação de elementos naturais e ações humanas já descrita no comando."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q31",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 3,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q24",
+        "nota_editorial": 9,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 3,
+      "acerto_previsto": 0.7,
+      "intervalo_acerto": [
+        0.3539,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": -6,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 24,
+      "dia": 1,
+      "posicao_no_dia": 24,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q24",
+      "espelho_validade": "valido",
+      "espelho_nota": 9
+    },
+    {
+      "item_id": "SIM1-Q25",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 25",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Aplica a relação entre inclinação terrestre, incidência solar e duração do dia nos solstícios."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q28",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q42",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q25",
+        "nota_editorial": 6,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": -2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 25,
+      "dia": 1,
+      "posicao_no_dia": 25,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q25",
+      "espelho_validade": "valido",
+      "espelho_nota": 6
+    },
+    {
+      "item_id": "SIM1-Q28",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 28",
+      "fase": "SSA1",
+      "area": "geografia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Converte escala linear, calcula área real em km² e hectares e aplica a fração cultivável."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D1-Q24",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 9,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q25",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D1-Q35",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D1-Q28",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 0,
+      "alinhamento_espelho": "alinhada",
+      "posicao": 28,
+      "dia": 1,
+      "posicao_no_dia": 28,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D1-Q28",
+      "espelho_validade": "valido",
+      "espelho_nota": 7
+    },
+    {
+      "item_id": "SIM1-Q49",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 49",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Extrapola três períodos de crescimento exponencial a partir do valor de 2023."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "contexto jornalístico não participa da resolução matemática"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q10",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 7,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q20",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q04",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 49,
+      "dia": 2,
+      "posicao_no_dia": 4,
+      "gabarito_declarado": "?",
+      "gabarito_resolvido": "D",
+      "status_gabarito": "resolvido_pela_calibracao",
+      "espelho_id": "SSA1-2025-D2-Q04",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q53",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 53",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Combina porcentagem de resíduo e porcentagem remanescente e converte o produto para decimal."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q02",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q04",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q08",
+        "nota_editorial": 5,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": 1,
+      "alinhamento_espelho": "alinhada",
+      "posicao": 53,
+      "dia": 2,
+      "posicao_no_dia": 8,
+      "gabarito_declarado": "E",
+      "gabarito_resolvido": "E",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q08",
+      "espelho_validade": "valido",
+      "espelho_nota": 5
+    },
+    {
+      "item_id": "SIM1-Q55",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 55",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 6,
+        "evidencia": "Determina sete horas de permanência e aplica o terceiro ramo da função por partes."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q09",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q12",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q20",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q10",
+        "nota_editorial": 7,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 6,
+      "acerto_previsto": 0.43,
+      "intervalo_acerto": [
+        0.0839,
+        0.7761
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": -1,
+      "alinhamento_espelho": "alinhada",
+      "posicao": 55,
+      "dia": 2,
+      "posicao_no_dia": 10,
+      "gabarito_declarado": "?",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "resolvido_pela_calibracao",
+      "espelho_id": "SSA1-2025-D2-Q10",
+      "espelho_validade": "valido",
+      "espelho_nota": 7
+    },
+    {
+      "item_id": "SIM1-Q59",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 59",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Seleciona a mediana para reduzir a influência do valor extremo e lê a posição central da lista."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q11",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": null,
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": null,
+      "alinhamento_espelho": "não comparável — espelho não classificável",
+      "posicao": 59,
+      "dia": 2,
+      "posicao_no_dia": 14,
+      "gabarito_declarado": "D",
+      "gabarito_resolvido": "D",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q14",
+      "espelho_validade": "nao_classificavel",
+      "espelho_nota": null
+    },
+    {
+      "item_id": "SIM1-Q60",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 60",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 8,
+        "evidencia": "Extrai quinze valores do gráfico, calcula quatro medidas e ordena os resultados."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "notícia e fotografia são extensão contextual sem função no cálculo"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q01",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q13",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 5,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q21",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q15",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 8,
+      "acerto_previsto": 0.25,
+      "intervalo_acerto": [
+        0.0,
+        0.5961
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 4,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 60,
+      "dia": 2,
+      "posicao_no_dia": 15,
+      "gabarito_declarado": "C",
+      "gabarito_resolvido": "C",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q15",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q66",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 66",
+      "fase": "SSA1",
+      "area": "matematica",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 2,
+        "etapas_dependentes": 2,
+        "informacao_representacao": 2,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 9,
+        "evidencia": "Normaliza produção por item, combina quatro grandezas e compara 17.280 kits com 19.100 pedidos."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q05",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q15",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q21",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q21",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 9,
+      "acerto_previsto": 0.17,
+      "intervalo_acerto": [
+        0.0,
+        0.5161
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "muito dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 5,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 66,
+      "dia": 2,
+      "posicao_no_dia": 21,
+      "gabarito_declarado": "A",
+      "gabarito_resolvido": "A",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q21",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q68",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 68",
+      "fase": "SSA1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 2,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 1,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 2
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 7,
+        "evidencia": "Compara controles e conclusões dos experimentos de Redi e Pasteur e evita extrapolação sobre a origem primordial."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q23",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 7,
+      "acerto_previsto": 0.34,
+      "intervalo_acerto": [
+        0.0,
+        0.6861
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "dificil",
+      "confianca": "baixa",
+      "diferenca_espelho": 3,
+      "alinhamento_espelho": "desalinhada",
+      "posicao": 68,
+      "dia": 2,
+      "posicao_no_dia": 23,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q23",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q72",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 72",
+      "fase": "SSA1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 0,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 0,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 2,
+        "evidencia": "Recorda diretamente que lactose é carboidrato dissacarídeo digerido pela lactase."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q23",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q27",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q39",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 4,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q27",
+        "nota_editorial": 4,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 2,
+      "acerto_previsto": 0.78,
+      "intervalo_acerto": [
+        0.4339,
+        1.0
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "facil",
+      "confianca": "baixa",
+      "diferenca_espelho": -2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 72,
+      "dia": 2,
+      "posicao_no_dia": 27,
+      "gabarito_declarado": "B",
+      "gabarito_resolvido": "B",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q27",
+      "espelho_validade": "valido",
+      "espelho_nota": 4
+    },
+    {
+      "item_id": "SIM1-Q88",
+      "localizacao": "C:/davi_sousa_o_mestre/guia_do_pas/simulados_ssa_upe/simulados/simulado_01_ssa1/feitos_arrumado/simulado_01_ssa1_ORGANIZADO.docx · item 88",
+      "fase": "SSA1",
+      "area": "biologia",
+      "validade": "valido",
+      "dimensoes": {
+        "dominio_conteudo": 1,
+        "operacao_cognitiva": 1,
+        "etapas_dependentes": 0,
+        "informacao_representacao": 1,
+        "discriminacao_distratores": 1
+      },
+      "dificuldade_legitima": {
+        "total_bruto": 4,
+        "evidencia": "Relaciona microtúbulos ao fuso e actina/miosina ao anel contrátil; a figura antecipa as relações."
+      },
+      "ruidos": [
+        "cabeçalho editorial revela posição e tópico antes do enunciado",
+        "marcação “(Correta)” ou “(C)” revela a resposta no DOCX",
+        "a própria figura nomeia fuso e anel contrátil, antecipando a resposta"
+      ],
+      "comparadores": [
+        {
+          "item_id": "SSA1-2025-D2-Q32",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q33",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 2,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        },
+        {
+          "item_id": "SSA1-2025-D2-Q43",
+          "origem": "SSA 1 2025 oficial",
+          "nota_editorial": 6,
+          "motivo_semelhanca": "mesma área e operação ou família funcional próxima"
+        }
+      ],
+      "espelho": {
+        "item_id": "SSA1-2025-D2-Q43",
+        "nota_editorial": 6,
+        "origem": "SSA 1 2025 oficial — mesma posição lógica"
+      },
+      "selo": "proxy SSA",
+      "versao_modelo": "0.1.0-proxy-ssa",
+      "versao_fontes": "fontes-2026-07-23",
+      "nota_editorial": 4,
+      "acerto_previsto": 0.62,
+      "intervalo_acerto": [
+        0.2739,
+        0.9661
+      ],
+      "rotulo_acerto": "estimativa provisória",
+      "faixa": "media",
+      "confianca": "baixa",
+      "diferenca_espelho": -2,
+      "alinhamento_espelho": "atencao",
+      "posicao": 88,
+      "dia": 2,
+      "posicao_no_dia": 43,
+      "gabarito_declarado": "C",
+      "gabarito_resolvido": "C",
+      "status_gabarito": "confirmado",
+      "espelho_id": "SSA1-2025-D2-Q43",
+      "espelho_validade": "valido",
+      "espelho_nota": 6
+    }
+  ]
+}

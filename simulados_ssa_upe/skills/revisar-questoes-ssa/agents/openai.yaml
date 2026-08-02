@@ -1,0 +1,4 @@
+interface:
+  display_name: "Braço Direito Revisor SSA"
+  short_description: "Revisão SSA com memória do projeto"
+  default_prompt: "Use $revisar-questoes-ssa como meu braço direito para revisar este item, lote ou prova completa; avalie validade, voz SSA, indícios de redação artificial, dificuldade de 0 a 10, matriz, habilidades, extensão e risco de recurso."

@@ -1,0 +1,1167 @@
+{
+ "SIM2": {
+  "aba": "SSA1",
+  "ini": 96,
+  "fim": 189,
+  "valores": [
+   [
+    "Arte",
+    "Arte moderna e contemporânea no Brasil e em Pernambuco"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo da vida pessoal"
+   ],
+   [
+    "Português",
+    "Estética barroca (foco do 1º ano)"
+   ],
+   [
+    "Educação Física",
+    "Ginástica de condicionamento físico e de competição"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo das práticas de estudo e pesquisa"
+   ],
+   [
+    "Português",
+    "Estética árcade e neoclássica (foco do 1º ano)"
+   ],
+   [
+    "Educação Física",
+    "Esporte de marca e de invasão: fundamentos, regras e temas sociais"
+   ],
+   [
+    "Português",
+    "Gramática normativa e usos sociais da língua (concordância e regência)"
+   ],
+   [
+    "Arte",
+    "Elementos constitutivos do teatro e da encenação"
+   ],
+   [
+    "Arte",
+    "Análise de produções artísticas: aspectos estéticos, formais, históricos e culturais"
+   ],
+   [
+    "Português",
+    "Relações de multimodalidade: imagens, charges e tirinhas"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo de atuação na vida pública"
+   ],
+   [
+    "Português",
+    "Especificidades do texto argumentativo: tese, argumentos e convencimento"
+   ],
+   [
+    "Português",
+    "Estudo de elementos lexicais e relações de sentido"
+   ],
+   [
+    "Arte",
+    "Elementos constitutivos da linguagem musical e atributos do som"
+   ],
+   [
+    "Educação Física",
+    "Jogos esportivos e de salão: esporte x jogo, xadrez e dama"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo da vida pessoal"
+   ],
+   [
+    "Inglês",
+    "Leitura e compreensão de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Conhecimento gramatical: análise linguística nos textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura e compreensão de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura e compreensão de textos em Língua Inglesa"
+   ],
+   [
+    "Espanhol",
+    "Leitura e compreensão de textos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Língua espanhola como fenômeno (geo)político, social e cultural"
+   ],
+   [
+    "Espanhol",
+    "Leitura e compreensão de textos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Leitura e compreensão de textos em língua espanhola"
+   ],
+   [
+    "Geografia",
+    "Estrutura interna da Terra, relevo, rochas e solos"
+   ],
+   [
+    "Geografia",
+    "Impacto ambiental, gestão ambiental e desenvolvimento sustentável"
+   ],
+   [
+    "História",
+    "Civilização Grega: arte, política e pensamento"
+   ],
+   [
+    "Filosofia",
+    "Filosofia, mito, ciência e senso comum"
+   ],
+   [
+    "Geografia",
+    "Condições climáticas: tempo, clima e oscilações climáticas"
+   ],
+   [
+    "Filosofia",
+    "Origem da filosofia: contexto histórico e os pré-socráticos"
+   ],
+   [
+    "História",
+    "Introdução aos estudos históricos: fontes, tempo e usos do passado"
+   ],
+   [
+    "Geografia",
+    "Biomas, formações vegetais e domínios da natureza"
+   ],
+   [
+    "História",
+    "Antiguidade oriental: Egito e o antigo Oriente Médio"
+   ],
+   [
+    "História",
+    "Civilização Romana: sociedade, religiosidade e o Mediterrâneo"
+   ],
+   [
+    "Geografia",
+    "Riscos e desastres naturais e sociais"
+   ],
+   [
+    "Geografia",
+    "Cartografia: coordenadas, escalas, projeções e sensoriamento remoto"
+   ],
+   [
+    "Filosofia",
+    "Filosofia e questões contemporâneas"
+   ],
+   [
+    "História",
+    "Europa entre os séculos IV e XV: cidades e comércio"
+   ],
+   [
+    "História",
+    "Império Muçulmano: origens, sociedades e contatos culturais"
+   ],
+   [
+    "Geografia",
+    "Estrutura interna da Terra, relevo, rochas e solos"
+   ],
+   [
+    "História",
+    "Civilização Grega: arte, política e pensamento"
+   ],
+   [
+    "Geografia",
+    "Impacto ambiental, gestão ambiental e desenvolvimento sustentável"
+   ],
+   [
+    "Sociologia",
+    "Cultura: indústria cultural e cultura de massa"
+   ],
+   [
+    "Filosofia",
+    "Empirismo (Locke) e Racionalismo (Descartes): pensamento e rupturas"
+   ],
+   [
+    "História",
+    "Introdução aos estudos históricos: fontes, tempo e usos do passado"
+   ],
+   [
+    "Sociologia",
+    "Positivismo: ideias, paradigmas e rupturas"
+   ],
+   [
+    "Matemática",
+    "Números reais, razão e proporção: taxas, índices e proporcionalidade"
+   ],
+   [
+    "Matemática",
+    "Área e perímetro de figuras planas"
+   ],
+   [
+    "Matemática",
+    "Função polinomial do 2º grau (função quadrática)"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: gráficos, infográficos e tabelas"
+   ],
+   [
+    "Matemática",
+    "Progressão Aritmética (PA)"
+   ],
+   [
+    "Matemática",
+    "Função polinomial do 1º grau (função afim)"
+   ],
+   [
+    "Matemática",
+    "Medidas de tendência central: média, moda e mediana"
+   ],
+   [
+    "Matemática",
+    "Expressões algébricas, equações e sistemas do 1º e 2º grau"
+   ],
+   [
+    "Matemática",
+    "Volume do paralelepípedo retangular reto"
+   ],
+   [
+    "Matemática",
+    "Função exponencial"
+   ],
+   [
+    "Matemática",
+    "Grandezas e medidas: conversão de unidades e notação científica"
+   ],
+   [
+    "Matemática",
+    "Números reais, razão e proporção: taxas, índices e proporcionalidade"
+   ],
+   [
+    "Matemática",
+    "Área e perímetro de figuras planas"
+   ],
+   [
+    "Matemática",
+    "Função polinomial do 2º grau (função quadrática)"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: gráficos, infográficos e tabelas"
+   ],
+   [
+    "Matemática",
+    "Progressão Aritmética (PA)"
+   ],
+   [
+    "Matemática",
+    "Função polinomial do 1º grau (função afim)"
+   ],
+   [
+    "Matemática",
+    "Medidas de tendência central: média, moda e mediana"
+   ],
+   [
+    "Matemática",
+    "Números reais, razão e proporção: taxas, índices e proporcionalidade"
+   ],
+   [
+    "Matemática",
+    "Área e perímetro de figuras planas"
+   ],
+   [
+    "Matemática",
+    "Números reais, razão e proporção: taxas, índices e proporcionalidade"
+   ],
+   [
+    "Matemática",
+    "Números reais, razão e proporção: taxas, índices e proporcionalidade"
+   ],
+   [
+    "Física",
+    "Grandezas escalares e vetoriais e operações com vetores"
+   ],
+   [
+    "Biologia",
+    "Citologia: organelas, membranas e permeabilidade celular"
+   ],
+   [
+    "Química",
+    "Reações e equações químicas, balanceamento e cálculo estequiométrico"
+   ],
+   [
+    "Biologia",
+    "Reprodução e embriologia animal: fecundação, segmentação e organogênese"
+   ],
+   [
+    "Biologia",
+    "Bioquímica: água, sais minerais, carboidratos, lipídios, proteínas e vitaminas"
+   ],
+   [
+    "Física",
+    "Impulso, quantidade de movimento e choques mecânicos"
+   ],
+   [
+    "Física",
+    "Trabalho, potência e energia; conservação da energia mecânica"
+   ],
+   [
+    "Biologia",
+    "Histologia: tecidos epiteliais, conjuntivos, musculares e nervoso"
+   ],
+   [
+    "Biologia",
+    "Ecologia: ações antrópicas, poluição, eutrofização e mudanças ambientais"
+   ],
+   [
+    "Física",
+    "Movimento uniforme e uniformemente variado: posição, tempo e velocidade"
+   ],
+   [
+    "Química",
+    "Química e a vida: carboidratos, proteínas, lipídeos, fármacos e hormônios"
+   ],
+   [
+    "Química",
+    "Ligações químicas: iônica, covalente e metálica; fórmulas e polaridade"
+   ],
+   [
+    "Física",
+    "Leis de Newton e forças de atrito, peso, normal, tração e centrípeta"
+   ],
+   [
+    "Química",
+    "Átomos e elementos químicos: modelos de Dalton, Thomson, Rutherford e Bohr"
+   ],
+   [
+    "Biologia",
+    "Origem da vida: hipóteses, teorias e primeiros seres vivos"
+   ],
+   [
+    "Química",
+    "Funções inorgânicas: ácidos, bases, sais e óxidos"
+   ],
+   [
+    "Física",
+    "Gravitação universal: leis de Kepler, satélites e atração dos corpos"
+   ],
+   [
+    "Química",
+    "Estados físicos, transformações químicas e físicas, substâncias e misturas"
+   ],
+   [
+    "Biologia",
+    "Aspectos sociais da biologia: drogas lícitas e ilícitas, ISTs e saúde na adolescência"
+   ],
+   [
+    "Física",
+    "Movimento circular: MCU, velocidade tangencial e angular"
+   ],
+   [
+    "Biologia",
+    "Metabolismo energético: fotossíntese, respiração, quimiossíntese e fermentação"
+   ],
+   [
+    "Física",
+    "Lançamento vertical e movimento parabólico (horizontal e oblíquo)"
+   ],
+   [
+    "Biologia",
+    "Divisão celular: binária, mitose e meiose"
+   ]
+  ]
+ },
+ "SSA2V1": {
+  "aba": "SSA2",
+  "ini": 2,
+  "fim": 97,
+  "valores": [
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Português",
+    "Estética romântica (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Literaturas indígena, africana, afro-brasileira e latino-americana"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo de atuação na vida pública"
+   ],
+   [
+    "Português",
+    "Estéticas parnasiana e simbolista (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Estética real-naturalista (foco do 2º ano)"
+   ],
+   [
+    "Sociologia",
+    "Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+   ],
+   [
+    "Português",
+    "Relações lógico-semânticas: marcadores discursivos, coesão e coerência"
+   ],
+   [
+    "Arte",
+    "Fruição e apreciação crítica de textos artísticos em diferentes linguagens e mídias"
+   ],
+   [
+    "Geografia",
+    "Planejamento urbano, desigualdade socioespacial e aspectos ambientais"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo da vida pessoal (gêneros da cultura digital)"
+   ],
+   [
+    "Português",
+    "Obra indicada: Memórias Póstumas de Brás Cubas (Machado de Assis)"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo das práticas de estudo e pesquisa"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Arte",
+    "Estética real-naturalista em diálogo com outras linguagens artísticas"
+   ],
+   [
+    "Sociologia",
+    "Cultura: origens, definições, evolucionismo, etnocentrismo e relativismo cultural"
+   ],
+   [
+    "Sociologia",
+    "Desigualdades no Brasil e no mundo: socioeconômicas, de gênero e étnico-raciais"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Análise linguística: recursos lexicais, verbos e tempos verbais nos gêneros digitais"
+   ],
+   [
+    "Inglês",
+    "Textos do universo jornalístico-midiático: pontos de vista, wh-questions e linking words"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Marcadores e conectores discursivos e relações sintático-semânticas"
+   ],
+   [
+    "Espanhol",
+    "Língua espanhola como fenômeno (geo)político, social e cultural; variação linguística"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Geografia",
+    "Estrutura da população mundial: indicadores demográficos e teorias populacionais"
+   ],
+   [
+    "História",
+    "Política e economia no Primeiro e no Segundo Reinado"
+   ],
+   [
+    "Sociologia",
+    "Estrutura econômica, estratificação social e o mundo do trabalho"
+   ],
+   [
+    "Arte",
+    "Relações intertextuais e interdiscursivas entre obras de linguagens e épocas distintas"
+   ],
+   [
+    "Sociologia",
+    "Movimentos sociais: indígenas, ambientalistas, do campo e urbanos"
+   ],
+   [
+    "Geografia",
+    "A Nova Ordem Mundial: unipolaridade, organizações internacionais e reclassificação dos Estados"
+   ],
+   [
+    "Geografia",
+    "Desenvolvimento do capitalismo e suas fases"
+   ],
+   [
+    "História",
+    "Revolução Industrial e seus impactos sociais, econômicos e políticos"
+   ],
+   [
+    "Sociologia",
+    "Poder, Estado e governo; representações políticas e ideologias"
+   ],
+   [
+    "Sociologia",
+    "Estrutura patriarcal e movimentos das mulheres e LGBTQIA+"
+   ],
+   [
+    "História",
+    "Formas de trabalho e escravidão da colônia ao império; resistências"
+   ],
+   [
+    "Sociologia",
+    "Formação histórico-social da Sociologia e sua consolidação como ciência"
+   ],
+   [
+    "História",
+    "Movimentos sociais ao longo do período imperial"
+   ],
+   [
+    "Sociologia",
+    "Objetos de estudo da Sociologia: clássicos e contemporâneos"
+   ],
+   [
+    "Geografia",
+    "Ásia e Europa: constituição sociocultural, conflitos e produção econômica"
+   ],
+   [
+    "Sociologia",
+    "Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+   ],
+   [
+    "Sociologia",
+    "Cultura: origens, definições, evolucionismo, etnocentrismo e relativismo cultural"
+   ],
+   [
+    "História",
+    "Nacionalismos, romantismo, socialismo e anarquismo no século XIX"
+   ],
+   [
+    "Geografia",
+    "Urbanização: formação das cidades, rede urbana e dinâmica urbana contemporânea"
+   ],
+   [
+    "Sociologia",
+    "Desigualdades no Brasil e no mundo: socioeconômicas, de gênero e étnico-raciais"
+   ],
+   [
+    "História",
+    "Resistências contra europeus e independências das colônias americanas"
+   ],
+   [
+    "Sociologia",
+    "Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+   ],
+   [
+    "Matemática",
+    "Planilhas financeiras: orçamento, juros simples e compostos"
+   ],
+   [
+    "Matemática",
+    "Polígonos regulares: apótema, inscrição, circunscrição, área e perímetro"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Biologia",
+    "Botânica: características gerais dos grandes grupos e evolução da reprodução vegetal"
+   ],
+   [
+    "Biologia",
+    "Aspectos sociais da biologia: biossegurança, resíduos, reciclagem e consumo consciente"
+   ],
+   [
+    "Física",
+    "Calorimetria: calor sensível, calor latente, capacidade térmica e mudanças de estado"
+   ],
+   [
+    "Química",
+    "Termoquímica: entalpia, equações termoquímicas, Lei de Hess e energia livre de Gibbs"
+   ],
+   [
+    "Física",
+    "Transformações gasosas, equação de Clapeyron e lei dos gases perfeitos"
+   ],
+   [
+    "Física",
+    "Máquinas térmicas, frigoríficas e o Ciclo de Carnot"
+   ],
+   [
+    "Química",
+    "Concentração das soluções e cálculos envolvendo soluções"
+   ],
+   [
+    "Química",
+    "Equilíbrio ácido-base, pH, hidrólise de sais e solução tampão"
+   ],
+   [
+    "Biologia",
+    "Vírus, bactérias, protozoários e fungos: morfologia, reprodução e importância"
+   ],
+   [
+    "Física",
+    "Princípios da óptica geométrica, reflexão e espelhos planos e esféricos"
+   ],
+   [
+    "Química",
+    "Cinética química: velocidade de reação, teoria das colisões e energia de ativação"
+   ],
+   [
+    "Biologia",
+    "Higiene e Saúde I: imunidade, mecanismos de defesa e programas de imunização"
+   ],
+   [
+    "Física",
+    "Refração da luz, lâminas de faces paralelas e prismas"
+   ],
+   [
+    "Biologia",
+    "Zoologia: principais filos animais, características e importância ambiental e econômica"
+   ],
+   [
+    "Química",
+    "Equilíbrio químico: constante de equilíbrio e fatores que deslocam o equilíbrio"
+   ],
+   [
+    "Biologia",
+    "Morfologia e fisiologia vegetal; importância econômica e usos tradicionais das plantas"
+   ],
+   [
+    "Química",
+    "Soluções verdadeiras, coloidais e suspensões; solubilidade e curva de solubilidade"
+   ],
+   [
+    "Biologia",
+    "Funções vitais: nutrição e digestão"
+   ],
+   [
+    "Física",
+    "Leis da termodinâmica, transformações cíclicas e entropia"
+   ],
+   [
+    "Física",
+    "Óptica da visão humana, componentes do olho e disfunções da visão"
+   ],
+   [
+    "Biologia",
+    "Higiene e Saúde II: parasitoses por vermes, ciclos evolutivos e profilaxia"
+   ],
+   [
+    "Química",
+    "Termoquímica: entalpia, equações termoquímicas, Lei de Hess e energia livre de Gibbs"
+   ],
+   [
+    "Biologia",
+    "Sistemática: classificação biológica, nomenclatura, reinos e árvores filogenéticas"
+   ]
+  ]
+ },
+ "SSA2V2": {
+  "aba": "SSA2",
+  "ini": 98,
+  "fim": 193,
+  "valores": [
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Português",
+    "Estética romântica (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Estéticas parnasiana e simbolista (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Literaturas indígena, africana, afro-brasileira e latino-americana"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo de atuação na vida pública"
+   ],
+   [
+    "Educação Física",
+    "Esporte individual e coletivo: fundamentos, regras e temas sociais"
+   ],
+   [
+    "Português",
+    "Relações lógico-semânticas: marcadores discursivos, coesão e coerência"
+   ],
+   [
+    "Português",
+    "Estética real-naturalista (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Obra indicada: Memórias Póstumas de Brás Cubas (Machado de Assis)"
+   ],
+   [
+    "Educação Física",
+    "Jogos populares e eletrônicos"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo das práticas de estudo e pesquisa"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo da vida pessoal (gêneros da cultura digital)"
+   ],
+   [
+    "Geografia",
+    "Planejamento urbano, desigualdade socioespacial e aspectos ambientais"
+   ],
+   [
+    "Português",
+    "Especificidades do texto argumentativo: tese, argumentos e contra-argumentos"
+   ],
+   [
+    "Português",
+    "Leitura e análise de textos do campo jornalístico-midiático"
+   ],
+   [
+    "Português",
+    "Estética romântica (foco do 2º ano)"
+   ],
+   [
+    "Português",
+    "Estéticas parnasiana e simbolista (foco do 2º ano)"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Análise linguística: recursos lexicais, verbos e tempos verbais nos gêneros digitais"
+   ],
+   [
+    "Inglês",
+    "Textos do universo jornalístico-midiático: pontos de vista, wh-questions e linking words"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Inglês",
+    "Leitura, compreensão e interpretação de textos em Língua Inglesa"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Marcadores e conectores discursivos e relações sintático-semânticas"
+   ],
+   [
+    "Espanhol",
+    "Língua espanhola como fenômeno (geo)político, social e cultural; variação linguística"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Espanhol",
+    "Compreensão de textos escritos e multissemióticos em língua espanhola"
+   ],
+   [
+    "Geografia",
+    "Estrutura da população mundial: indicadores demográficos e teorias populacionais"
+   ],
+   [
+    "Sociologia",
+    "Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+   ],
+   [
+    "Sociologia",
+    "Cultura: origens, definições, evolucionismo, etnocentrismo e relativismo cultural"
+   ],
+   [
+    "História",
+    "Política e economia no Primeiro e no Segundo Reinado"
+   ],
+   [
+    "Geografia",
+    "A Nova Ordem Mundial: unipolaridade, organizações internacionais e reclassificação dos Estados"
+   ],
+   [
+    "Sociologia",
+    "Desigualdades no Brasil e no mundo: socioeconômicas, de gênero e étnico-raciais"
+   ],
+   [
+    "História",
+    "Formas de trabalho e escravidão da colônia ao império; resistências"
+   ],
+   [
+    "História",
+    "Nacionalismos, romantismo, socialismo e anarquismo no século XIX"
+   ],
+   [
+    "Geografia",
+    "Desenvolvimento do capitalismo e suas fases"
+   ],
+   [
+    "Sociologia",
+    "Movimentos sociais: indígenas, ambientalistas, do campo e urbanos"
+   ],
+   [
+    "História",
+    "Resistências contra europeus e independências das colônias americanas"
+   ],
+   [
+    "Geografia",
+    "Ásia e Europa: constituição sociocultural, conflitos e produção econômica"
+   ],
+   [
+    "Sociologia",
+    "Estrutura econômica, estratificação social e o mundo do trabalho"
+   ],
+   [
+    "História",
+    "Movimentos sociais ao longo do período imperial"
+   ],
+   [
+    "Sociologia",
+    "Poder, Estado e governo; representações políticas e ideologias"
+   ],
+   [
+    "Geografia",
+    "Aspectos populacionais no campo e na cidade; mobilidade e migrações"
+   ],
+   [
+    "História",
+    "Revolução Industrial e seus impactos sociais, econômicos e políticos"
+   ],
+   [
+    "Sociologia",
+    "Estrutura patriarcal e movimentos das mulheres e LGBTQIA+"
+   ],
+   [
+    "Geografia",
+    "Estrutura da população brasileira: formação, indicadores e características regionais"
+   ],
+   [
+    "Geografia",
+    "A integração da população afrodescendente e o racismo estrutural no Brasil"
+   ],
+   [
+    "Sociologia",
+    "Cultura, ideologia e identidade: indústria cultural, mídia e cultura de massa"
+   ],
+   [
+    "História",
+    "África entre os séculos XV e XVIII: povos, expansão islâmica e escravidão moderna"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+   ],
+   [
+    "Matemática",
+    "Polígonos regulares: apótema, inscrição, circunscrição, área e perímetro"
+   ],
+   [
+    "Matemática",
+    "Planilhas financeiras: orçamento, juros simples e compostos"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+   ],
+   [
+    "Matemática",
+    "Análise estatística: tabelas, gráficos e infográficos com leitura crítica"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Polígonos: elementos, soma dos ângulos internos, diagonais e padrões geométricos"
+   ],
+   [
+    "Matemática",
+    "Funções exponenciais e logarítmicas: domínio, imagem, lei de formação e equações"
+   ],
+   [
+    "Matemática",
+    "Taxas e índices: inflação, tributos e indicadores econômicos, epidemiológicos e sociais"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Matemática",
+    "Princípios de contagem: permutação, arranjo e combinação simples"
+   ],
+   [
+    "Matemática",
+    "Sólidos geométricos: elementos, vistas, planificações, área total e volume"
+   ],
+   [
+    "Física",
+    "Calorimetria: calor sensível, calor latente, capacidade térmica e mudanças de estado"
+   ],
+   [
+    "Biologia",
+    "Aspectos sociais da biologia: biossegurança, resíduos, reciclagem e consumo consciente"
+   ],
+   [
+    "Física",
+    "Máquinas térmicas, frigoríficas e o Ciclo de Carnot"
+   ],
+   [
+    "Química",
+    "Concentração das soluções e cálculos envolvendo soluções"
+   ],
+   [
+    "Física",
+    "Transformações gasosas, equação de Clapeyron e lei dos gases perfeitos"
+   ],
+   [
+    "Física",
+    "Princípios da óptica geométrica, reflexão e espelhos planos e esféricos"
+   ],
+   [
+    "Biologia",
+    "Botânica: características gerais dos grandes grupos e evolução da reprodução vegetal"
+   ],
+   [
+    "Biologia",
+    "Vírus, bactérias, protozoários e fungos: morfologia, reprodução e importância"
+   ],
+   [
+    "Química",
+    "Termoquímica: entalpia, equações termoquímicas, Lei de Hess e energia livre de Gibbs"
+   ],
+   [
+    "Física",
+    "Refração da luz, lâminas de faces paralelas e prismas"
+   ],
+   [
+    "Biologia",
+    "Zoologia: principais filos animais, características e importância ambiental e econômica"
+   ],
+   [
+    "Biologia",
+    "Higiene e Saúde I: imunidade, mecanismos de defesa e programas de imunização"
+   ],
+   [
+    "Química",
+    "Cinética química: velocidade de reação, teoria das colisões e energia de ativação"
+   ],
+   [
+    "Física",
+    "Leis da termodinâmica, transformações cíclicas e entropia"
+   ],
+   [
+    "Física",
+    "Lentes delgadas: classificação, comportamento óptico e equação dos pontos conjugados"
+   ],
+   [
+    "Química",
+    "Equilíbrio ácido-base, pH, hidrólise de sais e solução tampão"
+   ],
+   [
+    "Biologia",
+    "Funções vitais: nutrição e digestão"
+   ],
+   [
+    "Biologia",
+    "Morfologia e fisiologia vegetal; importância econômica e usos tradicionais das plantas"
+   ],
+   [
+    "Física",
+    "Conceitos de temperatura e calor; termômetros e escalas termométricas"
+   ],
+   [
+    "Física",
+    "Calorimetria: calor sensível, calor latente, capacidade térmica e mudanças de estado"
+   ],
+   [
+    "Química",
+    "Equilíbrio químico: constante de equilíbrio e fatores que deslocam o equilíbrio"
+   ],
+   [
+    "Biologia",
+    "Sistemática: classificação biológica, nomenclatura, reinos e árvores filogenéticas"
+   ],
+   [
+    "Química",
+    "Propriedades coligativas: tonoscopia, ebulioscopia, crioscopia e osmose"
+   ]
+  ]
+ }
+}

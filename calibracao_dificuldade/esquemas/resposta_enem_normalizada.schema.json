@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Linha normalizada de respostas ENEM",
+  "type": "object",
+  "required": ["participante_id", "edicao", "area", "caderno", "respostas", "status"],
+  "properties": {
+    "participante_id": {"type": "string", "minLength": 1},
+    "edicao": {"type": "string", "pattern": "^20[0-9]{2}$"},
+    "area": {"enum": ["linguagens", "humanas", "natureza", "matematica"]},
+    "caderno": {"type": "string", "minLength": 1},
+    "respostas": {"type": "string", "minLength": 1},
+    "status": {"enum": ["presente", "valido", "válido", "1", "sim"]}
+  },
+  "additionalProperties": false
+}

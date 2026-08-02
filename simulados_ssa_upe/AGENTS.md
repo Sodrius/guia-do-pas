@@ -19,6 +19,20 @@ Este repositório pertence ao Guia do PAS e sustenta a produção recorrente de 
 11. Registrar decisões duráveis em `docs/DECISOES.md`.
 12. Preferir planilhas, Markdown e scripts simples antes de aplicações complexas.
 
+## Planilhas conectadas
+
+- Leituras e diagnósticos são permitidos quando necessários ao trabalho.
+- Antes de qualquer escrita numa planilha conectada, apresentar ao coordenador o escopo, as abas/faixas afetadas e uma amostra do resultado; só executar após aprovação explícita.
+- Separar dados automáticos, classificações, inferências e decisões humanas.
+- Documentar e automatizar estruturas recorrentes para que possam ser recriadas em simulados futuros.
+- Para a arquitetura do painel de conteúdos e recorrência, seguir `docs/PLANEJAMENTO_BASEADO_EM_DADOS.md`.
+
+## Revisão de questões
+
+Ao revisar itens SSA, usar a skill de projeto `skills/revisar-questoes-ssa/`. Ela exige leitura real do item e do espelho, solução independente, teste adversarial e calibração pelo corpus, evitando transformar frequência em regra decorada.
+
+A dificuldade é delegada exclusivamente à skill irmã `../calibracao_dificuldade/skills/calibrar-dificuldade-provas/`. O revisor SSA não mantém uma curva ou rubrica concorrente e conserva `estimativa provisória` e `proxy SSA` enquanto não houver validação registrada.
+
 ## Convenção de versões
 
 Questões: `SSA{fase}_SIM{nn}_Q{nnn}_{disciplina}_v{nn}_{status}.{ext}`.

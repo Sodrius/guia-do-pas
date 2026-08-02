@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Item para calibração de dificuldade",
+  "type": "object",
+  "required": ["item_id", "localizacao", "fase", "area", "valido", "dimensoes"],
+  "properties": {
+    "item_id": {"type": "string", "minLength": 1},
+    "localizacao": {"type": "string", "minLength": 1},
+    "fase": {"type": "string", "minLength": 1},
+    "area": {"type": "string", "minLength": 1},
+    "valido": {"type": "boolean"},
+    "motivos_invalidade": {"type": "array", "items": {"type": "string"}},
+    "dimensoes": {
+      "type": "object",
+      "required": ["dominio_conteudo", "operacao_cognitiva", "etapas_dependentes", "informacao_representacao", "discriminacao_distratores"],
+      "properties": {
+        "dominio_conteudo": {"type": "integer", "minimum": 0, "maximum": 2},
+        "operacao_cognitiva": {"type": "integer", "minimum": 0, "maximum": 2},
+        "etapas_dependentes": {"type": "integer", "minimum": 0, "maximum": 2},
+        "informacao_representacao": {"type": "integer", "minimum": 0, "maximum": 2},
+        "discriminacao_distratores": {"type": "integer", "minimum": 0, "maximum": 2}
+      },
+      "additionalProperties": false
+    },
+    "ruidos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tipo", "evidencia"],
+        "properties": {
+          "tipo": {"enum": ["ambiguidade", "erro", "ilegibilidade", "extensao_vazia", "pegadinha", "fora_da_matriz", "outro"]},
+          "evidencia": {"type": "string"}
+        }
+      }
+    },
+    "comparadores": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["id", "nota_editorial", "fonte", "motivo_semelhanca"],
+        "properties": {
+          "id": {"type": "string"},
+          "nota_editorial": {"type": "integer", "minimum": 0, "maximum": 10},
+          "fonte": {"type": "string"},
+          "motivo_semelhanca": {"type": "string"},
+          "acerto_observado": {"type": ["number", "null"], "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+    "espelho": {
+      "type": ["object", "null"],
+      "properties": {
+        "id": {"type": "string"},
+        "nota_editorial": {"type": "integer", "minimum": 0, "maximum": 10},
+        "fonte": {"type": "string"}
+      }
+    },
+    "justificativa": {"type": "string"}
+  }
+}

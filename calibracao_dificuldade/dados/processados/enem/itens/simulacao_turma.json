@@ -1,0 +1,5790 @@
+{
+  "modelo": "claude-haiku-4-5-20251001",
+  "tamanho_turma": 16,
+  "por_aluno": false,
+  "turma": [
+    {
+      "nome": "Ana 1",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Bruno 2",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Carla 3",
+      "nivel": "mediano",
+      "descricao": "resolve o que é direto e erra o que exige relacionar duas ideias"
+    },
+    {
+      "nome": "Diego 4",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Elaine 5",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Fábio 6",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Gabriela 7",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Heitor 8",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Isabela 9",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "João 10",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Karina 11",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Lucas 12",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Mariana 13",
+      "nivel": "fraco",
+      "descricao": "domina o básico mas erra quando o item exige dois passos ou pegadinha de leitura"
+    },
+    {
+      "nome": "Nathan 14",
+      "nivel": "mediano",
+      "descricao": "resolve o que é direto e erra o que exige relacionar duas ideias"
+    },
+    {
+      "nome": "Olívia 15",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    },
+    {
+      "nome": "Pedro 16",
+      "nivel": "muito fraco",
+      "descricao": "tem dificuldade com o básico da matéria e se perde em textos longos"
+    }
+  ],
+  "itens": [
+    {
+      "item_id": "111893",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.34885497,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "111964",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.51188208,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111984",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32095262,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "112145",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.3012488,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "118066",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46049645,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 7,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "118110",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.3240375,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 8,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "125654",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.45868036,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "125706",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27298452,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "125944",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.55656066,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140190",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.58454246,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 4,
+        "B": 2,
+        "C": 7,
+        "D": 1,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140378",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.45656171,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140429",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44453598,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140441",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41621712,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140506",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32278758,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140550",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.56842509,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 2,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140568",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.43774467,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140572",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.43946246,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 6,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140585",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.23874308,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 6,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140631",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32499611,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 6,
+        "C": 2,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140639",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.50559636,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140643",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32351546,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140682",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.25322973,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "140721",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.38893873,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "140914",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27037673,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141030",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.57259176,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 8
+      }
+    },
+    {
+      "item_id": "141048",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.80484448,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 8,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141072",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41521558,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141148",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.43745857,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141322",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.85999111,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 8,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141355",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.2170434,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141364",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.68744292,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 5,
+        "C": 2,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "141384",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30757625,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 1,
+        "B": 4,
+        "C": 1,
+        "D": 8,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "44230",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44186239,
+      "acerto_simulado": 0.5625,
+      "concentracao_simulada": 0.5625,
+      "distribuicao": {
+        "A": 9,
+        "B": 2,
+        "C": 1,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "67980",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.1478511,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "75825",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.35362794,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 1,
+        "B": 7,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "82962",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.31524913,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "83806",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.43194487,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 3,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "87207",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.24160406,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "88045",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.56570255,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 7,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "95739",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.3325787,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "95823",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41113718,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "96291",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.15518571,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 6,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "96516",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.12972021,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 8
+      }
+    },
+    {
+      "item_id": "97262",
+      "area": "humanas",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.75658948,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "10776",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.59491621,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111835",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46461061,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 1,
+        "C": 7,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "111918",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.6367283,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111926",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44471293,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111929",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27069333,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "111954",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.35996984,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "111961",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.53929569,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 8,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "118120",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.21802728,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "118230",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.66170838,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 7
+      }
+    },
+    {
+      "item_id": "118252",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.31540221,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "119767",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.77202551,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 3,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "120124",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.67442327,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 8,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "120368",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.07134425,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 4,
+        "B": 6,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "120622",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41657986,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 7,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "120626",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.38596059,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140527",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.59773575,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140567",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.62480605,
+      "acerto_simulado": 0.5625,
+      "concentracao_simulada": 0.5625,
+      "distribuicao": {
+        "A": 9,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140626",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.60097519,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "140731",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.64372103,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 7,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140767",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.73426077,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 6,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140827",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.45163625,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140898",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.1838043,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "141203",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.67139577,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141261",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.45156603,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 4,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "141390",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.67260878,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141427",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.09170895,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 7
+      }
+    },
+    {
+      "item_id": "141440",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.64038206,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141464",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41146714,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 8,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "26545",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.15886245,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "39101",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30418842,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "41810",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.51057462,
+      "acerto_simulado": 0.0,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "B": 4,
+        "C": 4,
+        "D": 4,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "42674",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.51131069,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "42940",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.64617183,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 6,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "44570",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.52133414,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 8,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "45201",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.29980146,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 3,
+        "D": 7,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "49544",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.2635461,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "54528",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.12344572,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "60382",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44109798,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 7,
+        "D": 1,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "66576",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.85531243,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "67229",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.21451263,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "6864",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.51818746,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "76318",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.35777216,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "78112",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.4684482,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "81994",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.38512958,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "86703",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.42155387,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "89149",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.45556257,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "90238",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.43251506,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "96502",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.66464539,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "9716",
+      "area": "linguagens",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.28188203,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "10322",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.49152921,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "10409",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.39400817,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111516",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.3487292,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "117651",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26513991,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 6,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "117820",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26127034,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "117877",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32917008,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "117973",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.23051345,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "14797",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.14875207,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "19807",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.08735219,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "28683",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26142673,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 7,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "30053",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.31136662,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "30493",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30185821,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 6,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "43182",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.34212648,
+      "acerto_simulado": 0.0625,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "47309",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32008794,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "61248",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.24150382,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "63646",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29083001,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "68123",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.29299069,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "68369",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26792236,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 4,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "75829",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.28945728,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "82581",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.17756928,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "8364",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30107791,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "85013",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.22884704,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "85228",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.24454126,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 1,
+        "B": 5,
+        "C": 7,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "85343",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.14692246,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 3,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "85588",
+      "area": "matematica",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.61854449,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "111431",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.18441254,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "111558",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15898764,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111613",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.16282747,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111668",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.23049942,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "111694",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.22573948,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "117854",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.24308523,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 7,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "126560",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.39867759,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 7,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141503",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.40725568,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 7,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141545",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27888383,
+      "acerto_simulado": 0.0625,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 1,
+        "C": 6,
+        "D": 5,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "141547",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.41573348,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 8,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141574",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.32120865,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 4,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141597",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.22216655,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141712",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.35654826,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 6,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141725",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.12611428,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "141726",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.34698885,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 8,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141731",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.12546022,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "28034",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.3085523,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 4
+      }
+    },
+    {
+      "item_id": "31313",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.28311678,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "37769",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27471718,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "41054",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46041193,
+      "acerto_simulado": 0.625,
+      "concentracao_simulada": 0.625,
+      "distribuicao": {
+        "A": 10,
+        "B": 2,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "43073",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.47154255,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "44969",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26366731,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "78716",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.48684577,
+      "acerto_simulado": 0.625,
+      "concentracao_simulada": 0.625,
+      "distribuicao": {
+        "A": 1,
+        "B": 2,
+        "C": 10,
+        "D": 1,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "81969",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.23932614,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "82765",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.31804031,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 7
+      }
+    },
+    {
+      "item_id": "83901",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30521864,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 8,
+        "D": 1,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "85445",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.18830295,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "85860",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.17444854,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 7,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "87998",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.10841919,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "88655",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27598281,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "90130",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.31880913,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "96189",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30259982,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "96244",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.16803494,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "97727",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.39678933,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 8
+      }
+    },
+    {
+      "item_id": "97915",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.196904,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "98106",
+      "area": "natureza",
+      "edicao": "2022",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.14210004,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "118063",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.64698943,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "125684",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.53169758,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "125687",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.51020162,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "125719",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46619436,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "140166",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.81441476,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140194",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.34849589,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140214",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.50582113,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140376",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.63634369,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140430",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.2837034,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140440",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.73443309,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 6
+      }
+    },
+    {
+      "item_id": "140453",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.37447955,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140468",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46227112,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 8,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140476",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30366074,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140499",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.65819893,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 7,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "140534",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.54225066,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 2,
+        "B": 4,
+        "C": 2,
+        "D": 7,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "140543",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44711496,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    },
+    {
+      "item_id": "140571",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.34638357,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140581",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.47212909,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140592",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.22614463,
+      "acerto_simulado": 0.125,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "140657",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.46055926,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 7,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    },
+    {
+      "item_id": "140674",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.64727308,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "140815",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.5042715,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "140819",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.27090913,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141022",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.35829563,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141046",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.63580585,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141049",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.62872762,
+      "acerto_simulado": 0.5,
+      "concentracao_simulada": 0.5,
+      "distribuicao": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 8,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141051",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.26618818,
+      "acerto_simulado": 0.3125,
+      "concentracao_simulada": 0.3125,
+      "distribuicao": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 3
+      }
+    },
+    {
+      "item_id": "141104",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.48008313,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141106",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.25614845,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 4
+      }
+    },
+    {
+      "item_id": "141113",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.61259802,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 3,
+        "B": 3,
+        "C": 2,
+        "D": 6,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141118",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.52438753,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 4,
+        "B": 2,
+        "C": 6,
+        "D": 2,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141123",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.33214653,
+      "acerto_simulado": 0.1875,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 6,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141131",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.44698396,
+      "acerto_simulado": 0.375,
+      "concentracao_simulada": 0.375,
+      "distribuicao": {
+        "A": 2,
+        "B": 6,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141136",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.30438638,
+      "acerto_simulado": 0.25,
+      "concentracao_simulada": 0.25,
+      "distribuicao": {
+        "A": 4,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141142",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 16,
+      "n_sem_resposta": 0,
+      "acerto_observado": 0.75283335,
+      "acerto_simulado": 0.4375,
+      "concentracao_simulada": 0.4375,
+      "distribuicao": {
+        "A": 3,
+        "B": 2,
+        "C": 2,
+        "D": 7,
+        "E": 2
+      }
+    },
+    {
+      "item_id": "141350",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30703229,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141363",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42327663,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141383",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.74103169,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "28657",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42166843,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "48747",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.5996763,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "48754",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.51742185,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "63635",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37203317,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "95744",
+      "area": "humanas",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42698082,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111887",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.57296912,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118195",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.64310915,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118301",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.66182999,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "120115",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46239396,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "120648",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22816181,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140595",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26596009,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140649",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36096286,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140736",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37980588,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140743",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.82582555,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140765",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.4433279,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140785",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.6608157,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140847",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.5894019,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140857",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.70351085,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140858",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37337795,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140869",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30651255,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140880",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42232839,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140884",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.47630048,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140885",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.53363772,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140899",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.40770901,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140905",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.16709801,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140918",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.45626823,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140920",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46195516,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140942",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.54936794,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140944",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.21555889,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140949",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.40670362,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140959",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.10455097,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140987",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.16488593,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141201",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3710931,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141204",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.69840294,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141212",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.49733954,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141214",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.71829354,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141229",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26655893,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141233",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46909942,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141239",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.33097109,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141243",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.70821263,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141260",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.39661383,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141443",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.47301627,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141448",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.57831844,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141474",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.65022785,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141707",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.24404414,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141715",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.49775058,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141776",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.39538442,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141802",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.70756828,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141814",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.59109673,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "15035",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.5988449,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "16384",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41467683,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "88031",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29656973,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "97007",
+      "area": "linguagens",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36483069,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111446",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30210009,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111754",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.25023283,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117706",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38954868,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125884",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26643241,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125888",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35264186,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125902",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.08359905,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125929",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.31068247,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125933",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29678324,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125969",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.45709702,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "126028",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.1937671,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141513",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.60744003,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141540",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.21503862,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141567",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30628985,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141582",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.23267164,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "14366",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.56630958,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "14389",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36870112,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "14410",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.20321044,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "24523",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15425732,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "27119",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.50699373,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "27330",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27032812,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "28932",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19997767,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "31650",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43786194,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "37441",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.11255662,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "48324",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29294672,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "81743",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.4978102,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "81946",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35393646,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "85504",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26991792,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "86783",
+      "area": "matematica",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19410443,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111466",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.20468147,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111665",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26241239,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117631",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.52327558,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117711",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15653757,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117823",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.11280602,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117866",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.17901025,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117887",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48004169,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "12018",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.25597923,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "126604",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.47832164,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141723",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34615548,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "26042",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2142964,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "40724",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.70912546,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "43890",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2157652,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "47231",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.12352013,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "47317",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.25664216,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "48492",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.28552642,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "48641",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29740411,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "54162",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22764285,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "54804",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.13709496,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "60332",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.1249182,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "60978",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2448285,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "63155",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26214476,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "64023",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35989429,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "66259",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32529489,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "78578",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.21536277,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "82333",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.12000819,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "82446",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.10962312,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "82754",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19605702,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "83378",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.88418343,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "83552",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19304089,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "83558",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35958162,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "84041",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.16129609,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "84422",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48208632,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "85436",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26758445,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "86347",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19845229,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "87721",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35001433,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "87989",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27387616,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "89769",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.14057025,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "97149",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34202081,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "97767",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15673261,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "97813",
+      "area": "natureza",
+      "edicao": "2023",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15902105,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111879",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.71456939,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118064",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.45465085,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125718",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3223769,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125946",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.23134195,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140159",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.15350467,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140161",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27406932,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140185",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3897005,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140199",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.50638994,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140423",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.68592964,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140552",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34941112,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140564",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.40036513,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140574",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37944452,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140684",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.11455588,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141010",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.57731873,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141016",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43519208,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141032",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.31280305,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141033",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41421052,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141035",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.52235877,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141045",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26314068,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141067",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29787983,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141068",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3855496,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141127",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2162962,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141143",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.60922419,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141161",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.52131537,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141338",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.24888727,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141374",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.745872,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141401",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35786988,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141402",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.55299314,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149741",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34600015,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149789",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48942253,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149791",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.55813945,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149806",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42015612,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149808",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.4848074,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149830",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32654517,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "149862",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41901039,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "44318",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35623592,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "67577",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.44940569,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "82093",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43901676,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "85551",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43836242,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "86938",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.54774767,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "88833",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43535377,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "98152",
+      "area": "humanas",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36769542,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111888",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.43496114,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111901",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36475815,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118157",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.54546511,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118194",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.52890045,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118217",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42525127,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118254",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.75237373,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118297",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.53195631,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "119743",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3588097,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "120624",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.17448308,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140710",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38325518,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140760",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29687834,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140789",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.30177483,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140881",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27263179,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140892",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.6044758,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140894",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29987349,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "140961",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29215371,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141202",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.45184937,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141206",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.82753584,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141218",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.68349733,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141221",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46841191,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141244",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.74648149,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141444",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46558237,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141460",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.70409235,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141730",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.40902062,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141799",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38556223,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141803",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32167772,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150425",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.6104773,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150523",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27732776,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150540",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.50467482,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150621",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.71599935,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150622",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48663684,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150627",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.73578623,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150640",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.276759,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150645",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3859333,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150665",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26422293,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150666",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.56183212,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150675",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.79045249,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150676",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.61868278,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150678",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.64539646,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150680",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.24143056,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150747",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.65746767,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150766",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.60035995,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "150767",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48289775,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "17182",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22943514,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "40924",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34106732,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "46766",
+      "area": "linguagens",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22988989,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111549",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36277847,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117618",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41477938,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117712",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26030489,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117723",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.51588551,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117747",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29505618,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117774",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35720683,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117797",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.23274472,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125887",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36600944,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125890",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2936135,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125923",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.20206411,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125992",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.18931701,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "125996",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22261829,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "12877",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32649393,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141550",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29472356,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141579",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32601547,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "15394",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.13219028,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "29021",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3053704,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "35949",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34690194,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "39631",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.18883489,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "42136",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.34261218,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "55423",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.4040573,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "60313",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38039933,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "60335",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.14068658,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "79213",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36080172,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "81496",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38268206,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "83799",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.21512385,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "84423",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29580067,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "84940",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.20166823,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "87519",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38288882,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "96636",
+      "area": "matematica",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26000657,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111416",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.2874572,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111460",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.35210832,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111475",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37592111,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111515",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27509566,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111650",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.08716107,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111658",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.11185019,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111693",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.36240589,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "111726",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.25848064,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117780",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.48091681,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117837",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.46663812,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117878",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26189707,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "117915",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.68017479,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "118000",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.28984281,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "126592",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.3149304,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141558",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32710689,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141591",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19571803,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141598",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.33172761,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141621",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.26562981,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141661",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29409071,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141743",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.49433581,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141753",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.25057801,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141775",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.38892326,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141791",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.32048746,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141807",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.1582262,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "141808",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.24475599,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "42680",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.23651674,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "68866",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.42066898,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "76197",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.13360567,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "77606",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.27367928,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "78441",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41514729,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "84075",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37618315,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "85697",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.22664535,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "86002",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.47330384,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "87137",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.18417655,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "87263",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.41504175,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "88293",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.17615438,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "89141",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.29178326,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "97327",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.37884078,
+      "acerto_simulado": null
+    },
+    {
+      "item_id": "98061",
+      "area": "natureza",
+      "edicao": "2024",
+      "n_respostas": 0,
+      "n_sem_resposta": 16,
+      "acerto_observado": 0.19945942,
+      "acerto_simulado": null
+    }
+  ]
+}

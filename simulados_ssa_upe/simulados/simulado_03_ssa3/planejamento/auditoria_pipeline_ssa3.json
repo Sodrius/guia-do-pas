@@ -1,0 +1,77 @@
+{
+  "perfil": "SSA3:2025 + SSA3:2026",
+  "regra_de_autoridade": "espelho dita matéria-base; quatro exceções editoriais equilibram História/Sociologia; raio-x e matriz regulam conteúdo",
+  "excecoes_editoriais_de_materia": [
+    "SSA3V1-Q40: Sociologia -> História",
+    "SSA3V1-Q41: Sociologia -> História",
+    "SSA3V2-Q36: Sociologia -> História",
+    "SSA3V2-Q37: Sociologia -> História"
+  ],
+  "materias_divergentes_da_regra_editorial": [],
+  "limites_de_concentracao_por_prova": {
+    "Matemática / Relações métricas e trigonométricas no triângulo retângulo": 4,
+    "Matemática / Triângulos: congruência e semelhança de triângulos": 3,
+    "Sociologia / Identidade e reconhecimento dos grupos populacionais": 3,
+    "Sociologia / Relações sociais e mundo do trabalho no sistema neoliberal": 3,
+    "Geografia / Aspectos socioambientais e relações de sustentabilidade": 3,
+    "Física / Energia potencial elétrica e potencial elétrico": 1
+  },
+  "concentracoes_monitoradas": {
+    "SSA3V1": {
+      "Matemática / Relações métricas e trigonométricas no triângulo retângulo": 4,
+      "Matemática / Triângulos: congruência e semelhança de triângulos": 1,
+      "Sociologia / Identidade e reconhecimento dos grupos populacionais": 2,
+      "Sociologia / Relações sociais e mundo do trabalho no sistema neoliberal": 3,
+      "Geografia / Aspectos socioambientais e relações de sustentabilidade": 3,
+      "Física / Energia potencial elétrica e potencial elétrico": 0
+    },
+    "SSA3V2": {
+      "Matemática / Relações métricas e trigonométricas no triângulo retângulo": 2,
+      "Matemática / Triângulos: congruência e semelhança de triângulos": 3,
+      "Sociologia / Identidade e reconhecimento dos grupos populacionais": 0,
+      "Sociologia / Relações sociais e mundo do trabalho no sistema neoliberal": 3,
+      "Geografia / Aspectos socioambientais e relações de sustentabilidade": 3,
+      "Física / Energia potencial elétrica e potencial elétrico": 1
+    }
+  },
+  "linhas": 204,
+  "itens_objetivos": 202,
+  "medias_preenchidas": 202,
+  "sugestoes": 63,
+  "densidade_sugestoes": 0.3119,
+  "itens_de_conteudo_repetido": 129,
+  "grupos_conteudo_elaborador": 83,
+  "conteudos_com_diferenciacao_suficiente": 45,
+  "topicos_distintos_do_manual": 118,
+  "itens_em_topicos_que_aparecem_1_ou_2_vezes": 125,
+  "proporcao_baixa_frequencia": 0.6188,
+  "blocos": [
+    [
+      "SSA3V1-Q18I",
+      "SSA3V1-Q19I",
+      "SSA3V1-Q20I"
+    ],
+    [
+      "SSA3V1-Q21I",
+      "SSA3V1-Q22I"
+    ],
+    [
+      "SSA3V2-Q18I",
+      "SSA3V2-Q19I",
+      "SSA3V2-Q20I"
+    ],
+    [
+      "SSA3V2-Q21I",
+      "SSA3V2-Q22I"
+    ]
+  ],
+  "itens_com_3_ou_mais_imagens": {
+    "SSA3V1-Q21I": 6,
+    "SSA3V1-Q60": 6,
+    "SSA3V2-Q05": 5,
+    "SSA3V2-Q69": 5
+  },
+  "vagas_revisores": 10,
+  "status": "aprovado",
+  "erros": []
+}

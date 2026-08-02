@@ -1,0 +1,46 @@
+{
+  "model_version": "0.1.0-proxy-ssa",
+  "source_version": "fontes-2026-07-23",
+  "seal": "proxy SSA",
+  "prediction_label": "estimativa provisória",
+  "validation": {
+    "status": "nao_validada",
+    "label": "calibração ENEM não validada",
+    "holdout_edition": null,
+    "mae": null,
+    "spearman": null,
+    "criteria": {"max_mae": 0.15, "min_spearman": 0.5}
+  },
+  "areas": {
+    "_default": {
+      "origin": "heuristica_editorial_monotona",
+      "n": 0,
+      "mae": 0.18,
+      "points": [[0, 0.88], [1, 0.84], [2, 0.78], [3, 0.7], [4, 0.62], [5, 0.52], [6, 0.43], [7, 0.34], [8, 0.25], [9, 0.17], [10, 0.1]]
+    }
+  },
+  "sources": [
+    {
+      "institution": "Inep",
+      "edition": "2022-2025",
+      "phase": "ENEM",
+      "application": "regular",
+      "area": "todas",
+      "source": "manifestos/fontes.csv",
+      "accessed_at": "2026-07-23",
+      "score_formula": "pendente de processamento",
+      "confidence": "oficial_catalogada"
+    },
+    {
+      "institution": "UPE",
+      "edition": "2025-2026",
+      "phase": "SSA1",
+      "application": "regular",
+      "area": "todas",
+      "source": "../simulados_ssa_upe/research/manifesto_provas_oficiais.csv",
+      "accessed_at": "2026-07-23",
+      "score_formula": "gabarito definitivo por dia",
+      "confidence": "oficial"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+﻿aba,id,simulado,numero_global,imagem,figuras,textos,dois_ou_mais_textos,origem,nota
+SSA1,SIM1-Q01,SIM1,1,True,1,1,False,automatica,
+SSA1,SIM1-Q02,SIM1,2,False,0,1,False,automatica,
+SSA1,SIM1-Q03,SIM1,3,True,1,1,False,automatica,
+SSA1,SIM1-Q04,SIM1,4,False,0,1,False,automatica,
+SSA1,SIM1-Q05,SIM1,5,False,0,1,False,automatica,
+SSA1,SIM1-Q06,SIM1,6,False,0,2,True,conferida_a_olho,dois poemas em quadro - texto
+SSA1,SIM1-Q07,SIM1,7,False,0,2,True,automatica,
+SSA1,SIM1-Q08,SIM1,8,True,1,1,False,conferida_a_olho,so o Texto 6 (poema de Adelia Prado); os ids 4 e 5 vieram das alternativas da Q7
+SSA1,SIM1-Q09,SIM1,9,False,0,1,False,automatica,
+SSA1,SIM1-Q10,SIM1,10,False,0,2,True,automatica,
+SSA1,SIM1-Q11,SIM1,11,False,0,2,True,automatica,
+SSA1,SIM1-Q12,SIM1,12,2,2,0,False,automatica,
+SSA1,SIM1-Q13,SIM1,13,True,1,0,False,automatica,
+SSA1,SIM1-Q14,SIM1,14,True,1,0,False,automatica,
+SSA1,SIM1-Q15,SIM1,15,True,1,1,False,automatica,
+SSA1,SIM1-Q16,SIM1,16,True,1,1,False,automatica,
+SSA1,SIM1-Q17,SIM1,17,True,1,0,False,automatica,
+SSA1,SIM1-Q18,SIM1,18,3,3,1,False,automatica,
+SSA1,SIM1-Q19,SIM1,19,2,2,0,False,automatica,
+SSA1,SIM1-Q20,SIM1,20,True,1,1,False,automatica,
+SSA1,SIM1-Q21,SIM1,21,False,0,0,False,automatica,
+SSA1,SIM1-Q22,SIM1,22,False,0,1,False,automatica,
+SSA1,SIM1-Q23,SIM1,23,True,1,1,False,automatica,
+SSA1,SIM1-Q24,SIM1,24,True,1,0,False,automatica,
+SSA1,SIM1-Q25,SIM1,25,True,1,1,False,automatica,
+SSA1,SIM1-Q26,SIM1,26,True,1,0,False,automatica,
+SSA1,SIM1-Q27,SIM1,27,True,1,1,False,automatica,
+SSA1,SIM1-Q28,SIM1,28,True,1,0,False,automatica,
+SSA1,SIM1-Q29,SIM1,29,True,1,0,False,automatica,
+SSA1,SIM1-Q30,SIM1,30,False,0,1,False,automatica,
+SSA1,SIM1-Q31,SIM1,31,True,1,0,False,automatica,
+SSA1,SIM1-Q32,SIM1,32,False,0,0,False,automatica,
+SSA1,SIM1-Q33,SIM1,33,True,1,0,False,automatica,
+SSA1,SIM1-Q34,SIM1,34,True,1,0,False,automatica,
+SSA1,SIM1-Q35,SIM1,35,True,1,0,False,conferida_a_olho,so a imagem de satelite; o topo do recorte e' sobra da Q34
+SSA1,SIM1-Q36,SIM1,36,True,1,0,False,automatica,
+SSA1,SIM1-Q37,SIM1,37,True,1,1,False,automatica,
+SSA1,SIM1-Q38,SIM1,38,True,1,0,False,conferida_a_olho,um mapa unico (legenda faz parte)
+SSA1,SIM1-Q39,SIM1,39,True,1,0,False,automatica,
+SSA1,SIM1-Q40,SIM1,40,False,0,1,False,conferida_a_olho,falso positivo sobre bloco de alternativas
+SSA1,SIM1-Q41,SIM1,41,False,0,0,False,automatica,
+SSA1,SIM1-Q42,SIM1,42,True,1,0,False,automatica,
+SSA1,SIM1-Q43,SIM1,43,True,1,0,False,automatica,
+SSA1,SIM1-Q44,SIM1,44,False,0,1,False,automatica,
+SSA1,SIM1-Q45,SIM1,45,False,0,0,False,automatica,
+SSA1,SIM1-Q46,SIM1,46,True,1,1,False,conferida_a_olho,so o grafico de desemprego
+SSA1,SIM1-Q47,SIM1,47,False,0,0,False,automatica,
+SSA1,SIM1-Q48,SIM1,48,False,0,1,False,automatica,
+SSA1,SIM1-Q49,SIM1,49,True,1,0,False,automatica,
+SSA1,SIM1-Q50,SIM1,50,False,0,0,False,automatica,
+SSA1,SIM1-Q51,SIM1,51,True,1,0,False,automatica,
+SSA1,SIM1-Q52,SIM1,52,True,1,0,False,conferida_a_olho,dois solidos R e S numa mesma figura
+SSA1,SIM1-Q53,SIM1,53,False,0,0,False,automatica,
+SSA1,SIM1-Q54,SIM1,54,True,1,1,False,automatica,
+SSA1,SIM1-Q55,SIM1,55,4,4,0,False,conferida_a_olho,Figura 1 a Figura 4 da sequencia
+SSA1,SIM1-Q56,SIM1,56,True,1,0,False,automatica,
+SSA1,SIM1-Q57,SIM1,57,False,0,0,False,automatica,
+SSA1,SIM1-Q58,SIM1,58,False,0,0,False,automatica,
+SSA1,SIM1-Q59,SIM1,59,True,1,2,True,conferida_a_olho,"""Leia os textos"": noticia do fractal + texto explicativo do Triangulo de Sierpinski"
+SSA1,SIM1-Q60,SIM1,60,False,0,0,False,automatica,
+SSA1,SIM1-Q61,SIM1,61,False,0,0,False,automatica,
+SSA1,SIM1-Q62,SIM1,62,False,0,1,False,automatica,
+SSA1,SIM1-Q63,SIM1,63,False,0,0,False,conferida_a_olho,tabela de frequencia - nao e' imagem
+SSA1,SIM1-Q64,SIM1,64,False,0,1,False,automatica,
+SSA1,SIM1-Q65,SIM1,65,False,0,0,False,automatica,
+SSA1,SIM1-Q66,SIM1,66,True,1,2,True,conferida_a_olho,"""Leia os textos"": verbete sobre pixel + tirinha; o enunciado cobra ""a tirinha e o texto"""
+SSA1,SIM1-Q67,SIM1,67,False,0,0,False,automatica,
+SSA1,SIM1-Q68,SIM1,68,True,1,0,False,conferida_a_olho,uma tirinha (quadrinhos) unica
+SSA1,SIM1-Q69,SIM1,69,5,5,0,False,conferida_a_olho,cinco fotos - uma em cada alternativa
+SSA1,SIM1-Q70,SIM1,70,True,1,0,False,automatica,
+SSA1,SIM1-Q71,SIM1,71,False,0,0,False,automatica,
+SSA1,SIM1-Q72,SIM1,72,False,0,1,False,automatica,
+SSA1,SIM1-Q73,SIM1,73,True,1,0,False,automatica,
+SSA1,SIM1-Q74,SIM1,74,True,1,0,False,automatica,
+SSA1,SIM1-Q75,SIM1,75,True,1,0,False,automatica,
+SSA1,SIM1-Q76,SIM1,76,True,1,0,False,automatica,
+SSA1,SIM1-Q77,SIM1,77,True,1,0,False,automatica,
+SSA1,SIM1-Q78,SIM1,78,False,0,1,False,automatica,
+SSA1,SIM1-Q79,SIM1,79,False,0,0,False,automatica,
+SSA1,SIM1-Q80,SIM1,80,True,1,1,False,automatica,
+SSA1,SIM1-Q81,SIM1,81,True,1,0,False,automatica,
+SSA1,SIM1-Q82,SIM1,82,False,0,1,False,automatica,
+SSA1,SIM1-Q83,SIM1,83,False,0,0,False,automatica,
+SSA1,SIM1-Q84,SIM1,84,False,0,0,False,automatica,
+SSA1,SIM1-Q85,SIM1,85,False,0,0,False,automatica,
+SSA1,SIM1-Q86,SIM1,86,True,1,0,False,automatica,
+SSA1,SIM1-Q87,SIM1,87,False,0,0,False,automatica,
+SSA1,SIM1-Q88,SIM1,88,True,1,0,False,automatica,
+SSA1,SIM1-Q89,SIM1,89,False,0,1,False,automatica,
+SSA1,SIM1-Q90,SIM1,90,True,1,0,False,automatica,
+SSA1,SIM2-Q01,SIM2,1,2,2,1,False,automatica,
+SSA1,SIM2-Q02,SIM2,2,False,0,1,False,automatica,
+SSA1,SIM2-Q03,SIM2,3,False,0,0,False,automatica,
+SSA1,SIM2-Q04,SIM2,4,True,1,0,False,automatica,
+SSA1,SIM2-Q05,SIM2,5,2,2,0,False,automatica,
+SSA1,SIM2-Q06,SIM2,6,False,0,0,False,automatica,
+SSA1,SIM2-Q07,SIM2,7,False,0,1,False,automatica,
+SSA1,SIM2-Q08,SIM2,8,True,1,1,False,automatica,
+SSA1,SIM2-Q09,SIM2,9,False,0,2,True,conferida_a_olho,"""trechos de dois romances"" (Germano Almeida e Machado); enunciado fala em ""dois excertos"""
+SSA1,SIM2-Q10,SIM2,10,True,1,1,False,conferida_a_olho,"""O texto e as imagens ... referem-se as questoes 10 e 11"": ha um unico texto verbal"
+SSA1,SIM2-Q11,SIM2,11,False,0,0,False,automatica,
+SSA1,SIM2-Q12,SIM2,12,False,0,2,True,conferida_a_olho,"""Observe os dois textos a seguir"" (letra de musica + soneto); ""ambos os textos"""
+SSA1,SIM2-Q13,SIM2,13,False,0,0,False,automatica,
+SSA1,SIM2-Q14,SIM2,14,True,1,0,False,automatica,
+SSA1,SIM2-Q15,SIM2,15,True,1,2,True,conferida_a_olho,so a foto do ator; o topo e' sobra da Q14
+SSA1,SIM2-Q16,SIM2,16,False,0,0,False,automatica,
+SSA1,SIM2-Q17,SIM2,17,False,0,0,False,automatica,
+SSA1,SIM2-Q18,SIM2,18,4,4,0,False,automatica,
+SSA1,SIM2-Q19,SIM2,19,True,1,0,False,automatica,
+SSA1,SIM2-Q20,SIM2,20,True,1,1,False,automatica,
+SSA1,SIM2-Q21,SIM2,21,False,0,0,False,automatica,
+SSA1,SIM2-Q22,SIM2,22,True,1,0,False,automatica,
+SSA1,SIM2-Q23,SIM2,23,False,0,0,False,automatica,
+SSA1,SIM2-Q24,SIM2,24,True,1,0,False,automatica,
+SSA1,SIM2-Q25,SIM2,25,True,1,0,False,automatica,
+SSA1,SIM2-Q26,SIM2,26,True,1,0,False,automatica,
+SSA1,SIM2-Q27,SIM2,27,2,2,1,False,automatica,
+SSA1,SIM2-Q28,SIM2,28,True,1,0,False,automatica,
+SSA1,SIM2-Q29,SIM2,29,False,0,1,False,automatica,
+SSA1,SIM2-Q30,SIM2,30,True,1,0,False,automatica,
+SSA1,SIM2-Q31,SIM2,31,2,2,1,False,automatica,
+SSA1,SIM2-Q32,SIM2,32,False,0,1,False,automatica,
+SSA1,SIM2-Q33,SIM2,33,5,5,1,False,conferida_a_olho,cinco imagens - uma em cada alternativa
+SSA1,SIM2-Q34,SIM2,34,True,1,0,False,conferida_a_olho,so a foto da encosta
+SSA1,SIM2-Q35,SIM2,35,True,1,0,False,automatica,
+SSA1,SIM2-Q36,SIM2,36,True,1,0,False,automatica,
+SSA1,SIM2-Q37,SIM2,37,False,0,0,False,automatica,
+SSA1,SIM2-Q38,SIM2,38,False,0,1,False,automatica,
+SSA1,SIM2-Q39,SIM2,39,True,1,0,False,automatica,
+SSA1,SIM2-Q40,SIM2,40,False,0,1,False,automatica,
+SSA1,SIM2-Q41,SIM2,41,True,1,0,False,automatica,
+SSA1,SIM2-Q42,SIM2,42,False,0,1,False,automatica,
+SSA1,SIM2-Q43,SIM2,43,False,0,0,False,automatica,
+SSA1,SIM2-Q44,SIM2,44,False,0,0,False,automatica,
+SSA1,SIM2-Q45,SIM2,45,False,0,1,False,automatica,
+SSA1,SIM2-Q46,SIM2,46,False,0,0,False,conferida_a_olho,quadro de acessos x vendas - tabela
+SSA1,SIM2-Q47,SIM2,47,False,0,0,False,automatica,
+SSA1,SIM2-Q48,SIM2,48,True,1,0,False,automatica,
+SSA1,SIM2-Q49,SIM2,49,False,0,0,False,automatica,
+SSA1,SIM2-Q50,SIM2,50,2,2,0,False,automatica,
+SSA1,SIM2-Q51,SIM2,51,False,0,0,False,automatica,
+SSA1,SIM2-Q52,SIM2,52,True,1,0,False,automatica,
+SSA1,SIM2-Q53,SIM2,53,True,1,0,False,automatica,
+SSA1,SIM2-Q54,SIM2,54,False,0,0,False,automatica,
+SSA1,SIM2-Q55,SIM2,55,False,0,0,False,automatica,
+SSA1,SIM2-Q56,SIM2,56,False,0,0,False,automatica,
+SSA1,SIM2-Q57,SIM2,57,False,0,0,False,automatica,
+SSA1,SIM2-Q58,SIM2,58,False,0,0,False,automatica,
+SSA1,SIM2-Q59,SIM2,59,False,0,0,False,conferida_a_olho,tabela numerica
+SSA1,SIM2-Q60,SIM2,60,False,0,0,False,automatica,
+SSA1,SIM2-Q61,SIM2,61,False,0,0,False,automatica,
+SSA1,SIM2-Q62,SIM2,62,False,0,0,False,automatica,
+SSA1,SIM2-Q63,SIM2,63,False,0,0,False,automatica,
+SSA1,SIM2-Q64,SIM2,64,True,1,0,False,automatica,
+SSA1,SIM2-Q65,SIM2,65,False,0,0,False,automatica,
+SSA1,SIM2-Q66,SIM2,66,False,0,0,False,automatica,
+SSA1,SIM2-Q67,SIM2,67,False,0,1,False,automatica,
+SSA1,SIM2-Q68,SIM2,68,False,0,1,False,conferida_a_olho,"falso positivo na tarja ""CIENCIAS DA NATUREZA"""
+SSA1,SIM2-Q69,SIM2,69,False,0,2,True,automatica,
+SSA1,SIM2-Q70,SIM2,70,False,0,0,False,automatica,
+SSA1,SIM2-Q71,SIM2,71,True,1,0,False,automatica,
+SSA1,SIM2-Q72,SIM2,72,3,3,0,False,automatica,
+SSA1,SIM2-Q73,SIM2,73,False,0,0,False,automatica,
+SSA1,SIM2-Q74,SIM2,74,True,1,0,False,automatica,
+SSA1,SIM2-Q75,SIM2,75,True,1,0,False,automatica,
+SSA1,SIM2-Q76,SIM2,76,2,2,0,False,automatica,
+SSA1,SIM2-Q77,SIM2,77,True,1,0,False,automatica,
+SSA1,SIM2-Q78,SIM2,78,True,1,0,False,automatica,
+SSA1,SIM2-Q79,SIM2,79,False,0,0,False,automatica,
+SSA1,SIM2-Q80,SIM2,80,True,1,0,False,automatica,
+SSA1,SIM2-Q81,SIM2,81,False,0,0,False,automatica,
+SSA1,SIM2-Q82,SIM2,82,True,1,1,False,conferida_a_olho,figura unica com seis baloes numerados
+SSA1,SIM2-Q83,SIM2,83,False,0,0,False,automatica,
+SSA1,SIM2-Q84,SIM2,84,False,0,0,False,automatica,
+SSA1,SIM2-Q85,SIM2,85,False,0,0,False,automatica,
+SSA1,SIM2-Q86,SIM2,86,False,0,0,False,automatica,
+SSA1,SIM2-Q87,SIM2,87,True,1,0,False,automatica,
+SSA1,SIM2-Q88,SIM2,88,True,1,0,False,automatica,
+SSA1,SIM2-Q89,SIM2,89,True,1,0,False,automatica,
+SSA1,SIM2-Q90,SIM2,90,False,0,1,False,automatica,
+SSA2,SSA2V1-Q01,SSA2V1,1,True,1,1,False,automatica,
+SSA2,SSA2V1-Q02,SSA2V1,2,False,0,1,False,automatica,
+SSA2,SSA2V1-Q03,SSA2V1,3,False,0,0,False,automatica,
+SSA2,SSA2V1-Q04,SSA2V1,4,True,1,1,False,automatica,
+SSA2,SSA2V1-Q05,SSA2V1,5,False,0,2,True,automatica,
+SSA2,SSA2V1-Q06,SSA2V1,6,False,0,1,False,automatica,
+SSA2,SSA2V1-Q07,SSA2V1,7,False,0,3,True,automatica,
+SSA2,SSA2V1-Q08,SSA2V1,8,True,1,2,True,automatica,
+SSA2,SSA2V1-Q09,SSA2V1,9,False,0,0,False,automatica,
+SSA2,SSA2V1-Q10,SSA2V1,10,True,1,0,False,automatica,
+SSA2,SSA2V1-Q11,SSA2V1,11,False,0,1,False,conferida_a_olho,texto em quadro
+SSA2,SSA2V1-Q12,SSA2V1,12,False,0,2,True,automatica,
+SSA2,SSA2V1-Q13,SSA2V1,13,False,0,1,False,automatica,
+SSA2,SSA2V1-Q14,SSA2V1,14,False,0,2,True,conferida_a_olho,dois textos em quadro (letra + verbete)
+SSA2,SSA2V1-Q15,SSA2V1,15,True,1,1,False,conferida_a_olho,"o Texto 8 e uma foto de baile funk, nao texto verbal: 1 texto + 1 imagem"
+SSA2,SSA2V1-Q16,SSA2V1,16,False,0,0,False,automatica,
+SSA2,SSA2V1-Q17,SSA2V1,17,False,0,0,False,automatica,
+SSA2,SSA2V1-Q18,SSA2V1,18,True,1,1,False,automatica,
+SSA2,SSA2V1-Q19,SSA2V1,19,False,0,1,False,automatica,
+SSA2,SSA2V1-Q20,SSA2V1,20,False,0,1,False,automatica,
+SSA2,SSA2V1-Q21,SSA2V1,21,False,0,1,False,automatica,
+SSA2,SSA2V1-Q22,SSA2V1,22,False,0,1,False,automatica,
+SSA2,SSA2V1-Q23,SSA2V1,23,True,1,0,False,automatica,
+SSA2,SSA2V1-Q24,SSA2V1,24,True,1,0,False,automatica,
+SSA2,SSA2V1-Q25,SSA2V1,25,False,0,1,False,automatica,
+SSA2,SSA2V1-Q26,SSA2V1,26,True,1,0,False,automatica,
+SSA2,SSA2V1-Q27,SSA2V1,27,2,2,0,False,automatica,
+SSA2,SSA2V1-Q28,SSA2V1,28,False,0,0,False,automatica,
+SSA2,SSA2V1-Q29,SSA2V1,29,True,1,0,False,automatica,
+SSA2,SSA2V1-Q30,SSA2V1,30,True,1,0,False,automatica,
+SSA2,SSA2V1-Q31,SSA2V1,31,False,0,0,False,automatica,
+SSA2,SSA2V1-Q32,SSA2V1,32,True,1,1,False,automatica,
+SSA2,SSA2V1-Q33,SSA2V1,33,False,0,0,False,automatica,
+SSA2,SSA2V1-Q34,SSA2V1,34,False,0,1,False,automatica,
+SSA2,SSA2V1-Q35,SSA2V1,35,False,0,2,True,automatica,
+SSA2,SSA2V1-Q36,SSA2V1,36,True,1,1,False,automatica,
+SSA2,SSA2V1-Q37,SSA2V1,37,False,0,2,True,automatica,
+SSA2,SSA2V1-Q38,SSA2V1,38,2,2,0,False,automatica,
+SSA2,SSA2V1-Q39,SSA2V1,39,False,0,1,False,automatica,
+SSA2,SSA2V1-Q40,SSA2V1,40,True,1,0,False,automatica,
+SSA2,SSA2V1-Q41,SSA2V1,41,True,1,0,False,automatica,
+SSA2,SSA2V1-Q42,SSA2V1,42,True,1,1,False,automatica,
+SSA2,SSA2V1-Q43,SSA2V1,43,True,1,0,False,automatica,
+SSA2,SSA2V1-Q44,SSA2V1,44,False,0,1,False,automatica,
+SSA2,SSA2V1-Q45,SSA2V1,45,True,1,0,False,automatica,
+SSA2,SSA2V1-Q46,SSA2V1,46,False,0,0,False,conferida_a_olho,falso positivo na tarja de secao
+SSA2,SSA2V1-Q47,SSA2V1,47,True,1,0,False,automatica,
+SSA2,SSA2V1-Q48,SSA2V1,48,True,1,0,False,automatica,
+SSA2,SSA2V1-Q49,SSA2V1,49,False,0,0,False,automatica,
+SSA2,SSA2V1-Q50,SSA2V1,50,True,1,0,False,automatica,
+SSA2,SSA2V1-Q51,SSA2V1,51,True,1,0,False,automatica,
+SSA2,SSA2V1-Q52,SSA2V1,52,False,0,0,False,automatica,
+SSA2,SSA2V1-Q53,SSA2V1,53,True,1,0,False,automatica,
+SSA2,SSA2V1-Q54,SSA2V1,54,False,0,0,False,automatica,
+SSA2,SSA2V1-Q55,SSA2V1,55,False,0,1,False,automatica,
+SSA2,SSA2V1-Q56,SSA2V1,56,False,0,0,False,automatica,
+SSA2,SSA2V1-Q57,SSA2V1,57,False,0,0,False,automatica,
+SSA2,SSA2V1-Q58,SSA2V1,58,False,0,0,False,automatica,
+SSA2,SSA2V1-Q59,SSA2V1,59,True,1,0,False,automatica,
+SSA2,SSA2V1-Q60,SSA2V1,60,False,0,0,False,automatica,
+SSA2,SSA2V1-Q61,SSA2V1,61,False,0,1,False,conferida_a_olho,falso positivo sobre alternativas
+SSA2,SSA2V1-Q62,SSA2V1,62,True,1,0,False,automatica,
+SSA2,SSA2V1-Q63,SSA2V1,63,False,0,0,False,automatica,
+SSA2,SSA2V1-Q64,SSA2V1,64,False,0,0,False,automatica,
+SSA2,SSA2V1-Q65,SSA2V1,65,False,0,0,False,automatica,
+SSA2,SSA2V1-Q66,SSA2V1,66,False,0,1,False,automatica,
+SSA2,SSA2V1-Q67,SSA2V1,67,True,1,1,False,automatica,
+SSA2,SSA2V1-Q68,SSA2V1,68,True,1,0,False,conferida_a_olho,um fluxograma (o 2o blob e' a tarja de secao)
+SSA2,SSA2V1-Q69,SSA2V1,69,True,1,1,False,automatica,
+SSA2,SSA2V1-Q70,SSA2V1,70,False,0,1,False,automatica,
+SSA2,SSA2V1-Q71,SSA2V1,71,False,0,0,False,automatica,
+SSA2,SSA2V1-Q72,SSA2V1,72,True,1,0,False,automatica,
+SSA2,SSA2V1-Q73,SSA2V1,73,False,0,1,False,automatica,
+SSA2,SSA2V1-Q74,SSA2V1,74,False,0,0,False,automatica,
+SSA2,SSA2V1-Q75,SSA2V1,75,True,1,0,False,automatica,
+SSA2,SSA2V1-Q76,SSA2V1,76,False,0,0,False,automatica,
+SSA2,SSA2V1-Q77,SSA2V1,77,False,0,0,False,automatica,
+SSA2,SSA2V1-Q78,SSA2V1,78,False,0,0,False,automatica,
+SSA2,SSA2V1-Q79,SSA2V1,79,False,0,1,False,automatica,
+SSA2,SSA2V1-Q80,SSA2V1,80,False,0,0,False,conferida_a_olho,falso positivo sobre texto
+SSA2,SSA2V1-Q81,SSA2V1,81,True,1,0,False,conferida_a_olho,uma charge
+SSA2,SSA2V1-Q82,SSA2V1,82,True,1,0,False,automatica,
+SSA2,SSA2V1-Q83,SSA2V1,83,False,0,1,False,automatica,
+SSA2,SSA2V1-Q84,SSA2V1,84,False,0,0,False,automatica,
+SSA2,SSA2V1-Q85,SSA2V1,85,2,2,0,False,automatica,
+SSA2,SSA2V1-Q86,SSA2V1,86,False,0,0,False,conferida_a_olho,falso positivo sobre texto
+SSA2,SSA2V1-Q87,SSA2V1,87,True,1,0,False,automatica,
+SSA2,SSA2V1-Q88,SSA2V1,88,True,1,0,False,automatica,
+SSA2,SSA2V1-Q89,SSA2V1,89,False,0,0,False,conferida_a_olho,equacao quimica em linha
+SSA2,SSA2V1-Q90,SSA2V1,90,True,1,1,False,automatica,
+SSA2,SSA2V2-Q01,SSA2V2,1,True,1,1,False,automatica,
+SSA2,SSA2V2-Q02,SSA2V2,2,False,0,1,False,automatica,
+SSA2,SSA2V2-Q03,SSA2V2,3,False,0,1,False,automatica,
+SSA2,SSA2V2-Q04,SSA2V2,4,False,0,1,False,automatica,
+SSA2,SSA2V2-Q05,SSA2V2,5,False,0,2,True,automatica,
+SSA2,SSA2V2-Q06,SSA2V2,6,False,0,1,False,automatica,
+SSA2,SSA2V2-Q07,SSA2V2,7,False,0,1,False,automatica,
+SSA2,SSA2V2-Q08,SSA2V2,8,False,0,1,False,automatica,
+SSA2,SSA2V2-Q09,SSA2V2,9,False,0,0,False,automatica,
+SSA2,SSA2V2-Q10,SSA2V2,10,2,2,0,False,automatica,
+SSA2,SSA2V2-Q11,SSA2V2,11,True,1,1,False,conferida_a_olho,so o Texto 4 (cronica); o rotulo do Texto 5 cai neste span mas pertence ao item 12
+SSA2,SSA2V2-Q12,SSA2V2,12,False,0,1,False,automatica,
+SSA2,SSA2V2-Q13,SSA2V2,13,True,1,0,False,automatica,
+SSA2,SSA2V2-Q14,SSA2V2,14,False,0,2,True,automatica,
+SSA2,SSA2V2-Q15,SSA2V2,15,False,0,0,False,automatica,
+SSA2,SSA2V2-Q16,SSA2V2,16,True,1,2,True,automatica,
+SSA2,SSA2V2-Q17,SSA2V2,17,True,1,1,False,automatica,
+SSA2,SSA2V2-Q18,SSA2V2,18,True,1,1,False,automatica,
+SSA2,SSA2V2-Q19,SSA2V2,19,False,0,0,False,automatica,
+SSA2,SSA2V2-Q20,SSA2V2,20,False,0,0,False,automatica,
+SSA2,SSA2V2-Q21,SSA2V2,21,False,0,0,False,automatica,
+SSA2,SSA2V2-Q22,SSA2V2,22,2,2,0,False,conferida_a_olho,quadro ilustrado de apresentacao + tira comica
+SSA2,SSA2V2-Q23,SSA2V2,23,True,1,0,False,automatica,
+SSA2,SSA2V2-Q24,SSA2V2,24,True,1,0,False,conferida_a_olho,um mapa
+SSA2,SSA2V2-Q25,SSA2V2,25,False,0,0,False,automatica,
+SSA2,SSA2V2-Q26,SSA2V2,26,2,2,0,False,automatica,
+SSA2,SSA2V2-Q27,SSA2V2,27,False,0,1,False,automatica,
+SSA2,SSA2V2-Q28,SSA2V2,28,True,1,0,False,automatica,
+SSA2,SSA2V2-Q29,SSA2V2,29,False,0,0,False,automatica,
+SSA2,SSA2V2-Q30,SSA2V2,30,True,1,0,False,automatica,
+SSA2,SSA2V2-Q31,SSA2V2,31,False,0,1,False,automatica,
+SSA2,SSA2V2-Q32,SSA2V2,32,True,1,0,False,automatica,
+SSA2,SSA2V2-Q33,SSA2V2,33,False,0,0,False,automatica,
+SSA2,SSA2V2-Q34,SSA2V2,34,True,1,0,False,automatica,
+SSA2,SSA2V2-Q35,SSA2V2,35,True,1,0,False,automatica,
+SSA2,SSA2V2-Q36,SSA2V2,36,True,1,0,False,automatica,
+SSA2,SSA2V2-Q37,SSA2V2,37,True,1,0,False,automatica,
+SSA2,SSA2V2-Q38,SSA2V2,38,True,1,0,False,automatica,
+SSA2,SSA2V2-Q39,SSA2V2,39,True,1,0,False,conferida_a_olho,so o mapa dos EUA
+SSA2,SSA2V2-Q40,SSA2V2,40,True,1,0,False,automatica,
+SSA2,SSA2V2-Q41,SSA2V2,41,True,1,0,False,automatica,
+SSA2,SSA2V2-Q42,SSA2V2,42,True,1,0,False,automatica,
+SSA2,SSA2V2-Q43,SSA2V2,43,True,1,0,False,automatica,
+SSA2,SSA2V2-Q44,SSA2V2,44,True,1,0,False,automatica,
+SSA2,SSA2V2-Q45,SSA2V2,45,False,0,1,False,automatica,
+SSA2,SSA2V2-Q46,SSA2V2,46,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q47,SSA2V2,47,True,1,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q48,SSA2V2,48,2,2,1,False,conferida_a_olho,recorte da materia + infografico
+SSA2,SSA2V2-Q49,SSA2V2,49,True,1,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q50,SSA2V2,50,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q51,SSA2V2,51,False,0,0,False,conferida_a_olho,trecho de planilha - tabela
+SSA2,SSA2V2-Q52,SSA2V2,52,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q53,SSA2V2,53,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q54,SSA2V2,54,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q55,SSA2V2,55,True,1,1,False,conferida_a_olho,materia jornalistica + grafico
+SSA2,SSA2V2-Q56,SSA2V2,56,True,1,0,False,conferida_a_olho,malha quadriculada
+SSA2,SSA2V2-Q57,SSA2V2,57,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q58,SSA2V2,58,True,1,0,False,conferida_a_olho,peca de cubinhos
+SSA2,SSA2V2-Q59,SSA2V2,59,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q60,SSA2V2,60,True,1,0,False,conferida_a_olho,paralelepipedo ABCDEFGH
+SSA2,SSA2V2-Q61,SSA2V2,61,True,1,0,False,conferida_a_olho,esquema de cidades e estradas
+SSA2,SSA2V2-Q62,SSA2V2,62,True,1,0,False,conferida_a_olho,tronco de piramide
+SSA2,SSA2V2-Q63,SSA2V2,63,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q64,SSA2V2,64,True,1,0,False,conferida_a_olho,hexagono em disco de madeira
+SSA2,SSA2V2-Q65,SSA2V2,65,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q66,SSA2V2,66,True,1,0,False,conferida_a_olho,prisma + piramide hexagonal
+SSA2,SSA2V2-Q67,SSA2V2,67,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q68,SSA2V2,68,True,1,1,False,conferida_a_olho,esquema do demonio de Maxwell
+SSA2,SSA2V2-Q69,SSA2V2,69,False,0,1,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q70,SSA2V2,70,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q71,SSA2V2,71,False,0,0,False,conferida_a_olho,equacao quimica em linha
+SSA2,SSA2V2-Q72,SSA2V2,72,True,1,1,False,conferida_a_olho,esquema do ceratocone
+SSA2,SSA2V2-Q73,SSA2V2,73,True,1,0,False,conferida_a_olho,grafico pressao x volume
+SSA2,SSA2V2-Q74,SSA2V2,74,True,1,0,False,conferida_a_olho,cartas do jogo (figura composta)
+SSA2,SSA2V2-Q75,SSA2V2,75,True,1,1,False,conferida_a_olho,dois esquemas de foraminifero (mesma fonte)
+SSA2,SSA2V2-Q76,SSA2V2,76,True,1,0,False,conferida_a_olho,formulas estruturais em imagem
+SSA2,SSA2V2-Q77,SSA2V2,77,False,0,1,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q78,SSA2V2,78,True,1,0,False,conferida_a_olho,quatro pulmoes numa figura so
+SSA2,SSA2V2-Q79,SSA2V2,79,True,1,0,False,conferida_a_olho,esquema da hipofise
+SSA2,SSA2V2-Q80,SSA2V2,80,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q81,SSA2V2,81,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q82,SSA2V2,82,True,1,0,False,conferida_a_olho,esquema de espelhos
+SSA2,SSA2V2-Q83,SSA2V2,83,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q84,SSA2V2,84,False,0,1,False,conferida_a_olho,tabela de ambiente x doenca
+SSA2,SSA2V2-Q85,SSA2V2,85,False,0,1,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q86,SSA2V2,86,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho
+SSA2,SSA2V2-Q87,SSA2V2,87,True,1,0,False,conferida_a_olho,esquema da fibra optica
+SSA2,SSA2V2-Q88,SSA2V2,88,False,0,0,False,conferida_a_olho,tabela de parametros termodinamicos
+SSA2,SSA2V2-Q89,SSA2V2,89,True,1,1,False,conferida_a_olho,foto da abelha na flor
+SSA2,SSA2V2-Q90,SSA2V2,90,False,0,0,False,conferida_a_olho,dia 2 escaneado - conferido a olho

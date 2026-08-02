@@ -1,0 +1,185 @@
+=== Arte (n=23) ===
+    8  Teoria de Artes Cênicas
+    6  Arte contemporânea
+    3  Análise artística
+    2  Teoria Musical
+    2  Pré-história, Antiguidade e Idade Média
+    1  Arte neoclássica
+    1  Idade média e renascimento
+
+=== Biologia (n=42) ===
+    5  Bioquímica
+    5  Citologia e Transportes
+    4  Origem da Vida
+    4  Sistema Reprodutor e Embriologia
+    3  Histologia humana
+    3  Artrópodes e Equinodermos
+    2  Divisão e ciclo celular
+    2  Sistema Imune
+    2  Metabolismo Energético
+    2  Desequilíbrios Ambientais
+    2  Sistema Digestório
+    2  Sistema Nervoso e endócrino
+    1  Material genético
+    1  Sistema Osteomuscular
+    1  O efeito das drogas no ser humano e na saúde pública
+    1  Cadeia Alimentar e Fluxo Energético
+    1  Introdução à Ecologia
+    1  Teorias Evolutivas
+
+=== Educação Física (n=2) ===
+    2  Esporte e benefícios para o indivíduo
+
+=== Filosofia (n=18) ===
+    4  Nascimento da filosofia e os pré-socráticos
+    3  Método científico
+    3  Filosofia contemporânea
+    2  Ética e moral
+    2  Racionalismo, empirismo e contratualismo
+    1  Conceitos básicos de lógica: Argumento, validade, falsidade, falácia.
+    1  Sócrates, Platão e Aristóteles
+    1  Escola de Frankfurt
+    1  Existencialismo e Schopenhauer
+
+=== Física (n=50) ===
+    7  Forças e soma vetorial
+    7  Trabalho e energia
+    7  Mecânica impulsiva e colisões
+    5  MCU - Movimento Circular Uniforme e Uniformemente variado
+    5  Leis de Newton e suas aplicações
+    4  Queda Livre e Lançamentos
+    4  MRU e MRUV
+    2  Leis de kepler
+    2  Gravitação
+    2  Hidrostática
+    1  Fluxo de Partículas e Hidrodinâmica
+    1  Força magnética
+    1  Cinemática vetorial
+    1  Calor e troca de calor
+    1  Centro de massa e torque
+
+=== Geografia (n=44) ===
+   11  Questão ambiental e Saneamento básico
+   11  Geologia, relevo e solos
+    7  Climatologia
+    3  Domínios morfoclimáticos brasileiros
+    3  Atualidades
+    2  Cartografia, escalas e fuso horário
+    2  Hidrografia
+    1  Agricultura e agropecuária - contexto brasileiro
+    1  Urbanização
+    1  Agricultura e agropecuária - contexto global e conceitos
+    1  Nova ordem mundial e Globalização
+    1  Fontes de Energia
+
+=== História (n=38) ===
+    7  Historiografia
+    7  Grécia antiga
+    4  Antiguidade oriental
+    3  Roma antiga
+    3  Baixa idade média
+    2  Mundo islâmico na Idade Média
+    2  Início da colonização
+    2  Alta idade média
+    1  Primeira República
+    1  Iluminismo
+    1  Transformações da europa no século xix
+    1  Reformas Religiosas
+    1  Renascimento na História
+    1  Pré-História
+    1  Absolutismo e mercantilismo
+    1  Os povos originários
+
+=== LE_Espanhol (n=22) ===
+   22  Espanhol
+
+=== LE_Ingles (n=22) ===
+   22  Inglês
+
+=== Matemática (n=105) ===
+   12  Razão, proporção e regra de 3
+   10  Função quadrática
+    8  Progressão aritmética
+    7  Medidas de tendência central
+    6  Função afim
+    6  Quadriláteros
+    5  Introdução à estatística
+    4  Raciocínio lógico
+    4  Função exponencial
+    3  Circunferência
+    3  Mínimo múltiplo comum (MMC) e Mínimo divisor comum (MDC)
+    3  Prismas
+    3  Unidades de medida
+    2  Triângulos
+    2  Poliedros e planificação de sólidos
+    2  Triângulo retângulo e relaçoes trigonométricas
+    2  Potenciação
+    2  Interpretação de gráficos e tabelas
+    2  Sistemas Lineares
+    2  Porcentagem, Aumentos e Descontos
+    2  Porcentagem
+    2  Progressão geométrica
+    2  Funções compostas
+    1  Permutação e Arranjo
+    1  Introdução à geometria plana
+    1  Estudo da reta
+    1  Escalas
+    1  Introdução à matemática financeira
+    1  Funções trigonométricas
+    1  Cilindros
+    1  Combinação
+    1  Conjuntos e Conjuntos Numéricos
+    1  Medidas de dispersão
+    1  Estudo da circunferência
+
+=== OUTRO:sem materia (n=8) ===
+    8  Sem conteudo
+
+=== Português (n=78) ===
+   36  Compreensão e Interpretação textual
+    9  Barroco
+    7  Arcadismo e Neoclassicismo
+    6  Interpretação de imagens, charges e tirinhas
+    4  Tipologia Textual
+    2  Concordância verbal e nominal
+    2  Produções Contemporâneas
+    2  Coesão textual
+    2  Outros gêneros textuais
+    1  Morfologia
+    1  Quinhentismo
+    1  Período composto
+    1  Período simples
+    1  Variação linguística
+    1  Figuras de linguagem
+    1  Carta a el-Rei Dom Manoel sobre o achamento do Brasil (trechos selecionados), Pero Vaz de Caminha
+    1  Versificação, linguagem poética e panorama de autores
+
+=== Química (n=37) ===
+    9  Leis ponderais e Estequiometria
+    4  Estrutura e modelos atômicos
+    4  Ligações Químicas
+    3  Radioatividade
+    3  Ácidos e bases
+    2  Funções orgânicas e nomenclaturas
+    2  Tabela Periódica
+    1  Transformações da matéria
+    1  Princípios da química orgânica
+    1  Reações inorgânicas
+    1  Polaridade
+    1  Propriedades da Matéria
+    1  Reações orgânicas
+    1  Eletroquímica
+    1  Propriedades dos compostos orgânicos
+    1  Estados físicos e separação de misturas
+    1  Equilíbrio iônico
+
+=== Sociologia (n=21) ===
+    5  Antropologia e cultura
+    5  Nascimento da sociologia, Comte, Durkheim e o Positivismo
+    3  Max Weber e Karl Marx
+    3  Política, poder e Estado
+    2  Gênero e diversidade sexual
+    1  Questão indígena e Meio ambiente
+    1  Juventude, cultura e meios de comunicação
+    1  Construção étnico-racial do Brasil e o Racismo estrutural
+
