@@ -1,0 +1,250 @@
+/**
+ * Preenche a coluna F ("Total de palavras por item") da aba SSA3.
+ *
+ * Gerado por simulados/simulado_03_ssa3/planejamento/gerar_07_gs.py a partir de
+ * corpus/processed/ssa_upe/ssa3/recursos_palavras_ssa3.csv — não editar o array
+ * à mão; corrija a medição e regenere.
+ *
+ * Escreve EXCLUSIVAMENTE a coluna F, casando pelo ID da coluna A. Não mexe em
+ * Conteúdo planejado, Leve sugestão, Obra, Imagem?, criador, Feito/Pronto nem
+ * formatação — o 04 é anterior à recalibração de 2026-08-01 e não deve mais ser
+ * rodado nesta aba. As duas linhas de redação ficam vazias, como já estavam.
+ *
+ * Idempotente: rodar duas vezes escreve o mesmo valor.
+ */
+
+var F7_PALAVRAS = {
+  "SSA3V1-Q01": 118,
+  "SSA3V1-Q02": 463,
+  "SSA3V1-Q03": 99,
+  "SSA3V1-Q04": 321,
+  "SSA3V1-Q05": 310,
+  "SSA3V1-Q06": 573,
+  "SSA3V1-Q07": 304,
+  "SSA3V1-Q08": 301,
+  "SSA3V1-Q09": 384,
+  "SSA3V1-Q10": 394,
+  "SSA3V1-Q11": 572,
+  "SSA3V1-Q12": 266,
+  "SSA3V1-Q13": 329,
+  "SSA3V1-Q14": 410,
+  "SSA3V1-Q15": 118,
+  "SSA3V1-Q16": 183,
+  "SSA3V1-Q17": 503,
+  "SSA3V1-Q18I": 169,
+  "SSA3V1-Q19I": 213,
+  "SSA3V1-Q20I": 74,
+  "SSA3V1-Q21I": 222,
+  "SSA3V1-Q22I": 216,
+  "SSA3V1-Q23I": 511,
+  "SSA3V1-Q18E": 199,
+  "SSA3V1-Q19E": 295,
+  "SSA3V1-Q20E": 374,
+  "SSA3V1-Q21E": 42,
+  "SSA3V1-Q22E": 72,
+  "SSA3V1-Q23E": 156,
+  "SSA3V1-Q24": 146,
+  "SSA3V1-Q25": 125,
+  "SSA3V1-Q26": 145,
+  "SSA3V1-Q27": 68,
+  "SSA3V1-Q28": 143,
+  "SSA3V1-Q29": 98,
+  "SSA3V1-Q30": 147,
+  "SSA3V1-Q31": 132,
+  "SSA3V1-Q32": 100,
+  "SSA3V1-Q33": 67,
+  "SSA3V1-Q34": 173,
+  "SSA3V1-Q35": 147,
+  "SSA3V1-Q36": 199,
+  "SSA3V1-Q37": 300,
+  "SSA3V1-Q38": 174,
+  "SSA3V1-Q39": 57,
+  "SSA3V1-Q40": 101,
+  "SSA3V1-Q41": 147,
+  "SSA3V1-Q42": 319,
+  "SSA3V1-Q43": 129,
+  "SSA3V1-Q44": 108,
+  "SSA3V1-Q45": 101,
+  "SSA3V1-Q46": 126,
+  "SSA3V1-Q47": 331,
+  "SSA3V1-Q48": 97,
+  "SSA3V1-Q49": 229,
+  "SSA3V1-Q50": 114,
+  "SSA3V1-Q51": 78,
+  "SSA3V1-Q52": 98,
+  "SSA3V1-Q53": 84,
+  "SSA3V1-Q54": 201,
+  "SSA3V1-Q55": 200,
+  "SSA3V1-Q56": 114,
+  "SSA3V1-Q57": 74,
+  "SSA3V1-Q58": 112,
+  "SSA3V1-Q59": 55,
+  "SSA3V1-Q60": 127,
+  "SSA3V1-Q61": 54,
+  "SSA3V1-Q62": 79,
+  "SSA3V1-Q63": 80,
+  "SSA3V1-Q64": 79,
+  "SSA3V1-Q65": 176,
+  "SSA3V1-Q66": 109,
+  "SSA3V1-Q67": 160,
+  "SSA3V1-Q68": 187,
+  "SSA3V1-Q69": 170,
+  "SSA3V1-Q70": 270,
+  "SSA3V1-Q71": 287,
+  "SSA3V1-Q72": 74,
+  "SSA3V1-Q73": 120,
+  "SSA3V1-Q74": 191,
+  "SSA3V1-Q75": 98,
+  "SSA3V1-Q76": 165,
+  "SSA3V1-Q77": 107,
+  "SSA3V1-Q78": 159,
+  "SSA3V1-Q79": 180,
+  "SSA3V1-Q80": 149,
+  "SSA3V1-Q81": 156,
+  "SSA3V1-Q82": 161,
+  "SSA3V1-Q83": 113,
+  "SSA3V1-Q84": 158,
+  "SSA3V1-Q85": 134,
+  "SSA3V1-Q86": 111,
+  "SSA3V1-Q87": 132,
+  "SSA3V1-Q88": 500,
+  "SSA3V1-Q89": 245,
+  "SSA3V1-Q90": 334,
+  "SSA3V1-Q91": 135,
+  "SSA3V1-Q92": 183,
+  "SSA3V1-Q93": 276,
+  "SSA3V1-Q94": 149,
+  "SSA3V1-Q95": 325,
+  "SSA3V2-Q01": 225,
+  "SSA3V2-Q02": 210,
+  "SSA3V2-Q03": 237,
+  "SSA3V2-Q04": 539,
+  "SSA3V2-Q05": 217,
+  "SSA3V2-Q06": 319,
+  "SSA3V2-Q07": 360,
+  "SSA3V2-Q08": 425,
+  "SSA3V2-Q09": 274,
+  "SSA3V2-Q10": 318,
+  "SSA3V2-Q11": 197,
+  "SSA3V2-Q12": 175,
+  "SSA3V2-Q13": 244,
+  "SSA3V2-Q14": 345,
+  "SSA3V2-Q15": 194,
+  "SSA3V2-Q16": 437,
+  "SSA3V2-Q17": 264,
+  "SSA3V2-Q18I": 77,
+  "SSA3V2-Q19I": 130,
+  "SSA3V2-Q20I": 358,
+  "SSA3V2-Q21I": 252,
+  "SSA3V2-Q22I": 158,
+  "SSA3V2-Q23I": 397,
+  "SSA3V2-Q18E": 98,
+  "SSA3V2-Q19E": 69,
+  "SSA3V2-Q20E": 116,
+  "SSA3V2-Q21E": 148,
+  "SSA3V2-Q22E": 81,
+  "SSA3V2-Q23E": 114,
+  "SSA3V2-Q24": 152,
+  "SSA3V2-Q25": 163,
+  "SSA3V2-Q26": 81,
+  "SSA3V2-Q27": 241,
+  "SSA3V2-Q28": 204,
+  "SSA3V2-Q29": 195,
+  "SSA3V2-Q30": 106,
+  "SSA3V2-Q31": 121,
+  "SSA3V2-Q32": 174,
+  "SSA3V2-Q33": 267,
+  "SSA3V2-Q34": 127,
+  "SSA3V2-Q35": 68,
+  "SSA3V2-Q36": 167,
+  "SSA3V2-Q37": 152,
+  "SSA3V2-Q38": 80,
+  "SSA3V2-Q39": 125,
+  "SSA3V2-Q40": 135,
+  "SSA3V2-Q41": 78,
+  "SSA3V2-Q42": 215,
+  "SSA3V2-Q43": 147,
+  "SSA3V2-Q44": 202,
+  "SSA3V2-Q45": 130,
+  "SSA3V2-Q46": 207,
+  "SSA3V2-Q47": 38,
+  "SSA3V2-Q48": 55,
+  "SSA3V2-Q49": 46,
+  "SSA3V2-Q50": 114,
+  "SSA3V2-Q51": 238,
+  "SSA3V2-Q52": 38,
+  "SSA3V2-Q53": 28,
+  "SSA3V2-Q54": 31,
+  "SSA3V2-Q55": 109,
+  "SSA3V2-Q56": 116,
+  "SSA3V2-Q57": 153,
+  "SSA3V2-Q58": 115,
+  "SSA3V2-Q59": 162,
+  "SSA3V2-Q60": 27,
+  "SSA3V2-Q61": 43,
+  "SSA3V2-Q62": 91,
+  "SSA3V2-Q63": 146,
+  "SSA3V2-Q64": 189,
+  "SSA3V2-Q65": 119,
+  "SSA3V2-Q66": 205,
+  "SSA3V2-Q67": 225,
+  "SSA3V2-Q68": 122,
+  "SSA3V2-Q69": 155,
+  "SSA3V2-Q70": 194,
+  "SSA3V2-Q71": 324,
+  "SSA3V2-Q72": 114,
+  "SSA3V2-Q73": 89,
+  "SSA3V2-Q74": 142,
+  "SSA3V2-Q75": 136,
+  "SSA3V2-Q76": 274,
+  "SSA3V2-Q77": 268,
+  "SSA3V2-Q78": 123,
+  "SSA3V2-Q79": 144,
+  "SSA3V2-Q80": 286,
+  "SSA3V2-Q81": 180,
+  "SSA3V2-Q82": 329,
+  "SSA3V2-Q83": 224,
+  "SSA3V2-Q84": 201,
+  "SSA3V2-Q85": 295,
+  "SSA3V2-Q86": 210,
+  "SSA3V2-Q87": 317,
+  "SSA3V2-Q88": 132,
+  "SSA3V2-Q89": 129,
+  "SSA3V2-Q90": 194,
+  "SSA3V2-Q91": 267,
+  "SSA3V2-Q92": 188,
+  "SSA3V2-Q93": 201,
+  "SSA3V2-Q94": 228,
+  "SSA3V2-Q95": 192
+};
+
+function preencherPalavrasSSA3() {
+  var aba = SpreadsheetApp.getActive().getSheetByName('SSA3');
+  if (!aba) throw new Error('Aba SSA3 nao encontrada nesta planilha.');
+
+  var ultima = aba.getLastRow();
+  var ids = aba.getRange(2, 1, ultima - 1, 1).getValues();
+  var coluna = aba.getRange(2, 6, ultima - 1, 1).getValues();
+
+  var escritos = 0;
+  var semDado = [];
+  for (var i = 0; i < ids.length; i++) {
+    var id = String(ids[i][0]).trim();
+    if (!id) continue;
+    if (Object.prototype.hasOwnProperty.call(F7_PALAVRAS, id)) {
+      coluna[i][0] = F7_PALAVRAS[id];
+      escritos++;
+    } else if (id.indexOf('-RED') === -1) {
+      semDado.push(id);           // objetivo sem medicao: nao deveria acontecer
+      coluna[i][0] = '';
+    } else {
+      coluna[i][0] = '';          // redacao: sem contagem, de proposito
+    }
+  }
+
+  aba.getRange(2, 6, ultima - 1, 1).setValues(coluna);
+  aba.getRange(2, 6, ultima - 1, 1).setNumberFormat('0');
+
+  Logger.log('Coluna F preenchida em ' + escritos + ' itens.');
+  if (semDado.length) Logger.log('SEM MEDICAO: ' + semDado.join(', '));
+}

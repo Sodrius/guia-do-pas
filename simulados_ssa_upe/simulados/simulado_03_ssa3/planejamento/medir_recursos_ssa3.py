@@ -2,22 +2,37 @@
 """Mede recursos (Imagem?, 2 ou + textos) e palavras por item do SSA3 2025/2026.
 
 Reaproveita as âncoras de scripts/segmentar_ssa3.py (mesmas fronteiras usadas
-para recortar a imagem) para extrair o texto de cada item — camada de texto
-quando existe, cache de OCR quando não — e aplicar as regras da Etapa C do
-plano (docs/PLANO_ESQUELETO_SSA3.md): palavras totais (motivador + comando +
-5 alternativas, sem a linha de fonte), palavras sem alternativas, média por
-alternativa.
+para recortar a imagem) para extrair o texto de cada item e produzir os DOIS
+números que a planilha usa (decisão do coordenador, 2026-08-02):
+
+- `palavras_total`: **todas** as palavras do item do espelho, INCLUINDO a
+  referência bibliográfica. É a coluna F da aba SSA3.
+- `media_palavras_alternativa`: média de palavras das cinco alternativas. É a
+  coluna G.
+
+Os dois são medidos sempre no item do espelho correspondente.
 
 Saída: corpus/processed/ssa_upe/ssa3/recursos_palavras_ssa3.csv (uma linha por
 (ano, dia, rótulo) — rótulos "18i"/"18e" saem separados, para as linhas
 próprias de Espanhol).
 
-Limitação conhecida (documentada em analysis/ESTUDO_GERAL_SSA3_2017_2026.md,
-seções 3 e 5): o item 17 de cada ano fica contaminado pelo bloco de texto de
-Língua Estrangeira que não tem número próprio e cai entre as âncoras 17 e
-18i. Este script marca esses casos com contaminado=True em vez de tentar
-resolver a fronteira (fronteira própria fica para quando a Etapa C for
-retomada com mais tempo).
+DUAS FONTES DE TEXTO. O 2025 Dia 1 é a única prova sem camada de texto (as 32
+páginas são imagem; a camada traz de 0 a 262 palavras de resíduo, contra 300 a
+700 de uma página normal). Para ela o texto vem de OCR. O easyocr que
+`segmentar_ssa3` usa para achar as âncoras serve para localizar o número do
+item, mas **não lê os marcadores `a)`–`e)`** (achava 1 de 15 numa página de
+teste, mesmo subindo zoom, mexendo em `width_ths` ou recortando a margem), e
+sem eles não há como separar as alternativas. O RapidOCR lê os 15 de 15 na
+mesma página, então a MEDIÇÃO usa um cache próprio de RapidOCR
+(`diagnosticos/rapid_dia{N}/`). As âncoras continuam vindo do easyocr de
+`segmentar_ssa3`, de propósito: mudar o motor de âncora moveria as fronteiras
+dos recortes já validados e do `metadados_itens.csv`.
+
+Quando as cinco alternativas não são localizadas, `media_palavras_alternativa`
+sai VAZIA. A versão antiga tinha um fallback que dividia por 5 tudo que vinha
+depois do primeiro `a)` — como esse `a)` costuma estar dentro do texto
+motivador, ele produzia absurdos (83,8 e 108,0 palavras por alternativa) que
+foram parar na planilha. Preferir célula vazia a número inventado.
 """
 from __future__ import annotations
 
@@ -32,17 +47,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
 import segmentar_ssa3 as seg  # noqa: E402
 
 ROOT = seg.ROOT
-# A citação de fonte tem de ser casada de forma LIMITADA. A versão antiga era
-# `Dispon[íi]vel em.*?(Acesso em[^\n]*)?$` com re.S e `$` = fim da string: como o
-# texto de um item cabe quase sempre numa linha só, ela apagava da fonte até o fim,
-# levando junto o comando e as cinco alternativas. Era a causa de 67 itens saírem
-# com n_alternativas_detectadas = 0 e, portanto, sem média por alternativa.
-SOURCE_RE = re.compile(
-    r"(?:Dispon[íi]vel\s+em|Fonte|Adaptado\s+de)\s*:?\s*"
-    r"[^\s]{0,200}?"                                # a URL/referência, sem atravessar espaço
-    r"(?:\s*Acesso\s+em\s*:?\s*[^.]{0,60}\.?)?",    # o "Acesso em: 3 mar. 2025." opcional
-    re.I,
-)
+
+# Prova sem camada de texto: a medição lê do cache de RapidOCR, não do PDF.
+ESCANEADAS = {("2025", 1)}
+RAPID_ZOOM = 2.5          # onde o RapidOCR leu 15/15 marcadores na página de teste
+RAPID_CONF_MIN = 0.30
+
+_RAPID_ENGINE = None
+
+
+# Fronteira real entre o item 17 e o bloco de Língua Estrangeira. O bloco de LE
+# não tem número próprio, então nenhuma âncora o separa do item 17 e a medição
+# saía com o item inteiro + o bloco (1153 palavras em 2025, 962 em 2026). Esta
+# frase de instrução abre o bloco nos dois anos e é o corte correto. O `[^\s]{1,4}`
+# no lugar de `õ` absorve o que o OCR faz com o acento na página escaneada.
+LE_INSTRUCAO_RE = re.compile(r"As\s+quest[^\s]{1,4}es\s+de\s+18\s+a\s+23", re.I)
 
 
 def page_text_words(page: fitz.Page, top: float, bottom: float) -> list[str]:
@@ -51,6 +70,29 @@ def page_text_words(page: fitz.Page, top: float, bottom: float) -> list[str]:
         if top - 2 <= w[1] <= bottom + 2:
             words.append(w[4])
     return words
+
+
+def page_text_lines(page: fitz.Page, top: float, bottom: float) -> list[str]:
+    """Linhas da camada de texto, na ordem em que aparecem na página.
+
+    A separação das alternativas trabalha por LINHA, não sobre o texto colado:
+    o marcador `a)` de uma alternativa está sempre no começo da sua linha,
+    enquanto um `a)` solto no meio de um período é quase sempre outra coisa.
+    Concatenar tudo antes de procurar apagava justamente essa diferença.
+    """
+    agrupadas: dict[tuple[int, int], list] = {}
+    for w in page.get_text("words"):
+        if not (top - 2 <= w[1] <= bottom + 2):
+            continue
+        agrupadas.setdefault((w[5], w[6]), []).append(w)
+    linhas = []
+    for chave, palavras in agrupadas.items():
+        palavras.sort(key=lambda w: w[0])
+        y = min(w[1] for w in palavras)
+        linhas.append((y, min(w[0] for w in palavras),
+                       " ".join(w[4] for w in palavras)))
+    linhas.sort(key=lambda t: (round(t[0], 1), t[1]))
+    return [t[2] for t in linhas]
 
 
 def ocr_words(year: str, day: int, page_index: int, top: float, bottom: float) -> list[str]:
@@ -69,7 +111,81 @@ def ocr_words(year: str, day: int, page_index: int, top: float, bottom: float) -
     return words
 
 
-def region_text(doc: fitz.Document, year: str, day: int, start: tuple[int, float], end: tuple[int, float]) -> str:
+def rapid_cache_path(year: str, day: int, page_index: int) -> Path:
+    folder = ROOT / (
+        f"corpus/processed/ssa_upe/ssa3/processo_{year}/diagnosticos/rapid_dia{day}"
+    )
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder / f"pagina_{page_index + 1:02d}.csv"
+
+
+def rapid_engine():
+    global _RAPID_ENGINE
+    if _RAPID_ENGINE is None:
+        from rapidocr_onnxruntime import RapidOCR
+
+        _RAPID_ENGINE = RapidOCR()
+    return _RAPID_ENGINE
+
+
+def rapid_rows(page: fitz.Page, year: str, day: int, page_index: int) -> list[dict]:
+    """Linhas de RapidOCR da página, com cache em disco (uma vez por página)."""
+    import numpy as np
+
+    cache = rapid_cache_path(year, day, page_index)
+    if cache.exists():
+        with cache.open(encoding="utf-8-sig", newline="") as handle:
+            return list(csv.DictReader(handle))
+
+    pix = page.get_pixmap(matrix=fitz.Matrix(RAPID_ZOOM, RAPID_ZOOM), alpha=False)
+    img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, 3)
+    resultado, _ = rapid_engine()(img)
+    linhas = []
+    for box, texto, conf in (resultado or []):
+        linhas.append({
+            "pagina_pdf": page_index + 1,
+            "y0_pt": round(min(p[1] for p in box) / RAPID_ZOOM, 3),
+            "x0_pt": round(min(p[0] for p in box) / RAPID_ZOOM, 3),
+            "confianca": round(float(conf), 6),
+            "texto": str(texto).strip(),
+        })
+    linhas.sort(key=lambda r: (r["y0_pt"], r["x0_pt"]))
+    with cache.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(
+            handle, fieldnames=["pagina_pdf", "y0_pt", "x0_pt", "confianca", "texto"])
+        writer.writeheader()
+        writer.writerows(linhas)
+    print(f"  RapidOCR {year} dia{day} pagina {page_index + 1}: "
+          f"{len(linhas)} linhas", flush=True)
+    return linhas
+
+
+def rapid_words(page: fitz.Page, year: str, day: int, page_index: int,
+                top: float, bottom: float) -> list[str]:
+    palavras: list[str] = []
+    for row in rapid_rows(page, year, day, page_index):
+        if float(row["confianca"]) < RAPID_CONF_MIN:
+            continue
+        if top - 2 <= float(row["y0_pt"]) <= bottom + 2:
+            palavras.extend(str(row["texto"]).split())
+    return palavras
+
+
+def rapid_lines(page: fitz.Page, year: str, day: int, page_index: int,
+                top: float, bottom: float) -> list[str]:
+    linhas = []
+    for row in rapid_rows(page, year, day, page_index):
+        if float(row["confianca"]) < RAPID_CONF_MIN:
+            continue
+        if top - 2 <= float(row["y0_pt"]) <= bottom + 2:
+            linhas.append((float(row["y0_pt"]), float(row["x0_pt"]),
+                           str(row["texto"])))
+    linhas.sort(key=lambda t: (round(t[0], 1), t[1]))
+    return [t[2] for t in linhas]
+
+
+def region_lines(doc: fitz.Document, year: str, day: int,
+                 start: tuple[int, float], end: tuple[int, float]) -> list[str]:
     start_page, start_y = start
     end_page, end_y = end
     parts: list[str] = []
@@ -87,80 +203,129 @@ def region_text(doc: fitz.Document, year: str, day: int, start: tuple[int, float
             if bottom - top < 4:
                 continue
         page = doc[page_index]
-        words = page_text_words(page, top, bottom)
-        if not words:
-            words = ocr_words(year, day, page_index, top, bottom)
-        parts.append(" ".join(words))
-    return "\n".join(p for p in parts if p)
+        # Prova escaneada lê do RapidOCR; prova com camada de texto lê do PDF.
+        # Não dá para escolher "a que tem mais palavras" no 2025 Dia 1: a camada
+        # de texto de lá é resíduo (0 a 262 palavras soltas por página) e
+        # misturá-la com o OCR duplicaria trechos.
+        if (year, day) in ESCANEADAS:
+            parts.extend(rapid_lines(page, year, day, page_index, top, bottom))
+        else:
+            parts.extend(page_text_lines(page, top, bottom))
+    return [p for p in parts if p.strip()]
 
 
-def separar_alternativas(texto: str) -> tuple[str, list[str]] | None:
-    """Corta o item em (motivador, [5 alternativas]).
+# Marcador de alternativa: SÓ vale no começo da linha. É o que separa o `a)` de
+# uma alternativa do `a)` solto no meio de um período (item de gramática,
+# citação, enumeração dentro do texto motivador).
+MARCADOR_LINHA_RE = re.compile(r"^\s*\(?([a-eA-E])\s*[\)\.]\s*")
 
-    Procura os marcadores a) b) c) d) e) **em ordem**, cada um depois do
-    anterior. Um `a)` solto dentro de uma citação não engana mais a separação,
-    que era o que fazia `n_alternativas_detectadas` sair 3, 7 ou 8.
-    Devolve None quando não achar os cinco em sequência.
+# Abertura do item seguinte, que às vezes vaza uma linha para dentro da faixa
+# deste. Sem isso a alternativa `e)` engorda com o enunciado do item de baixo.
+PROXIMO_ITEM_RE = re.compile(r"^\s*\d{1,2}\s*[.)]\s+(?=[A-ZÀ-Ú\"“(])")
+
+
+MARCADOR_INTERNO_RE = re.compile(r"(?<=[\s.;:!?])(?=[a-eA-E]\s*\)\s)")
+
+
+def _explodir(linhas: list[str]) -> list[str]:
+    """Quebra a linha em cada marcador interno.
+
+    Na camada de texto o PDF às vezes gruda o fim do comando com a primeira
+    alternativa ("... é a a) viralização ..."), ou as cinco numa linha só. Sem
+    isso o detector por início de linha não enxerga o bloco.
     """
-    marcadores = []
-    cursor = 0
-    for letra in "abcde":
-        m = re.compile(r"(?:^|[\s.;:!?\"'\)\]])(" + letra + r")\s*\)\s*", re.I).search(texto, cursor)
-        if not m:
+    saida = []
+    for linha in linhas:
+        pedacos = [p for p in MARCADOR_INTERNO_RE.split(linha) if p.strip()]
+        saida.extend(pedacos if pedacos else [linha])
+    return saida
+
+
+def _corridas(linhas: list[str]) -> list[int] | None:
+    """Índices das linhas que abrem a) b) c) d) e), na ordem — a ÚLTIMA corrida.
+
+    As alternativas são a última coisa do item, então quando o texto tem mais
+    de uma sequência candidata (enumeração dentro do motivador, por exemplo) a
+    que vale é a final.
+    """
+    marcas = []
+    for i, linha in enumerate(linhas):
+        m = MARCADOR_LINHA_RE.match(linha)
+        if m:
+            marcas.append((i, m.group(1).lower()))
+
+    melhor = None
+    for k, (_, letra) in enumerate(marcas):
+        if letra != "a":
+            continue
+        seq = [marcas[k][0]]
+        esperada = "b"
+        for j in range(k + 1, len(marcas)):
+            if marcas[j][1] == esperada:
+                seq.append(marcas[j][0])
+                if esperada == "e":
+                    break
+                esperada = chr(ord(esperada) + 1)
+        if len(seq) == 5:
+            melhor = seq          # fica com a última corrida completa
+    return melhor
+
+
+def separar_alternativas(linhas: list[str]) -> tuple[list[str], list[list[str]]] | None:
+    """Corta o item em (linhas do motivador, [5 blocos de alternativa]).
+
+    Procura as linhas que ABREM com a) b) c) d) e), nessa ordem — é o que
+    distingue o marcador de uma alternativa do `a)` solto no meio de um
+    período. Uma alternativa que quebra em várias linhas fica com as linhas
+    seguintes até o próximo marcador. Devolve None quando os cinco não
+    aparecem: melhor célula vazia do que média inventada.
+    """
+    corte = _corridas(linhas)
+    if corte is None:
+        explodidas = _explodir(linhas)
+        corte = _corridas(explodidas)
+        if corte is None:
             return None
-        marcadores.append((m.start(1), m.end()))
-        cursor = m.end()
+        linhas = explodidas
 
-    motivador = texto[: marcadores[0][0]]
-    corpos = []
-    for i, (_, fim) in enumerate(marcadores):
-        proximo = marcadores[i + 1][0] if i + 1 < len(marcadores) else len(texto)
-        corpos.append(texto[fim:proximo])
-    return motivador, corpos
+    motivador = linhas[: corte[0]]
+    blocos = []
+    for k, ini in enumerate(corte):
+        fim = corte[k + 1] if k + 1 < len(corte) else len(linhas)
+        bloco = list(linhas[ini:fim])
+        # tira o próprio marcador da contagem
+        bloco[0] = MARCADOR_LINHA_RE.sub("", bloco[0], count=1)
+        if k == len(corte) - 1:                 # última: corta o item seguinte
+            for j, linha in enumerate(bloco):
+                if j and PROXIMO_ITEM_RE.match(linha):
+                    bloco = bloco[:j]
+                    break
+        blocos.append(bloco)
+    return motivador, blocos
 
 
-def contar(texto: str) -> dict:
-    texto = re.sub(r"^\s*\d{1,2}[.)]\s*", "", texto.strip())
+def contar(linhas: list[str]) -> dict:
+    if linhas:
+        linhas = list(linhas)
+        linhas[0] = re.sub(r"^\s*\d{1,2}[.)]\s*", "", linhas[0])
 
-    # Separa PRIMEIRO, limpa a fonte DEPOIS: assim a regex de fonte só pode
-    # comer parte do motivador, nunca as alternativas.
-    separado = separar_alternativas(texto)
+    # Coluna F: TUDO que o item tem, referência bibliográfica inclusive.
+    palavras_total = sum(len(l.split()) for l in linhas)
+
+    separado = separar_alternativas(linhas)
     if separado is None:
-        # Fallback: nas páginas escaneadas o OCR não sustenta achar as cinco
-        # letras em sequência, mas o formato do SSA garante que são cinco. Se der
-        # para localizar só o começo do bloco de alternativas, ainda se mede o
-        # motivador (coluna "Palavras s/ alternativas") e a média por alternativa
-        # sai da divisão do resto por 5. Fica marcado com n_alternativas = -5
-        # para distinguir da medição exata.
-        limpo = SOURCE_RE.sub("", texto)
-        inicio = re.search(r"(?:^|[\s.;:!?\"'\)\]])a\s*\)\s*", limpo, re.I)
-        total = len(limpo.split())
-        if inicio and inicio.start() > 0:
-            motivador = len(limpo[: inicio.start()].split())
-            resto = total - motivador
-            if motivador > 0 and resto > 0:
-                return {
-                    "palavras_total": total,
-                    "palavras_sem_alternativas": motivador,
-                    "media_palavras_alternativa": round(resto / 5, 1),
-                    "n_alternativas_detectadas": -5,
-                }
         return {
-            "palavras_total": total,
+            "palavras_total": palavras_total,
             "palavras_sem_alternativas": None,
             "media_palavras_alternativa": None,
             "n_alternativas_detectadas": 0,
         }
 
-    motivador, corpos = separado
-    motivador = SOURCE_RE.sub("", motivador)
-    corpos = [SOURCE_RE.sub("", c) for c in corpos]
-
-    palavras_motivador = len(motivador.split())
-    palavras_alt = [len(c.split()) for c in corpos]
+    motivador, blocos = separado
+    palavras_alt = [sum(len(l.split()) for l in b) for b in blocos]
     return {
-        "palavras_total": palavras_motivador + sum(palavras_alt),
-        "palavras_sem_alternativas": palavras_motivador,
+        "palavras_total": palavras_total,
+        "palavras_sem_alternativas": sum(len(l.split()) for l in motivador),
         "media_palavras_alternativa": round(sum(palavras_alt) / len(palavras_alt), 1),
         "n_alternativas_detectadas": len(palavras_alt),
     }
@@ -277,9 +442,20 @@ def processar_dia(year: str, day: int, writer: csv.DictWriter) -> None:
         else:
             end = (anchor.page, seg.content_bounds_pt(doc[anchor.page])[1])
         start = (anchor.page, anchor.y)
-        texto = region_text(doc, year, day, start, end)
-        metrica = contar(texto)
-        contaminado = anchor.label == "17"
+        linhas = region_lines(doc, year, day, start, end)
+        # O item 17 do Dia 1 vinha marcado como contaminado e sem número. Agora
+        # a fronteira é cortada de fato na linha que abre o bloco de LE;
+        # `contaminado` só continua True se o corte não for encontrado.
+        contaminado = False
+        if day == 1 and anchor.label == "17":
+            for j, linha in enumerate(linhas):
+                if LE_INSTRUCAO_RE.search(linha):
+                    linhas = linhas[:j]
+                    break
+            else:
+                contaminado = True
+        metrica = contar(linhas)
+        texto = " ".join(linhas)
         row = {
             "ano": year,
             "dia": day,

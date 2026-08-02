@@ -329,3 +329,40 @@ abaixo existe para que o próximo ciclo não repita nenhum deles.
   de fonte vem antes do comando; `2 ou + textos` conta o rótulo "Texto N" em vez do
   comando do enunciado; o manifesto/INDICE não registram o corpus 2026-2027; e o
   `.gitignore` ainda não exclui PDF/PNG do corpus (há binários em stage).
+
+## 2026-08-02 — coluna F (Total de palavras por item) da aba SSA3
+
+A coluna estava vazia nas 202 linhas objetivas. Ao preencher, apareceram **dois bugs
+reais de medição** em `medir_recursos_ssa3.py`, os dois já corrigidos:
+
+- **Página escaneada com resíduo de camada de texto.** As páginas 13, 18, 19, 22 e
+  25-28 do 2025 Dia 1 são escaneadas, mas carregam de 10 a 262 palavras soltas de
+  camada de texto — contra 257 a 615 que o OCR extrai. Como `scan_candidates` só manda
+  pra OCR página com menos de 40 caracteres, essas 8 nunca entraram no cache; e como
+  `region_text` fazia `if not words: ocr`, esse resíduo bastava pra dar a página por
+  lida. Resultado: **17 itens com `palavras_total` menor que a soma das próprias
+  alternativas** (9 zerados). Agora `region_text` fica com a fonte que rende MAIS
+  palavras na faixa; em página de texto limpo não existe cache de OCR, então nada muda
+  para 2026 nem para o Dia 2. **21 totais corrigidos** (ex.: item 34 de 0 → 173,
+  item 19i de 0 → 213, item 11 de 305 → 572).
+- **Fronteira do item 17 agora é cortada de fato.** O bloco de Língua Estrangeira não
+  tem número próprio, então nenhuma âncora o separava do item 17 e a medição saía com
+  item + bloco inteiro. Em vez de marcar `contaminado` e deixar a célula vazia, o corte
+  é feito na frase "As questões de 18 a 23 avaliam...", que abre o bloco nos dois anos:
+  2025 caiu de 1153 → **503** palavras e 2026 de 962 → **264**. Validação independente:
+  a média por alternativa que o script agora mede para o 2026 (3,2) bate exatamente com
+  a que a revisão manual de 2026-08-01 tinha posto na planilha. Não há mais nenhum item
+  marcado como contaminado.
+
+**Escrita na planilha:** `templates/google_sheets/07_preencher_palavras_ssa3.gs`
+(gerado por `simulados/simulado_03_ssa3/planejamento/gerar_07_gs.py`), que toca
+**só a coluna F**, casando por ID. Existe separado do 04 de propósito: o 04 é anterior
+à recalibração de 2026-08-01 e reescreveria Conteúdo planejado, Leve sugestão e Obra —
+**o 04 não deve mais ser rodado nesta aba**. Conferido na planilha viva: 202/202
+preenchidas, mínimo 27, máximo 573, média 187, as duas linhas de redação em branco,
+`Imagem?` (coluna K) intacta.
+
+**Achado que ficou de fora do escopo:** com o OCR correto, `n_textos` muda em 5 itens
+do 2025 Dia 1 (itens 11, 12, 13, 22e e 23e) — ou seja, a coluna L (`2 ou + textos`)
+está desatualizada nesses 5. Não foi escrita porque o pedido era a coluna F; some-se
+isso ao problema já registrado de a contagem usar o rótulo "Texto N" em vez do comando.
